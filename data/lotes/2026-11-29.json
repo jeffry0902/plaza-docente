@@ -1,0 +1,929 @@
+{
+ "id": "2026-11-29",
+ "fecha": "2026-11-29",
+ "casos": [
+  {
+   "id": "C269",
+   "titulo": "Una página web igualita",
+   "texto": "En una institución oficial de Yopal, la docente de Tecnología e Informática de 9.° proyecta en el tablero la página web de una tienda agropecuaria del municipio y pide a los estudiantes que construyan una igual con el lenguaje HTML que han estudiado. No entrega instrucciones paso a paso ni bocetos: cada grupo debe deducir, a partir de lo que ve en pantalla, cómo está organizada la página y qué pasos seguir para reproducirla."
+  },
+  {
+   "id": "C270",
+   "titulo": "¿Formar programadores?",
+   "texto": "En la reunión de acudientes de 10.°, un padre felicita al docente de Tecnología e Informática porque, con el proyecto de programar una aplicación para el inventario de la cooperativa escolar, «los muchachos ya salen listos para trabajar en una empresa de software». Otra acudiente, en cambio, reclama que si sus hijos no van a ser programadores, el proyecto no tiene sentido. El docente debe explicar a ambos para qué sirve la actividad."
+  },
+  {
+   "id": "C271",
+   "titulo": "El mismo carrito tres años seguidos",
+   "texto": "Desde 6.° hasta 8.°, los estudiantes de una sede rural de Yopal han armado cada año el mismo kit de carro con motor y pilas, siguiendo idénticas instrucciones. En 8.° ya lo arman en una sola clase y sin consultar la guía. El docente que acaba de llegar a la sede debe decidir cómo continuar con la estrategia de construcción-fabricación en ese grupo."
+  },
+  {
+   "id": "C272",
+   "titulo": "Tres opciones para construir",
+   "texto": "Para el segundo periodo de 7.°, una docente de Tecnología e Informática de Yopal duda entre tres productos para un proyecto de construcción-fabricación: la maqueta de un puente colgante famoso de otro país, un comedero automático para ganado como los que se usan en varias fincas de las familias del curso, o un robot de un kit importado que ella sabe programar muy bien."
+  },
+  {
+   "id": "C273",
+   "titulo": "Piden la historia escolar",
+   "texto": "Mariana, estudiante de 8.° con discapacidad auditiva, se retira de la institución porque su familia se muda a otra ciudad y todavía no tiene cupo en ningún colegio. Una semana después, el administrador de una plataforma privada de cursos virtuales, donde la familia piensa inscribirla, llama a la secretaría y pide que le envíen la historia escolar de Mariana con sus PIAR y el concepto médico."
+  },
+  {
+   "id": "C274",
+   "titulo": "Dos PIAR, dos informes",
+   "texto": "En una institución de Yopal hay dos estudiantes de 6.° con discapacidad y PIAR. En el PIAR de Julián se acordaron ajustes en la evaluación de los aprendizajes (tiempo adicional y pruebas con apoyos visuales); en el de Sofía, solo ajustes de acceso al aula y a los materiales, y ella presenta las evaluaciones igual que el resto del grupo. Al cierre del año, la coordinadora pregunta qué informes debe recibir cada uno."
+  },
+  {
+   "id": "C275",
+   "titulo": "El riego que no mira la humedad",
+   "texto": "En la media técnica agropecuaria de una institución de Yopal, los estudiantes de 10.° revisan el programa que controla el riego automático de la huerta hidropónica del colegio: enciende la bomba a horas fijas aunque el sustrato esté húmedo. La docente de Tecnología e Informática les pide evaluar ese programa, identificar qué se puede mejorar y proponer una versión nueva."
+  },
+  {
+   "id": "C276",
+   "titulo": "Diseño solo para futuros diseñadores",
+   "texto": "En el comité de área, un docente propone que la estrategia de diseño y rediseño se use solo en 10.° y 11.° y únicamente con los estudiantes que quieren estudiar diseño industrial o arquitectura, «porque a los demás no les va a servir». La jefa de área le pide sustentar la propuesta con las Orientaciones Curriculares antes de llevarla al consejo académico."
+  },
+  {
+   "id": "C277",
+   "titulo": "La fila del restaurante escolar",
+   "texto": "En el restaurante escolar de una institución de Yopal, la fila para recibir el almuerzo tarda tanto que algunos grupos de 7.° llegan tarde a clase. La docente de Tecnología e Informática propone que los estudiantes rediseñen la forma de organizar los turnos y la circulación en la fila. Un colega objeta que eso «no es tecnología, porque no se fabrica ningún artefacto»."
+  },
+  {
+   "id": "C278",
+   "titulo": "El radio de las veredas",
+   "texto": "Un docente de 9.° desarrolla una ATE de análisis de productos tecnológicos sobre el radio de pilas: los estudiantes formulan preguntas, buscan información sobre cómo llegó la radio a los Llanos y qué papel cumplió en la vida de las veredas, y socializan sus hallazgos en un pódcast. Para evaluar, el docente piensa calificar solo si cada estudiante nombra correctamente las piezas del circuito interno."
+  },
+  {
+   "id": "C279",
+   "titulo": "Revisar el manual cada tres años",
+   "texto": "En una institución oficial de Yopal, el rector propone que el manual de convivencia, el PEI y el SIEE se revisen cada tres años, en una jornada de dos días con los directivos y los jefes de área, para «no desgastar a la comunidad con consultas». La representante de los docentes al consejo directivo pide contrastar la propuesta con la Ley 1620 de 2013 antes de aprobarla."
+  },
+  {
+   "id": "C280",
+   "titulo": "Campañas a partir de rumores",
+   "texto": "La docente de Tecnología e Informática, que integra el comité escolar de convivencia, nota que el comité diseña sus campañas de prevención a partir de lo que «se oye en los pasillos». Propone que sus estudiantes de 10.° diseñen y apliquen cada semestre una encuesta anónima para registrar qué formas de acoso y ciberacoso son más frecuentes en la institución y cómo cambian durante el año, y que con esos datos se planeen las campañas."
+  },
+  {
+   "id": "C281",
+   "titulo": "Cuando quien acosa es un docente",
+   "texto": "Varios estudiantes de 9.° le cuentan a la orientadora que, desde hace semanas, un docente de otra área los ridiculiza en clase por su forma de hablar y les pone apodos frente al grupo. Cuando ella informa al coordinador, este responde que la Ruta de Atención Integral y el manual de convivencia «son para los conflictos entre estudiantes» y que el asunto debe tratarse solo como un tema laboral entre adultos."
+  },
+  {
+   "id": "C282",
+   "titulo": "La autoevaluación que solo mira notas",
+   "texto": "Durante la autoevaluación institucional de fin de año, el equipo de gestión de una institución de Yopal analiza únicamente los resultados de las pruebas Saber y la deserción. La docente de Tecnología e Informática, que hace parte del equipo, recuerda que el comité escolar de convivencia reportó un aumento de casos de ciberacoso y de peleas a la salida del colegio durante el segundo semestre."
+  },
+  {
+   "id": "C283",
+   "titulo": "El agua lluvia del colegio",
+   "texto": "La docente de 8.° plantea un reto general: «mejorar la forma como el colegio recoge y aprovecha el agua lluvia». La formulación final la construye con los estudiantes, que conocen solo algunas condiciones (el presupuesto, pero no el caudal ni el espacio disponible) y algunos de los temas (medición y corte, pero no sensores). Nadie conoce una solución previa, aunque la docente da pistas para avanzar."
+  },
+  {
+   "id": "C284",
+   "titulo": "Directo a conectar cables",
+   "texto": "La docente de 6.° presenta un problema de diseño: crear un sistema para que los estudiantes de una sede rural sepan, desde el salón, si la tienda escolar ya tiene refrigerios. Un grupo empieza de inmediato a conectar cables y a programar una placa con la primera idea que se le ocurrió. Otro grupo, en cambio, enumera primero las variables del problema: distancia, energía disponible, costo y quiénes lo usarán."
+  },
+  {
+   "id": "C285",
+   "titulo": "Del teléfono fijo al grupo de WhatsApp",
+   "texto": "Para una unidad de 9.°, la docente pide a los estudiantes que entrevisten a sus abuelos y padres sobre cómo se comunicaba la familia antes y después de la llegada del celular y de las redes sociales a Yopal, y que investiguen qué empresas se benefician de que los jóvenes pasen cada vez más horas en esas aplicaciones. Al final, cada grupo presenta sus conclusiones al curso."
+  },
+  {
+   "id": "C286",
+   "titulo": "Computadores para trabajar en parejas",
+   "texto": "La sala de informática de una sede de Yopal tiene 36 computadores, pero el 25 % está fuera de servicio. Para una práctica de programación, el docente de 11.° reunirá sus dos cursos, que suman 62 estudiantes, y quiere que trabajen en parejas y que cada pareja tenga un computador que funcione."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F42",
+   "familia": "DIS-CTS",
+   "titulo": "La estrategia con enfoque CTS: deliberar y argumentar sobre la tecnología",
+   "lectura": "La última estrategia didáctica específica que proponen las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022) es la del enfoque Ciencia, Tecnología y Sociedad (CTS). Aborda el estudio del área desde una reflexión crítica sobre las formas en que la tecnología y la informática impactan la vida individual y social de las comunidades, las personas y otras especies. A diferencia del diseño y el rediseño, que no pretenden formar diseñadores, el documento dice que el enfoque CTS sí pretende una formación crítica y temprana sobre estos problemas. Por eso incluye deliberaciones y debates argumentados sobre aspectos críticos de la tecnología. Siguiendo a Gordillo y Osorio, su propósito es desvelar los intereses, las intenciones y la ausencia de neutralidad en temas tecnológicos. Puede iniciar de dos maneras: desde un problema ya generado por la tecnología en el ambiente del estudiante, o desde la evaluación de un producto cuyos efectos aún no son visibles, como la inteligencia artificial. En el diseño de la ATE, el docente actúa como curador de fuentes. En la prueba, desconfíe de las opciones que presentan la tecnología como neutral o que reservan el debate ético para los últimos grados.",
+   "puntos": [
+    "Reflexión crítica sobre cómo la tecnología impacta la vida individual y social.",
+    "Sí pretende una formación crítica y temprana (a diferencia del diseño y el rediseño).",
+    "Deliberaciones y debates argumentados hacen parte de la estrategia.",
+    "Propósito: desvelar intereses, intenciones y la ausencia de neutralidad en temas tecnológicos.",
+    "Dos inicios: un problema ya generado por la tecnología o un producto cuyos efectos aún no son visibles.",
+    "El docente actúa como curador de fuentes."
+   ],
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Esta estrategia didáctica aborda el estudio de la tecnología y la informática desde una reflexión crítica acerca de las formas en que estas impactan la vida individual y social de las comunidades, las personas y otras especies sobre el planeta",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Es importante subrayar que el uso del enfoque CTS como estrategia didáctica si pretende una formación crítica y temprana sobre estos problemas.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "deliberaciones y debates argumentados sobre aspectos críticos de la tecnología y la informática hacen parte de esta estrategia didáctica",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "desvelar los intereses, intenciones y la ausencia de neutralidad en temas tecnológicos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "De otro lado, se puede comenzar desde la evaluación de un producto tecnológico cuyos efectos aún no son visibles en la sociedad o el ambiente",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Docente como curador de fuentes.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), Tabla 5"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q395",
+   "caso": "C269",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Vías de la estrategia de construcción-fabricación",
+   "enunciado": "Según las Orientaciones Curriculares (2022), la docente está usando la estrategia de construcción-fabricación por la vía que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "parte de instrucciones escritas, porque la página muestra en pantalla cómo se construye cada uno de sus elementos.",
+     "j": "Es incorrecta. La vía de instrucciones entrega a los estudiantes una descripción gráfica o escrita, paso a paso, de cómo se construye el producto. En el caso la docente no da ninguna instrucción: muestra la página ya hecha, así que esta vía sería correcta solo si hubiera entregado esa guía."
+    },
+    {
+     "l": "B",
+     "t": "parte de un diseño, porque la página expresa de qué manera debe quedar el producto para que funcione bien.",
+     "j": "Es incorrecta. La vía del diseño parte de representaciones (planos, bocetos, esquemas) que muestran cómo debe quedar el producto antes de existir. Aquí no hay un diseño previo sino un producto real y terminado, de modo que la confusión está en tomar la página publicada por un plano."
+    },
+    {
+     "l": "C",
+     "t": "parte del producto terminado, y exige que los grupos produzcan la información ausente para poder reproducirlo.",
+     "j": "Es correcta. Las Orientaciones describen la tercera vía: se parte del producto terminado y los estudiantes deben producir la información ausente sobre procesos y procedimientos. El propio documento da el ejemplo del docente que muestra una página web y pide hacerla igual con el lenguaje estudiado."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares proponen tres vías para la construcción-fabricación: partir de instrucciones paso a paso, partir de diseños que expresan cómo debe quedar el producto, o partir del producto terminado. En la tercera, los estudiantes deben producir la información ausente que describe los procesos necesarios para obtenerlo, es decir, pasar de la realidad concreta al conocimiento abstracto para reproducirlo. El documento usa casi el mismo ejemplo del caso: mostrar una página web y pedir que la hagan igual con el lenguaje de programación estudiado. La palabra clave del caso es que la docente no entrega instrucciones ni bocetos; solo muestra lo que ya existe.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1",
+   "consejo": "Instrucciones = paso a paso; diseño = cómo debe quedar; producto terminado = los estudiantes reconstruyen el proceso.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "3) Partir del producto terminado. En este caso, las y los estudiantes deberán producir la información ausente que describe los procesos y procedimientos necesarios para obtener el producto",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1 Construcción-fabricación"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "cuando el docente muestra una página web y pide que la hagan igual usando el lenguaje de programación estudiado",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1 Construcción-fabricación"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q396",
+   "caso": "C270",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Propósito pedagógico de la construcción-fabricación",
+   "enunciado": "De acuerdo con las Orientaciones Curriculares (2022), la explicación del docente que mejor recoge el sentido de la construcción-fabricación es que el proyecto busca",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acercarlos a los principios conceptuales de los procesos técnicos y de la creación de productos, no formar programadores.",
+     "j": "Es correcta. Las Orientaciones advierten que la estrategia no es una temprana especialización de operarios o programadores, sino una manera pedagógica de acercar a los estudiantes a los principios conceptuales de los procesos técnicos y de la creación de productos tecnológicos."
+    },
+    {
+     "l": "B",
+     "t": "darles una especialización técnica temprana, para que se vinculen pronto a las empresas de software de la región.",
+     "j": "Es incorrecta. Es justamente lo que el documento dice que la estrategia no es ni pretende ser. Responde al entusiasmo del primer acudiente, pero convierte una estrategia didáctica de formación general en una preparación laboral para la industria del software."
+    },
+    {
+     "l": "C",
+     "t": "enseñarles a manejar herramientas ofimáticas, ya que la programación es un contenido reservado a la educación superior.",
+     "j": "Es incorrecta. Las Orientaciones incluyen la producción y programación de software dentro de la construcción-fabricación escolar, así que no la reservan a la educación superior. Reducir el proyecto a ofimática responde a la segunda acudiente, pero desconoce el alcance que el documento le da al área."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El caso enfrenta dos lecturas equivocadas: la de quien ve el proyecto como entrenamiento laboral y la de quien cree que solo sirve si el estudiante será programador. Las Orientaciones Curriculares responden a ambas: la construcción-fabricación no es una temprana especialización técnico instrumental de operarios o programadores, sino una manera pedagógica de acercar a los estudiantes a un reconocimiento genérico de los principios conceptuales que sustentan los procesos técnicos y la creación de productos. Además, conocer cómo se construyen esos productos permite tomar mejores decisiones de diseño. En la CNSC, desconfíe de las opciones que convierten el área en formación para el empleo.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1",
+   "consejo": "Construcción-fabricación = principios conceptuales para todos, no formación temprana de operarios o programadores.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "También es importante advertir que no es, ni pretende ser, una temprana especialización técnico instrumental de operarios o programadores que se integran a la fábrica o a las industrias del software, sino más bien una manera pedagógica de acercar a las y los estudiantes a un reconocimiento genérico de los principios conceptuales que sustentan tantos los procesos técnicos, como el uso y creación de productos tecnológicos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1 Construcción-fabricación"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q397",
+   "caso": "C271",
+   "familia": "PED-ENSENAR",
+   "dificultad": 3,
+   "competencia": "Graduar la complejidad de las tareas de construcción",
+   "enunciado": "Según las Orientaciones Curriculares (2022), la decisión más coherente con la manera como debe graduarse esta estrategia es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "mantener el mismo kit, porque repetir una tarea automatiza la técnica hasta que el grupo alcanza el nivel de experto.",
+     "j": "Es incorrecta. El documento sí reconoce que la ejercitación y la imitación afinan la técnica, pero el grupo ya domina este kit. Para seguir produciendo cambios en el desarrollo cognitivo y motor, las Orientaciones piden tareas de complejidad cada vez mayor, no repetir la misma."
+    },
+    {
+     "l": "B",
+     "t": "suspender la construcción-fabricación en 8.°, porque el grupo ya domina la técnica y conviene pasar a otra estrategia.",
+     "j": "Es incorrecta. Que el grupo domine una tarea no agota la estrategia; indica que es momento de subir el nivel. Cambiar de estrategia podría ser válido por otro propósito de aprendizaje, pero no se justifica por el solo hecho de que la tarea anterior ya resulte fácil."
+    },
+    {
+     "l": "C",
+     "t": "proponer una construcción de mayor complejidad, ajustada a la experiencia y experticia que el grupo ya demostró.",
+     "j": "Es correcta. Las Orientaciones dicen que la complejidad de las propuestas depende de la experiencia y experticia de los estudiantes y que es necesario proponer tareas de complejidad cada vez mayor para producir cambios en su desarrollo cognitivo y habilidades motoras."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La clave está en dos ideas que el documento une: la complejidad depende de la experiencia y experticia de los estudiantes, y es necesario proponer tareas de complejidad cada vez mayor. El grupo del caso ya arma el kit sin guía, lo que muestra que la tarea dejó de exigirle. El distractor más atractivo usa otra frase real del documento, la de la ejercitación que automatiza la técnica, pero la aplica fuera de lugar: esa automatización ya ocurrió. En la prueba, cuando el caso muestre que los estudiantes dominan una tarea, la respuesta esperada suele ser aumentar el reto, no repetir ni abandonar la estrategia.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1",
+   "consejo": "Si ya dominan la tarea, sube la complejidad: la estrategia exige retos cada vez mayores.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Las propuestas de construcción-fabricación y su complejidad dependerán, en gran medida, de la experiencia y experticia de las y los estudiantes, pero serán necesario, justamente, proponer tareas de complejidad cada vez mayor para producir cambios en su desarrollo cognitivo y habilidades motoras.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1 Construcción-fabricación"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q398",
+   "caso": "C272",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Pertinencia regional de los productos a construir",
+   "enunciado": "Según las recomendaciones de las Orientaciones Curriculares (2022), la elección más pertinente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el robot importado, porque la experticia de la docente garantiza un mejor acompañamiento del proceso de fabricación.",
+     "j": "Es incorrecta. Las Orientaciones sí reconocen que la experiencia del docente influye en cómo orienta la estrategia, pero la recomendación explícita sobre qué construir es la relación de utilidad con el contexto regional. La experticia docente no reemplaza ese criterio de pertinencia."
+    },
+    {
+     "l": "B",
+     "t": "el comedero para ganado, porque tiene utilidad en el contexto regional y permite que las familias expliquen su uso.",
+     "j": "Es correcta. El documento recomienda que los productos a construir tengan una alta relación de utilidad con el contexto regional y que faciliten la participación de los padres en la explicación de sus usos y modos de fabricación, como ocurre con el comedero de las fincas."
+    },
+    {
+     "l": "C",
+     "t": "la maqueta del puente, porque un referente reconocido en todo el mundo motiva más al grupo que uno de la región.",
+     "j": "Es incorrecta. La motivación es importante, pero el criterio que dan las Orientaciones es la pertinencia regional y la apropiación por parte de la comunidad. Un referente lejano puede servir para otro propósito, como el análisis de productos, no como el producto más pertinente para construir."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las Orientaciones Curriculares recomiendan que los productos tecnológicos a construir tengan una alta relación de utilidad con el contexto regional, para que sean fácilmente apropiados y pertinentes a los intereses de los estudiantes y faciliten la participación de los padres y de la comunidad en la explicación de sus usos y modos de fabricación. En Yopal, un comedero automático para ganado cumple las dos condiciones. Los distractores apelan a criterios reales pero secundarios: la experticia del docente y la fama de un referente externo. En la CNSC, cuando una opción vincula el aprendizaje con el contexto y la familia, suele ser la que sigue el enfoque oficial.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1",
+   "consejo": "Construir algo útil en la región y que las familias puedan explicar: ese es el criterio de pertinencia.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Es recomendable que los productos tecnológicos a construir tengan una alta relación de utilidad con el contexto regional de manera que sean fácilmente apropiados y pertinentes a los intereses de la población estudiantil y a la vez, que facilitan la participación de los padres y demás integrantes de la comunidad educativa en la explicación de sus usos y modos de fabricación.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1 Construcción-fabricación"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q399",
+   "caso": "C273",
+   "familia": "PED-INCL",
+   "dificultad": 2,
+   "competencia": "Confidencialidad y entrega de la historia escolar",
+   "enunciado": "De acuerdo con el Decreto 1421 de 2017, lo que corresponde hacer con la historia escolar de Mariana es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "enviarla a la plataforma, porque contiene los apoyos que Mariana necesita y así se garantiza la continuidad.",
+     "j": "Es incorrecta. La intención de dar continuidad a los apoyos es válida, pero la historia escolar tiene carácter confidencial y el decreto solo permite entregarla a otro establecimiento educativo en caso de traslado o a la familia en caso de retiro. Una plataforma privada no es ninguno de los dos."
+    },
+    {
+     "l": "B",
+     "t": "entregarla a la familia por tratarse de un retiro, no a la plataforma, y conservar una copia en la institución.",
+     "j": "Es correcta. El decreto dice que esta información es confidencial y solo se entrega a otro establecimiento en caso de traslado o a la familia en caso de retiro. Además, el parágrafo obliga al establecimiento a conservar una copia cuando el estudiante es retirado del servicio."
+    },
+    {
+     "l": "C",
+     "t": "conservarla completa en la institución y entregarla solo cuando otro colegio la solicite de forma escrita.",
+     "j": "Es incorrecta. Mezcla una regla real con el momento equivocado: la entrega a otro establecimiento aplica cuando hay traslado. Como Mariana se retira, la historia se entrega a la familia, y la institución se queda con una copia, no con el original retenido a la espera de otro colegio."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 2.3.3.5.2.3.8 del Decreto 1075, incorporado por el Decreto 1421, define la historia escolar de los estudiantes con discapacidad y le da carácter confidencial. Solo puede ir a dos destinos: a otro establecimiento educativo en caso de traslado, o a la familia en caso de retiro. Además, el establecimiento debe conservar una copia en ambos casos. En el caso, Mariana se retira sin tener aún nuevo colegio, así que la historia se entrega a la familia, y es ella quien decide qué compartir con la plataforma. La CNSC suele poner un distractor con buena intención, la continuidad de los apoyos, que pasa por encima de la confidencialidad.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.8 (Decreto 1421 de 2017)",
+   "consejo": "Historia escolar: confidencial. Traslado → otro colegio; retiro → la familia. Siempre queda una copia.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Esta información tiene carácter confidencial y solamente será entregada a otro establecimiento educativo en caso de traslado, de manera que sean tenidos en cuenta en su ingreso a un nuevo establecimiento, o entregados a la familia en caso de retiro.",
+     "ubicacion": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.8"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Los establecimientos educativos deberán conservar una copia de la historia escolar de los estudiantes cuando estos sean trasladados a otro establecimiento o retirados del servicio educativo.",
+     "ubicacion": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.8, parágrafo"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q400",
+   "caso": "C274",
+   "familia": "PED-INCL",
+   "dificultad": 3,
+   "competencia": "Informe anual de competencias según el PIAR",
+   "enunciado": "Según el Decreto 1421 de 2017, lo que corresponde al finalizar el año académico es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ambos reciban, en lugar de los informes del SIEE, un informe anual de competencias por tener un PIAR.",
+     "j": "Es incorrecta. El decreto dice que los estudiantes con discapacidad reciben los mismos informes de seguimiento que el SIEE fija para todos. El informe anual es un anexo que se suma a esos informes, no un reemplazo, y además no corresponde a todo estudiante con PIAR."
+    },
+    {
+     "l": "B",
+     "t": "ambos reciban los informes del SIEE y a los dos se les anexe un informe anual de competencias.",
+     "j": "Es incorrecta. Acierta en que ambos reciben los informes de todos, pero extiende el anexo a Sofía. El decreto lo limita a los estudiantes en cuyo PIAR se identificaron ajustes particulares en la evaluación; los ajustes de acceso o de materiales no activan ese anexo."
+    },
+    {
+     "l": "C",
+     "t": "ambos reciban los informes del SIEE y solo a Julián se le anexe un informe anual de competencias.",
+     "j": "Es correcta. Los dos reciben los mismos informes de seguimiento del sistema institucional de evaluación. Solo Julián tiene ajustes particulares en la evaluación identificados en su PIAR, por eso a él se le anexa el informe anual de competencias, propio de básica y media."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 2.3.3.5.2.3.7 tiene dos reglas que se aplican en cadena. Primera: todos los estudiantes con discapacidad reciben los mismos informes de seguimiento y retroalimentación que el SIEE fija para todos. Segunda: solo cuando el PIAR identificó ajustes particulares en el proceso de evaluación, al finalizar el año se anexa un informe anual de proceso pedagógico (preescolar) o de competencias (básica y media). Julián tiene ajustes en la evaluación; Sofía, solo de acceso. Por eso ambos reciben los informes comunes y solo Julián recibe el anexo. Los distractores fallan en una de las dos reglas: uno reemplaza el informe común y otro generaliza el anexo.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.7 (Decreto 1421 de 2017)",
+   "consejo": "Informes del SIEE: para todos. Anexo anual de competencias: solo si el PIAR tiene ajustes en la evaluación.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Los estudiantes con discapacidad recibirán los mismos informes de seguimiento y retroalimentación que el establecimiento educativo fije en el sistema institucional de evaluación de todos los estudiantes.",
+     "ubicacion": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.7"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Para aquellos estudiantes en cuyo PIAR se hayan identificado ajustes particulares en el proceso de evaluación de los aprendizajes, al finalizar cada año académico se anexará un informe anual de proceso pedagógico para los estudiantes de preescolar, o de competencias para los estudiantes de básica y media.",
+     "ubicacion": "Decreto 1421 de 2017, art. 2.3.3.5.2.3.7"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q401",
+   "caso": "C275",
+   "familia": "DIS-DISENO",
+   "dificultad": 2,
+   "competencia": "Puntos de partida de la estrategia de diseño y rediseño",
+   "enunciado": "Según las Orientaciones Curriculares (2022), la docente está iniciando la estrategia de diseño y rediseño",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "desde un problema o necesidad del ambiente que atañe al estudiante, para crear un producto que aún no existe.",
+     "j": "Es incorrecta. Ese es el otro punto de partida que reconoce el documento: un problema, necesidad o deseo para el que se diseña una solución nueva. En el caso el producto ya existe y funciona, aunque mal; la tarea es evaluarlo y mejorarlo, lo que corresponde al rediseño."
+    },
+    {
+     "l": "B",
+     "t": "desde la evaluación de un producto tecnológico existente, para identificar qué aspectos se pueden rediseñar.",
+     "j": "Es correcta. Las Orientaciones dicen que la estrategia puede comenzar desde la evaluación de un producto tecnológico existente con el fin de identificar qué aspectos innovar o rediseñar, y ponen como ejemplo mejorar el programa que controla el riego automático de un cultivo hidropónico."
+    },
+    {
+     "l": "C",
+     "t": "desde el análisis de productos tecnológicos, porque descomponer el programa en sus partes es la meta final.",
+     "j": "Es incorrecta. El análisis de productos es otra estrategia didáctica, centrada en comprender cómo y por qué existe un producto. Aquí el análisis es solo un paso: la meta es proponer una versión mejorada del programa, y eso es propio del diseño y el rediseño."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las Orientaciones Curriculares reconocen dos maneras de iniciar la estrategia de diseño y rediseño: desde un problema, necesidad o deseo presente en el ambiente, o desde la evaluación de un producto tecnológico existente para identificar qué innovar o rediseñar. El caso es casi el ejemplo literal del documento: mejorar el programa que controla el riego automático de un cultivo hidropónico. La palabra clave es «evaluar ese programa y proponer una versión nueva»: hay un producto previo que se mejora. El distractor del análisis de productos es atractivo porque también se estudia un producto existente, pero allí el fin es comprenderlo, no rediseñarlo.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2",
+   "consejo": "¿Hay un producto previo que se va a mejorar? Rediseño. ¿Solo un problema sin solución aún? Diseño.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "o, por el otro, se puede comenzar desde la evaluación de un producto tecnológico existente con el fin de identificar qué aspectos podemos innovar, rediseñar",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2 Diseño y rediseño"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "mejorar el programa computacional que controla el sistema automático de riego de un cultivo hidropónico",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2 Diseño y rediseño"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q402",
+   "caso": "C276",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Propósito formativo del diseño y el rediseño",
+   "enunciado": "A la luz de las Orientaciones Curriculares (2022), la propuesta del docente desconoce que el diseño y el rediseño como estrategias didácticas buscan",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "formar diseñadores desde temprano, lo que obliga a iniciar en preescolar con todos y no solo en la media.",
+     "j": "Es incorrecta. Llega a una conclusión parecida, que la estrategia es para todos, pero con un argumento que el documento niega: el diseño y el rediseño no son ni pretenden ser una formación temprana de diseñadores. La opción es atractiva porque critica la propuesta, aunque por la razón equivocada."
+    },
+    {
+     "l": "B",
+     "t": "orientar vocacionalmente a los estudiantes, para que descubran si tienen aptitudes para carreras de diseño.",
+     "j": "Es incorrecta. La orientación vocacional puede ser un efecto secundario, pero no es el propósito que señalan las Orientaciones. Leer así la estrategia termina dando la razón al docente, porque la dejaría solo para quienes muestran interés en esas carreras."
+    },
+    {
+     "l": "C",
+     "t": "generar en todos una actitud crítica, creativa y sistémica frente a un modo en que la humanidad resuelve problemas.",
+     "j": "Es correcta. El documento subraya que el diseño y el rediseño no pretenden formar diseñadores, sino generar en los estudiantes una actitud crítica, creativa y sistémica sobre uno de los modos en que la humanidad ha solucionado problemas tecnológicos e informáticos."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El error del docente es suponer que el diseño en la escuela sirve para formar diseñadores. Las Orientaciones Curriculares lo descartan de manera expresa: estas estrategias no son ni pretenden ser una formación temprana de diseñadores, sino una forma de generar en los estudiantes una actitud crítica, creativa y sistémica sobre uno de los modos en que la humanidad soluciona problemas. Además, orientan formas de pensar previstas para toda el área: pensamiento de diseño, computacional, crítico y sistémico. Por eso no se reservan a un grupo vocacional. El distractor más cercano critica la propuesta, pero con el argumento que el documento niega; en la CNSC, revise siempre la razón y no solo la conclusión.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2",
+   "consejo": "Diseño y rediseño: actitud crítica, creativa y sistémica para todos, no formación temprana de diseñadores.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Es importante subrayar que el uso del diseño y el rediseño como estrategias didácticas no es, ni pretende ser, una formación temprana de diseñadores sino más bien posibilitar en los estudiantes la generación de una actitud crítica, creativa y sistémica sobre uno de los modos en que la humanidad ha solucionado problemas tecnológicos e informáticos.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2 Diseño y rediseño"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Estas dos estrategias orientan, dirigen y generan las formas de pensar previstas para el área de T&I como son el pensamiento de diseño, pensamiento computacional, pensamiento crítico y sistémico",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2 Diseño y rediseño"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q403",
+   "caso": "C277",
+   "familia": "DIS-DISENO",
+   "dificultad": 2,
+   "competencia": "Objetos que se pueden diseñar y rediseñar",
+   "enunciado": "Según las Orientaciones Curriculares (2022), frente a la objeción del colega lo correcto es afirmar que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "solo pueden diseñarse artefactos analógicos o digitales, de modo que la actividad le corresponde a otra área.",
+     "j": "Es incorrecta. Es la idea del colega, que reduce la tecnología a los artefactos. Las Orientaciones mencionan los artefactos analógicos y digitales, pero en la misma frase agregan los procesos, los sistemas informáticos e incluso las tecnologías sociales como objetos de diseño."
+    },
+    {
+     "l": "B",
+     "t": "también pueden diseñarse y rediseñarse procesos, como el que organiza la circulación de vehículos en una vía.",
+     "j": "Es correcta. El documento remarca que es posible diseñar y rediseñar no solo artefactos analógicos o digitales, sino también procesos, por ejemplo organizar la circulación de vehículos en una vía. Organizar los turnos de la fila es un proceso de ese mismo tipo."
+    },
+    {
+     "l": "C",
+     "t": "un proceso solo puede rediseñarse si antes se fabrica un artefacto que lo controle, como un turnero digital.",
+     "j": "Es incorrecta. Añade una condición que el documento no pone: el proceso puede ser objeto de diseño por sí mismo. Un turnero digital podría ser una buena solución, pero no es requisito para que el rediseño de la fila sea una actividad de Tecnología e Informática."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso pone a prueba una idea central del área: la tecnología no se reduce a artefactos. Las Orientaciones Curriculares remarcan que es posible diseñar y rediseñar artefactos analógicos o digitales, procesos (como organizar la circulación de vehículos en una vía, preparar un alimento o buscar información en la web) y sistemas informáticos, con distintos niveles de complejidad. Organizar los turnos y la circulación en la fila del restaurante es un proceso, y por tanto un objeto legítimo de la estrategia. La CNSC suele incluir distractores que reducen la tecnología al artefacto o que exigen fabricar algo para que la actividad cuente.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2",
+   "consejo": "Se diseñan artefactos, procesos y sistemas: organizar una fila también es diseño tecnológico.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "En este sentido cabe remarcar que es posible diseñar y rediseñar artefactos analógicos o digitales, procesos tales como organizar la circulación de vehículos en una vía o para la preparación de un alimento o para la búsqueda de información en la web",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2 Diseño y rediseño"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q404",
+   "caso": "C278",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Qué se valora en una ATE de análisis de productos",
+   "enunciado": "Según las Orientaciones Curriculares (2022), lo que falta en la evaluación que propone el docente es valorar",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la calidad técnica del pódcast, porque las piezas de socialización son el producto final que se califica.",
+     "j": "Es incorrecta. Las Orientaciones sí incluyen la producción de unidades comunicativas de socialización, pero como medio para compartir lo aprendido. Calificar solo la calidad técnica del pódcast deja otra vez por fuera la comprensión del producto en sus dimensiones sociales."
+    },
+    {
+     "l": "B",
+     "t": "los avances en la comprensión del radio en relación con sus dimensiones histórica, cultural o económica.",
+     "j": "Es correcta. El documento dice que las ATE de análisis deben permitir valorar avances en la comprensión de los productos de la tecnología relacionados con las dimensiones histórica, cultural, política o económica, entre otras, que es justo lo que el docente investigó y no evalúa."
+    },
+    {
+     "l": "C",
+     "t": "la precisión del desarme y el rearme del radio, porque el análisis exige descomponer el producto físicamente.",
+     "j": "Es incorrecta. Descomponer un producto puede ser parte del análisis, pero la evaluación quedaría otra vez limitada a lo artefactual, igual que nombrar piezas. El documento pide valorar la comprensión del producto en sus dimensiones históricas, culturales, políticas o económicas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La ATE del caso está bien planteada: hay preguntas, búsqueda de información sobre la historia de la radio en los Llanos y una socialización. El problema está en la evaluación, que mide solo la parte artefactual (nombrar piezas). Las Orientaciones Curriculares indican que las ATE de análisis deben permitir valorar avances en la comprensión de los productos de la tecnología relacionados con las dimensiones histórica, cultural, política o económica, entre otras. La palabra clave del enunciado es «lo que falta»: la evaluación debe ser coherente con lo que se enseñó. Los distractores proponen evaluar algo real de la actividad, el pódcast o el desarme, pero siguen sin valorar esa comprensión.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), Tabla 1 y 4.2.3",
+   "consejo": "ATE de análisis: se evalúa la comprensión del producto en sus dimensiones histórica, cultural, política o económica.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Las ATE de análisis deben permitir valorar avances en la comprensión de los productos de la tecnología relacionados con las dimensiones histórica, cultural, política o económica, entre otras.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), Tabla 1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q405",
+   "caso": "C279",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Revisión anual y participativa del PEI, el manual y el SIEE",
+   "enunciado": "Según el artículo 17 de la Ley 1620 de 2013, la propuesta del rector debe ajustarse porque la revisión de esos documentos debe hacerse",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cada tres años, siempre que el comité escolar de convivencia apruebe antes los cambios que se propongan.",
+     "j": "Es incorrecta. Conserva la periodicidad del rector y añade una aprobación del comité que el artículo no exige para este fin. La ley dice que la revisión es anual y participativa, de modo que ni el plazo ni el procedimiento de la opción corresponden a la norma."
+    },
+    {
+     "l": "B",
+     "t": "anualmente, pero solo con directivos y docentes, porque los estudiantes ya participan a través del personero.",
+     "j": "Es incorrecta. Acierta en la periodicidad anual, pero deja por fuera a los estudiantes. El artículo pide un proceso participativo que involucre a los estudiantes y, en general, a la comunidad educativa; la existencia del personero no reemplaza esa participación."
+    },
+    {
+     "l": "C",
+     "t": "anualmente y en un proceso participativo que involucre a los estudiantes y, en general, a la comunidad.",
+     "j": "Es correcta. El numeral 4 del artículo 17 asigna al establecimiento la responsabilidad de revisar y ajustar el PEI, el manual de convivencia y el SIEE anualmente, en un proceso participativo que involucre a los estudiantes y a la comunidad educativa."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El numeral 4 del artículo 17 de la Ley 1620 exige dos condiciones a la vez: la revisión del PEI, el manual de convivencia y el SIEE es anual, y se hace en un proceso participativo que involucre a los estudiantes y, en general, a la comunidad educativa, a la luz de los enfoques de derechos, de competencias y diferencial. La propuesta del rector incumple ambas: propone tres años y deja la tarea a directivos y jefes de área. El distractor más peligroso corrige solo el plazo y mantiene la exclusión de los estudiantes. En la CNSC, revise que la opción cumpla todas las condiciones de la norma, no solo una.",
+   "fuente": "Ley 1620 de 2013, art. 17, num. 4",
+   "consejo": "PEI, manual y SIEE: revisión anual y participativa, con estudiantes y comunidad educativa.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Revisar y ajustar el proyecto educativo institucional, el manual de convivencia, y el sistema institucional de evaluación de estudiantes anualmente, en un proceso participativo que involucre a los estudiantes y en general a la comunidad educativa",
+     "ubicacion": "Ley 1620 de 2013, art. 17, num. 4"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q406",
+   "caso": "C280",
+   "familia": "NOR-FORMAR",
+   "dificultad": 2,
+   "competencia": "Estrategias de convivencia basadas en seguimiento",
+   "enunciado": "De acuerdo con el artículo 17 de la Ley 1620 de 2013, la propuesta de la docente concreta directamente la responsabilidad del establecimiento de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "activar la Ruta de Atención Integral para atender, caso por caso, las situaciones de acoso que se reporten.",
+     "j": "Es incorrecta. La Ruta se activa para atender situaciones concretas que ya ocurrieron. La propuesta de la docente no atiende casos individuales: recoge datos generales para planear la prevención, que corresponde a otra responsabilidad del artículo."
+    },
+    {
+     "l": "B",
+     "t": "desarrollar estrategias para promover la convivencia a partir de la evaluación y el seguimiento del acoso.",
+     "j": "Es correcta. El numeral 7 del artículo 17 pide desarrollar estrategias e instrumentos para promover la convivencia escolar a partir de evaluaciones y seguimiento de las formas de acoso y violencia escolar más frecuentes, que es exactamente lo que hace la encuesta."
+    },
+    {
+     "l": "C",
+     "t": "revisar cada año el manual de convivencia y el SIEE en un proceso participativo con toda la comunidad.",
+     "j": "Es incorrecta. Esa es una responsabilidad real del artículo 17, pero se refiere a ajustar documentos institucionales, no a medir las formas de acoso para orientar campañas. Sería la respuesta si la propuesta tratara de actualizar el manual."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 17 de la Ley 1620 enumera varias responsabilidades del establecimiento educativo, y la pregunta pide la que la propuesta concreta directamente. La encuesta semestral mide qué formas de acoso y ciberacoso son más frecuentes y cómo cambian, y esos datos orientan las campañas: eso corresponde al numeral 7, que pide desarrollar estrategias e instrumentos para promover la convivencia a partir de evaluaciones y seguimiento de las formas de acoso más frecuentes. La propuesta además aprovecha el área de Tecnología e Informática para formar en ciudadanía con datos reales. Los distractores son responsabilidades verdaderas, pero responden a otra situación: atender casos o ajustar documentos.",
+   "fuente": "Ley 1620 de 2013, art. 17, num. 7",
+   "consejo": "Medir las formas de acoso más frecuentes para diseñar la prevención = numeral 7 del artículo 17.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Desarrollar estrategias e instrumentos destinados a promover la convivencia escolar a partir de evaluaciones y seguimiento de las formas de acoso y violencia escolar más frecuentes.",
+     "ubicacion": "Ley 1620 de 2013, art. 17, num. 7"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q407",
+   "caso": "C281",
+   "familia": "NOR-CONV-RUTA",
+   "dificultad": 3,
+   "competencia": "Alcance de la protección frente al acoso: también ante adultos",
+   "enunciado": "Según el artículo 17 de la Ley 1620 de 2013, la respuesta del coordinador es inadecuada porque el establecimiento debe",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "remitir de inmediato el caso a la Policía de Infancia y Adolescencia, porque la conducta de un adulto es un delito.",
+     "j": "Es incorrecta. Presume que la conducta es un delito y salta directamente a la Policía. La Ley 1620 pide proteger a los estudiantes mediante el manual de convivencia y la Ruta, que es la que define a qué instancia se remite según el tipo de situación."
+    },
+    {
+     "l": "B",
+     "t": "proteger a los estudiantes, con el manual y la Ruta, del acoso por parte de compañeros, profesores o directivos.",
+     "j": "Es correcta. El numeral 3 del artículo 17 dice que el manual de convivencia y la Ruta de Atención Integral buscan proteger a los estudiantes contra toda forma de acoso y vulneración de derechos por parte de los demás compañeros, profesores o directivos docentes."
+    },
+    {
+     "l": "C",
+     "t": "esperar a que los acudientes presenten una queja escrita, porque solo así se puede actuar frente a un docente.",
+     "j": "Es incorrecta. La norma no condiciona la protección a una queja escrita de los acudientes. Los estudiantes ya informaron a la orientadora; esperar una formalidad adicional deja a los afectados expuestos y desconoce la responsabilidad de protección del establecimiento."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El coordinador comete un error frecuente: creer que la Ruta de Atención Integral y el manual de convivencia solo cubren conflictos entre estudiantes. El numeral 3 del artículo 17 de la Ley 1620 dice lo contrario: el establecimiento desarrolla la prevención, la promoción y la protección a través del manual y de la Ruta para proteger a los estudiantes contra toda forma de acoso, violencia escolar y vulneración de derechos por parte de los demás compañeros, profesores o directivos docentes. Que el agresor sea un adulto no saca el caso de la Ruta, aunque pueda haber además un trámite disciplinario. La CNSC premia la opción que protege al estudiante dentro del debido proceso, sin exagerar ni dilatar.",
+   "fuente": "Ley 1620 de 2013, art. 17, num. 3",
+   "consejo": "La Ruta y el manual también protegen al estudiante frente a profesores y directivos, no solo frente a compañeros.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Desarrollar los componentes de prevención, promoción y protección a través del manual de convivencia, y la aplicación de la Ruta de Atención Integral para la Convivencia Escolar, con el fin de proteger a los estudiantes contra toda forma de acoso, violencia escolar y vulneración de los derechos humanos, sexuales y reproductivos, por parte de los demás compañeros, profesores o directivos docentes.",
+     "ubicacion": "Ley 1620 de 2013, art. 17, num. 3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q408",
+   "caso": "C282",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "competencia": "Convivencia dentro de la autoevaluación institucional",
+   "enunciado": "De acuerdo con el artículo 17 de la Ley 1620 de 2013, en esa autoevaluación el establecimiento también debe",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "esperar el informe anual del comité municipal de convivencia, que es la instancia que identifica esos factores.",
+     "j": "Es incorrecta. El artículo 17 asigna esta tarea al propio establecimiento educativo, dentro de su autoevaluación institucional. Los comités municipales tienen otras funciones en el sistema, pero no reemplazan la revisión que la institución debe hacer de su propia convivencia."
+    },
+    {
+     "l": "B",
+     "t": "limitarse a los indicadores académicos y dejar los casos de convivencia para la reunión ordinaria del comité.",
+     "j": "Es incorrecta. Separa lo que la ley une: la revisión de la convivencia debe hacerse en los procesos de autoevaluación institucional. Que el comité escolar atienda los casos en sus reuniones no exime al equipo de analizar las condiciones de convivencia del año."
+    },
+    {
+     "l": "C",
+     "t": "revisar las condiciones de convivencia e identificar los factores de riesgo y protectores que inciden en ella.",
+     "j": "Es correcta. El numeral 5 del artículo 17 pide revisar anualmente las condiciones de convivencia escolar e identificar factores de riesgo y factores protectores en los procesos de autoevaluación institucional, con base en la Ruta y en las decisiones del comité escolar."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El numeral 5 del artículo 17 de la Ley 1620 ubica la convivencia dentro de la autoevaluación institucional: el establecimiento debe revisar anualmente las condiciones de convivencia escolar e identificar factores de riesgo y factores protectores en esos procesos, con base en la implementación de la Ruta de Atención Integral y en las decisiones que adopte el comité escolar de convivencia. Por eso el reporte del comité sobre ciberacoso y peleas debe entrar en el análisis. La palabra clave del enunciado es «también»: la autoevaluación no puede quedarse en lo académico. Los distractores trasladan la tarea a otra instancia o la separan de la autoevaluación.",
+   "fuente": "Ley 1620 de 2013, art. 17, num. 5",
+   "consejo": "Autoevaluación institucional = también convivencia: factores de riesgo y factores protectores, cada año.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Revisar anualmente las condiciones de convivencia escolar del establecimiento educativo e identificar factores de riesgo y factores protectores que incidan en la convivencia escolar, protección de derechos humanos, sexuales y reproductivos, en los procesos de autoevaluación institucional o de certificación de calidad",
+     "ubicacion": "Ley 1620 de 2013, art. 17, num. 5"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q409",
+   "caso": "C283",
+   "familia": "DIS-DISENO",
+   "dificultad": 3,
+   "competencia": "Tipos de problemas de diseño según su estructura",
+   "enunciado": "Según la clasificación de problemas de diseño de las Orientaciones Curriculares (2022), el reto corresponde a un problema",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "fuertemente estructurado, porque la docente propone el reto y orienta la totalidad de los procesos.",
+     "j": "Es incorrecta. En los problemas fuertemente estructurados la definición es clara y completa, las condiciones son conocidas y hay conocimientos previos de los temas. En el caso la definición se construye con los estudiantes y faltan condiciones y temas, así que no cumple ese tipo."
+    },
+    {
+     "l": "B",
+     "t": "medianamente estructurado, porque la definición es parcial y se construye con la participación del grupo.",
+     "j": "Es correcta. La Tabla 2 describe el problema medianamente estructurado con definición difusa y parcial, propuesto por los docentes con participación de los estudiantes, con condiciones conocidas de manera incompleta, algunos temas conocidos y sin soluciones previas, aunque el docente puede dar pistas."
+    },
+    {
+     "l": "C",
+     "t": "débilmente estructurado, porque nadie conoce una solución previa y cada grupo creará la suya propia.",
+     "j": "Es incorrecta. Desconocer soluciones también ocurre en el problema medianamente estructurado. En el débilmente estructurado no hay definición del problema y suele ser el propio estudiante quien identifica la necesidad; aquí la docente plantea el reto y da pistas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Para clasificar un problema de diseño hay que mirar varias condiciones a la vez, no una sola. En el caso: la docente propone el reto, pero la formulación se construye con los estudiantes; las condiciones se conocen de manera incompleta; hay conocimiento de algunos temas; no se conocen soluciones, aunque la docente da pistas. Todo eso coincide con el problema medianamente estructurado de la Tabla 2 de las Orientaciones Curriculares. El distractor del problema débilmente estructurado toma un solo rasgo, la ausencia de soluciones, y olvida que en ese tipo no hay definición del problema y es el propio estudiante quien identifica la necesidad. Lea todas las pistas del caso antes de elegir.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2",
+   "consejo": "Fuerte = todo definido por el docente; medio = definición parcial y compartida, con pistas; débil = el estudiante define el problema.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Medianamente estructurados Definición difusa y parcial del problema. Los problemas los proponen los docentes con participación de los estudiantes. Se conocen de manera incompleta las condiciones y restricciones del problema. Hay conocimiento de algunos de los temas a abordar.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "No se conocen soluciones o alternativas de solución, pero el docente puede dar pistas para su desarrollo.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Débilmente estructurados No hay definición del problema. Suele ser el propio estudiante quien identifica la necesidad y propone los problemas.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q410",
+   "caso": "C284",
+   "familia": "DIS-DISENO",
+   "dificultad": 2,
+   "competencia": "Secuencia de trabajo ante un problema de diseño",
+   "enunciado": "Según las Orientaciones Curriculares (2022), después de problematizar las variables, el paso que el segundo grupo debe dar a continuación es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "conceptualizar las variables, es decir, definir en sus propias palabras cada condición que deben atender.",
+     "j": "Es correcta. Las Orientaciones proponen que, una vez planteado el problema, los estudiantes primero problematicen las variables y luego las conceptualicen, definiendo en sus propias palabras cada una de las condiciones que deben atender para resolverlo."
+    },
+    {
+     "l": "B",
+     "t": "seleccionar la alternativa más viable, es decir, elegir la idea que de acuerdo con sus capacidades pueden construir.",
+     "j": "Es incorrecta. Seleccionar la alternativa es el cuarto paso y requiere que antes existan varias ideas. El grupo apenas identificó las variables; todavía debe definirlas y luego idear múltiples soluciones antes de escoger la más viable."
+    },
+    {
+     "l": "C",
+     "t": "construir un modelo funcional, es decir, pasar directamente al prototipo para evaluar si la solución sirve.",
+     "j": "Es incorrecta. Construir modelos o prototipos es el último paso de la secuencia. Saltar a él repite el error del primer grupo, que empezó a construir sin conceptualizar el problema ni comparar ideas de solución."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las Orientaciones Curriculares proponen una secuencia para trabajar un problema de diseño o rediseño: 1) problematizar las variables; 2) conceptualizarlas, definiendo en sus propias palabras cada condición; 3) idear múltiples soluciones; 4) seleccionar la más viable; 5) representar las propuestas; 6) construir modelos funcionales o prototipos. El segundo grupo ya hizo el primer paso al enumerar variables, así que el siguiente es conceptualizarlas. El primer grupo saltó directamente al final, lo que suele terminar en soluciones poco pensadas. En la prueba, ubique en qué punto de la secuencia está el caso y busque el paso inmediatamente siguiente, no uno posterior.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2",
+   "consejo": "Problematizar → conceptualizar → idear → seleccionar → representar → construir.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Una vez planteado el problema de diseño o rediseño, niñas, niños y jóvenes, deberán: 1) Problematizar las variables del problema, ya sea de manera individual o en equipo; 2) Conceptualizar estas variables, es decir, definir en sus propias palabras cada una de las condiciones que debe atender para resolverlo;",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K083",
+   "ficha": "F42",
+   "familia": "DIS-CTS",
+   "dificultad": 1,
+   "competencia": "Alcance formativo de la estrategia con enfoque CTS",
+   "enunciado": "Según las Orientaciones Curriculares (2022), el uso del enfoque CTS como estrategia didáctica",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "no pretende una formación temprana, pues el debate ético se reserva para los grados de la media.",
+     "j": "Es incorrecta. El documento dice exactamente lo contrario: el enfoque CTS sí pretende una formación crítica y temprana. La confusión suele venir de la estrategia de diseño y rediseño, de la que sí se dice que no pretende ser una formación temprana de diseñadores."
+    },
+    {
+     "l": "B",
+     "t": "sí pretende una formación crítica y temprana sobre los problemas que genera la tecnología.",
+     "j": "Es correcta. Las Orientaciones subrayan que el uso del enfoque CTS como estrategia didáctica sí pretende una formación crítica y temprana sobre estos problemas, y por eso incluye deliberaciones y debates argumentados sobre aspectos críticos de la tecnología."
+    },
+    {
+     "l": "C",
+     "t": "pretende ante todo una formación técnica, centrada en el uso eficiente de los productos.",
+     "j": "Es incorrecta. El uso eficiente de productos corresponde a una visión instrumental que el enfoque CTS justamente busca superar. La estrategia se centra en la reflexión crítica sobre los impactos de la tecnología en la vida individual, social y ambiental."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Este ítem evalúa un contraste fino entre dos estrategias didácticas de las Orientaciones Curriculares. Del diseño y el rediseño, el documento dice que no son ni pretenden ser una formación temprana de diseñadores. Del enfoque CTS dice lo contrario: sí pretende una formación crítica y temprana sobre los problemas que la tecnología genera, y por eso las deliberaciones y los debates argumentados hacen parte de la estrategia. Es decir, la reflexión ética y política sobre la tecnología empieza desde los primeros grados, adaptada a cada edad. Los distractores reservan el debate para la media o reducen el enfoque a la eficiencia técnica, dos lecturas que el documento no respalda.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4",
+   "consejo": "Diseño: no pretende formar diseñadores temprano. CTS: sí pretende una formación crítica y temprana.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Es importante subrayar que el uso del enfoque CTS como estrategia didáctica si pretende una formación crítica y temprana sobre estos problemas.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "deliberaciones y debates argumentados sobre aspectos críticos de la tecnología y la informática hacen parte de esta estrategia didáctica",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K084",
+   "ficha": "F42",
+   "familia": "DIS-CTS",
+   "dificultad": 2,
+   "competencia": "Puntos de partida de una ATE con enfoque CTS",
+   "enunciado": "Una docente quiere iniciar una ATE con enfoque CTS desde un producto cuyos efectos aún no son visibles, y no desde un problema ya presente. Según las Orientaciones Curriculares (2022), una pregunta coherente con ese inicio es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "¿Cómo ha contaminado los ríos de la región el vertimiento de desechos plásticos en la última década?",
+     "j": "Es incorrecta. La contaminación por plásticos es un ejemplo que el documento da para el otro punto de partida: un problema ya generado por la tecnología en el ambiente. Sería la respuesta si la docente quisiera iniciar desde un problema visible, no desde efectos futuros."
+    },
+    {
+     "l": "B",
+     "t": "¿Cuáles son las piezas de un celular y qué función cumple cada una en su circuito electrónico interno?",
+     "j": "Es incorrecta. Identificar piezas y funciones corresponde al análisis artefactual de un producto, no a la reflexión crítica sobre sus impactos sociales. Puede ser útil en otra estrategia, pero no abre una deliberación CTS sobre efectos que aún no se ven."
+    },
+    {
+     "l": "C",
+     "t": "¿De qué modo la inteligencia artificial restringirá las libertades humanas y cómo se puede reducir ese impacto?",
+     "j": "Es correcta. Las Orientaciones proponen comenzar desde la evaluación de un producto tecnológico cuyos efectos aún no son visibles en la sociedad o el ambiente, y dan como ejemplo preguntarse de qué modo la inteligencia artificial restringirá las libertades humanas."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares reconocen dos maneras de iniciar la estrategia con enfoque CTS. Una parte de un problema ya generado por la tecnología en el ambiente del estudiante, como la contaminación de los ríos con plásticos o la reducción de la vida familiar por el uso de pantallas. La otra parte de la evaluación de un producto cuyos efectos aún no son visibles, con preguntas como de qué modo la inteligencia artificial restringirá las libertades humanas. La docente eligió la segunda, así que la pregunta debe mirar hacia efectos futuros. La pregunta sobre las piezas del celular no es CTS: es análisis artefactual. La palabra clave del enunciado es «aún no son visibles».",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4",
+   "consejo": "CTS: o un problema que ya se ve (plásticos en los ríos) o un efecto que aún no se ve (inteligencia artificial).",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "De otro lado, se puede comenzar desde la evaluación de un producto tecnológico cuyos efectos aún no son visibles en la sociedad o el ambiente",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "¿De qué modo la inteligencia artificial restringirá las libertades humanas y cómo reducir este impacto?",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Para el uso de esta estrategia se puede iniciar, por un lado, partiendo de un problema generado por la tecnología o la informática en el ambiente que atañe al estudiante o a una población en particular",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4 Enfoque CTS"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q411",
+   "caso": "C285",
+   "familia": "DIS-CTS",
+   "dificultad": 2,
+   "competencia": "Desempeños de Tecnología y sociedad en 8.° y 9.°",
+   "enunciado": "En la Guía 30 (8.° y 9.°, componente Tecnología y sociedad), el desempeño que la actividad evidencia de manera más completa es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "Analizo la importancia y el papel que juegan las patentes y los derechos de autor en el desarrollo tecnológico.",
+     "j": "Es incorrecta. Es un desempeño real del mismo componente y grupo de grados, pero se refiere a la propiedad intelectual. La actividad no indaga por patentes ni derechos de autor, sino por cambios culturales en la familia y por los intereses económicos detrás de las aplicaciones."
+    },
+    {
+     "l": "B",
+     "t": "Utilizo responsablemente productos tecnológicos, valorando sus efectos potenciales sobre mi salud y el ambiente.",
+     "j": "Es incorrecta. También es un desempeño de 8.° y 9.°, pero apunta al uso responsable propio y a los efectos en la salud y el ambiente. La actividad no evalúa cómo usa cada estudiante el celular, sino cómo cambió la cultura y quién se beneficia de ese cambio."
+    },
+    {
+     "l": "C",
+     "t": "Analizo y explico la influencia de las TIC en los cambios culturales y sociales y los intereses de grupos sociales.",
+     "j": "Es correcta. La Guía 30 incluye para 8.° y 9.° analizar y explicar la influencia de las TIC en los cambios culturales, individuales y sociales, así como los intereses de grupos sociales en la producción e innovación tecnológica: las dos partes que la actividad trabaja."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La actividad tiene dos partes: las entrevistas indagan cómo cambió la comunicación familiar con la llegada del celular y las redes, y la investigación pregunta qué empresas se benefician de que los jóvenes pasen más horas en ellas. El desempeño de la Guía 30 para 8.° y 9.° que recoge ambas es el que pide analizar y explicar la influencia de las tecnologías de la información y la comunicación en los cambios culturales, individuales y sociales, así como los intereses de grupos sociales en la producción e innovación tecnológica. Los distractores son desempeños reales del mismo componente, por eso son atractivos, pero cubren otro aspecto. Pregunte siempre qué evidencia exactamente la actividad.",
+   "fuente": "Guía 30 MEN (2008), 8.° y 9.°, Tecnología y sociedad",
+   "consejo": "Cambios culturales por las TIC + intereses de grupos sociales = desempeño de Tecnología y sociedad en 8.° y 9.°",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Analizo y explico la influencia de las tecnologías de la información y la comunicación en los cambios culturales, individuales y sociales, así como los intereses de grupos sociales en la producción e innovación tecnológica.",
+     "ubicacion": "Guía 30 MEN (2008), Octavo a Noveno, Tecnología y sociedad"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q412",
+   "caso": "C286",
+   "familia": "RC-FORM",
+   "dificultad": 3,
+   "competencia": "Problema de dos pasos con porcentajes y agrupamientos",
+   "enunciado": "¿Cuántos de los computadores dañados deben repararse, como mínimo, para lograrlo?",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "8 computadores",
+     "j": "Es incorrecta. Resulta de calcular cuántos estudiantes quedan sin puesto si cada computador atiende a una pareja (62 − 2 × 27 = 8) y tomar esa cifra como computadores. Esos 8 estudiantes forman 4 parejas, así que solo se necesitan 4 equipos."
+    },
+    {
+     "l": "B",
+     "t": "4 computadores",
+     "j": "Es correcta. El 25 % de 36 son 9 equipos dañados, así que funcionan 27. Los 62 estudiantes forman 31 parejas y cada una necesita un computador: 31 − 27 = 4. Basta con reparar 4 de los 9 equipos dañados para cumplir la condición."
+    },
+    {
+     "l": "C",
+     "t": "9 computadores",
+     "j": "Es incorrecta. Corresponde a reparar todos los equipos dañados, que es el 25 % de 36. Eso también cumpliría la condición, pero la pregunta pide el mínimo, y con 4 reparaciones ya hay un computador funcionando para cada una de las 31 parejas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El problema exige dos pasos y una lectura cuidadosa de «como mínimo». Primero, se calcula cuántos equipos funcionan: el 25 % de 36 es 9, de modo que hay 27 computadores en servicio. Segundo, se calcula cuántos se necesitan: 62 estudiantes en parejas forman 31 parejas, y cada una requiere un equipo. La diferencia, 31 − 27, da 4 computadores que deben repararse. Los distractores corresponden a errores típicos: confundir estudiantes sin puesto con computadores faltantes (8) y responder con el total de dañados (9), que cumple la condición pero no es el mínimo. En razonamiento cuantitativo, identifique primero la unidad que se cuenta: aquí son parejas, no estudiantes.",
+   "fuente": "Razonamiento cuantitativo: porcentajes y agrupamientos (elaboración propia)",
+   "consejo": "Define la unidad que cuentas (parejas, no estudiantes) y fíjate si piden el mínimo."
+  }
+ ]
+}
