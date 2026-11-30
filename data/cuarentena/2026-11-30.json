@@ -1,0 +1,52 @@
+{
+ "id": "2026-11-30",
+ "fecha": "2026-11-30",
+ "casos": [
+  {
+   "id": "C292",
+   "titulo": "Del ingreso al diagnóstico",
+   "texto": "Para una ATE de análisis de productos tecnológicos, los estudiantes de 9.° visitan el hospital de Yopal y estudian cómo funciona el servicio de salud desde que un paciente llega a urgencias hasta que es atendido y recibe un diagnóstico: el registro, la clasificación, las salas, el personal, los equipos y el software de historias clínicas, y la forma como todo eso se coordina."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q418",
+   "caso": "C292",
+   "familia": "DIS-CONC",
+   "dificultad": 2,
+   "competencia": "Artefacto, proceso o sistema en los ejemplos de las Orientaciones",
+   "enunciado": "En los ejemplos que dan las Orientaciones Curriculares (2022) para esta estrategia, lo que analizan los estudiantes corresponde a",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "un artefacto tecnológico, porque el software de historias clínicas es el producto central del servicio.",
+     "j": "Es incorrecta. El software es solo una de las partes que estudian los estudiantes. Las Orientaciones ubican los programas computacionales entre los artefactos, pero aquí se analiza todo el servicio de salud, con personas, espacios, equipos y procedimientos que se coordinan entre sí."
+    },
+    {
+     "l": "B",
+     "t": "un proceso tecnológico, porque se estudia la secuencia de pasos que vive el paciente desde que llega.",
+     "j": "Es incorrecta. Es el distractor más cercano, porque el servicio incluye pasos en secuencia. Sin embargo, el documento pone como ejemplo de sistema tecnológico precisamente el funcionamiento del sistema de salud desde que llegamos hasta que somos atendidos y nos dan un diagnóstico."
+    },
+    {
+     "l": "C",
+     "t": "un sistema tecnológico, porque se estudia cómo se organizan e interactúan las partes del servicio.",
+     "j": "Es correcta. Las Orientaciones mencionan como ejemplo de sistema tecnológico el funcionamiento del servicio de salud desde que llegamos hasta que somos atendidos y nos dan un diagnóstico. El caso estudia justamente cómo se organizan e interactúan registro, personal, salas, equipos y software."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares dan ejemplos de los tres tipos de producto que se pueden analizar: artefactos como el bolígrafo, la licuadora o un programa computacional; procesos como la manera de construir una casa; y sistemas como la manera en que llega el agua a la casa o el funcionamiento del servicio de salud desde que llegamos hasta que somos atendidos y nos dan un diagnóstico. El caso reproduce este último ejemplo. La palabra clave es que los estudiantes estudian cómo se coordinan muchas partes distintas, no un objeto aislado ni solo una secuencia de pasos. Recuerde: cuando el análisis abarca la organización de varios componentes que interactúan, se trata de un sistema.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.3",
+   "consejo": "Muchas partes que se coordinan (personas, espacios, equipos, software) = sistema tecnológico.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "o un sistema tecnológico al analizar la manera cómo llega el agua a la casa, la organización de los puentes peatonales en una vía de alta velocidad, o el funcionamiento del servicio sistema de salud desde que llegamos hasta que somos atendidos y nos dan un diagnóstico.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.3 Análisis de productos tecnológicos"
+    }
+   ],
+   "motivo_cuarentena": "Verificación ciega: 'proceso tecnológico' (B) también resulta defendible, porque el caso describe una secuencia desde la llegada hasta el diagnóstico."
+  }
+ ]
+}
