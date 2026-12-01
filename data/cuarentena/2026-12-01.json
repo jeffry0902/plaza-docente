@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-01",
+ "fecha": "2026-12-01",
+ "casos": [
+  {
+   "id": "C308",
+   "titulo": "El simulador de circuitos con roles",
+   "texto": "Para que sus estudiantes de 7.° apliquen lo aprendido sobre circuitos eléctricos, la docente de Tecnología e Informática usa un juego digital de simulación que ya existe y que tiene reglas, metas por nivel y ayudas para completar las tareas. En cada equipo asigna roles (diseñador, verificador y vocero) para mantener el interés, y el juego incluye animaciones y sonidos. Un practicante le pregunta qué estrategia didáctica de las Orientaciones Curriculares está aplicando."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q434",
+   "caso": "C308",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Diferenciar el aprendizaje basado en juegos, la gamificación y los juegos serios",
+   "enunciado": "De acuerdo con las Orientaciones Curriculares de Tecnología e Informática (2022), la docente está aplicando",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "gamificación, porque usa reglas, niveles y roles de juego para motivar actividades de aula que no son un juego.",
+     "j": "Es incorrecta. En la gamificación no se utilizan directamente juegos, sino sus elementos, como puntos o niveles, dentro de actividades ordinarias. Aquí la docente usa un juego completo que ya existe; la opción sería correcta si solo añadiera puntos y niveles a una guía de trabajo."
+    },
+    {
+     "l": "B",
+     "t": "juegos serios, porque emplea un juego digital con fines educativos para desarrollar una habilidad específica del área.",
+     "j": "Es incorrecta. Los juegos serios exigen la creación de juegos originales para un conocimiento o habilidad específica, con etapas de diseño propias. La docente no creó el juego: usa uno existente. Sería correcta si el curso diseñara su propio juego desde el análisis de usuarios."
+    },
+    {
+     "l": "C",
+     "t": "aprendizaje basado en juegos, porque usa un juego que ya existe para aplicar conceptos, con reglas, metas y roles.",
+     "j": "Es correcta. Las Orientaciones definen el ABJ como el uso de juegos que ya existen y que permiten aplicar los conceptos aprendidos, con una estructura de reglas, metas y ayudas, la asignación de roles y recursos digitales como animaciones y audio."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La clave está en dos detalles del caso: el juego ya existe y se usa para aplicar conceptos aprendidos. Las Orientaciones Curriculares describen el aprendizaje basado en juegos como la implementación de juegos que ya existen y que permiten aplicar los conceptos, con reglas, metas, ayudas, roles y recursos digitales. La gamificación, en cambio, no usa juegos directamente sino sus elementos, y los juegos serios requieren crear juegos originales. Las tres estrategias se parecen, por eso la CNSC las pone juntas: pregúntese si el juego existe, si se crea o si solo se toman sus elementos.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.3",
+   "consejo": "¿Juego que ya existe? ABJ. ¿Solo elementos de juego? Gamificación. ¿Juego original creado para un fin? Juego serio.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "El aprendizaje basado en juegos (ABJ), propicia la construcción de conocimiento mediante la implementación de diferentes tipos de juegos que ya existen y que permiten aplicar los conceptos aprendidos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.3"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "2) la asignación de roles a las y los estudiantes para mantener su interés",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.3"
+    }
+   ],
+   "motivo_cuarentena": "Verificación ciega: B (juegos serios) también defendible; un juego digital de simulación con fines educativos puede leerse como juego serio."
+  }
+ ]
+}

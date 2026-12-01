@@ -1,0 +1,859 @@
+{
+ "id": "2026-12-01",
+ "fecha": "2026-12-01",
+ "casos": [
+  {
+   "id": "C305",
+   "titulo": "La mamá que quiere compartir lo que aprendió",
+   "texto": "La madre de Samuel, estudiante de 5.° con discapacidad auditiva, cuenta en la reunión de seguimiento del PIAR que en casa aprendió estrategias para comunicarse con su hijo y ofrece compartirlas en la escuela de familias de la institución. El coordinador responde que la escuela de familias es solo para charlas de profesionales invitados y que las familias de estudiantes con discapacidad deben limitarse a asistir a las reuniones del PIAR. La docente de Tecnología e Informática, que acompaña el caso, consulta el Decreto 1421 de 2017."
+  },
+  {
+   "id": "C306",
+   "titulo": "El manual se ajusta en vacaciones",
+   "texto": "El rector de una institución oficial de Yopal anuncia que, para agilizar, revisará el manual de convivencia y el sistema institucional de evaluación durante las vacaciones, solo con los coordinadores, y que en adelante hará esa revisión cada tres años. La docente de Tecnología e Informática, representante de los docentes, recuerda que la Ley 1620 de 2013 fija responsabilidades del rector en el Sistema Nacional de Convivencia Escolar."
+  },
+  {
+   "id": "C307",
+   "titulo": "Mi tarea es solo reportar",
+   "texto": "El comité escolar de convivencia invita a todos los docentes a responder la evaluación del clima escolar y a una jornada para construir los ajustes del manual de convivencia. El docente de Tecnología e Informática se excusa: «Eso es tarea del comité y de orientación escolar; mi responsabilidad en convivencia es solo identificar y reportar los casos de acoso»."
+  },
+  {
+   "id": "C309",
+   "titulo": "La historia del inventor llanero",
+   "texto": "El docente de Tecnología e Informática de 9.° propone un proyecto de narrativa transmedia: todo el curso parte de un núcleo narrativo común, la historia de un inventor llanero; luego los grupos desarrollan narrativas paralelas, las organizan de forma hipertextual, construyen mundos narrativos relacionados entre sí y terminan con una producción en multimedios. En el consejo académico le preguntan qué papel cumple él durante el proyecto."
+  },
+  {
+   "id": "C310",
+   "titulo": "¿Cuántos grados tiene la básica?",
+   "texto": "En la reunión de padres de 9.°, un acudiente afirma que la educación básica obligatoria va de primero a undécimo y que cada colegio escoge libremente qué áreas enseña. La docente de Tecnología e Informática, directora de grupo, quiere aclarar la confusión con la Ley 115 de 1994."
+  },
+  {
+   "id": "C311",
+   "titulo": "La unidad del recibo de la luz",
+   "texto": "El docente de Tecnología e Informática de 8.° diseña una unidad en la que los estudiantes calculan el consumo eléctrico de sus hogares a partir del recibo, comparan alternativas para reducirlo y diagnostican por qué falla un ventilador que no enciende. En el plan de área debe indicar a cuál de los objetivos generales de la educación básica de la Ley 115 de 1994 aporta la unidad de manera más directa, por centrarse en razonar para resolver problemas de la tecnología y de la vida cotidiana."
+  },
+  {
+   "id": "C312",
+   "titulo": "Los cuentos digitales solo en castellano",
+   "texto": "En una sede rural de Yopal, varios estudiantes de 4.° pertenecen a una comunidad indígena con tradición lingüística propia. La docente de Tecnología e Informática propone que los cuentos digitales del proyecto de área se escriban y graben solo en castellano, «para reforzar el idioma», y que la lengua de la comunidad se deje para la casa. Un docente de la sede le pide revisar los objetivos del ciclo de primaria en la Ley 115 de 1994."
+  },
+  {
+   "id": "C313",
+   "titulo": "¿La misma ciencia en 1.° que en 5.°?",
+   "texto": "En la jornada de planeación de primaria, un docente propone que los conceptos científicos y tecnológicos de la unidad sobre máquinas simples se enseñen con la misma profundidad de 1.° a 5.°, «para que nadie se atrase». La docente de Tecnología e Informática lee dos literales del artículo 21 de la Ley 115 de 1994: «f) La comprensión básica del medio físico, social y cultural en el nivel local, nacional y universal, de acuerdo con el desarrollo intelectual correspondiente a la edad;» y «g) La asimilación de conceptos científicos en las áreas de conocimiento que sean objeto de estudio, de acuerdo con el desarrollo intelectual y la edad;»."
+  },
+  {
+   "id": "C314",
+   "titulo": "¿Cerramos el aula virtual?",
+   "texto": "Al volver a la presencialidad plena, el coordinador de una institución de Yopal propone cerrar el aula virtual del área de Tecnología e Informática, «porque los ambientes virtuales solo sirven para la educación a distancia». La docente del área usa esa aula para foros, simulaciones y actividades colaborativas que complementan sus clases en la sala de informática y quiere responder con las Orientaciones Curriculares."
+  },
+  {
+   "id": "C315",
+   "titulo": "Primero los colores y los personajes",
+   "texto": "Un docente de Tecnología e Informática va a diseñar un ambiente virtual de aprendizaje para 6.° sobre el uso responsable de internet. Dedica la primera semana a escoger la paleta de colores, los fondos y un personaje animado que guíe a los estudiantes, y deja para después la definición del enfoque pedagógico y de las actividades. Su jefe de área le sugiere revisar el orden con las Orientaciones Curriculares."
+  },
+  {
+   "id": "C316",
+   "titulo": "La ATE de la bicicleta no tiene los cuatro",
+   "texto": "Una docente presenta al jefe de área una ATE para 6.° sobre el análisis de la bicicleta, centrada en los componentes «Naturaleza y evolución de la T&I» y «Tecnología, informática y sociedad», y explica por qué escogió esos dos. El jefe de área la devuelve con una observación: «Toda ATE debe trabajar los cuatro componentes del área; complete los otros dos antes de aplicarla»."
+  },
+  {
+   "id": "C317",
+   "titulo": "Las catorce evidencias en dos semanas",
+   "texto": "Para una ATE de dos semanas en 8.° sobre el diseño de un empaque biodegradable, un docente copia en su planeación las catorce evidencias de aprendizaje que trae la tabla del grado en las Orientaciones Curriculares, «para no dejar nada por fuera». La coordinadora académica le pregunta si eso es lo que sugiere el documento."
+  },
+  {
+   "id": "C318",
+   "titulo": "Sin internet no hay tecnología",
+   "texto": "Una sede rural de Yopal no tiene conectividad y solo cuenta con un aula, una huerta escolar, herramientas básicas de taller y tres computadores sin internet. Un docente nuevo sostiene que allí no se puede desarrollar el área de Tecnología e Informática hasta que llegue la conexión, porque «el único ambiente propio del área es la sala de informática con internet»."
+  },
+  {
+   "id": "C319",
+   "titulo": "Mi propia escala de letras",
+   "texto": "Un docente de Tecnología e Informática que llega trasladado a una institución de Yopal anuncia que en su área calificará con una escala de letras de la A a la E, distinta de la que adoptó la institución en su sistema de evaluación, «porque cada docente es autónomo para evaluar». Explica que la escala la dará a conocer a los estudiantes el primer día de clase."
+  },
+  {
+   "id": "C320",
+   "titulo": "Lo que mostró la encuesta de clima",
+   "texto": "Al analizar la encuesta de clima escolar, el comité escolar de convivencia de una institución de Yopal identifica que en 9.° hay riesgo de que aparezcan situaciones de ciberacoso, asociado al uso de redes sin acompañamiento en las familias. Aún no se ha reportado ningún caso. El comité decide diseñar acciones específicas para ese grado y un protocolo para atender de manera oportuna ese tipo de situaciones, si llegan a ocurrir."
+  },
+  {
+   "id": "C321",
+   "titulo": "Los protocolos ya se aprobaron",
+   "texto": "Al cierre del año, la información del sistema de convivencia muestra que en una institución de Yopal aumentaron las situaciones que afectan la convivencia en 6.°. La docente de Tecnología e Informática propone en el comité escolar de convivencia revisar los protocolos de la Ruta de Atención Integral y el manual de convivencia. Otro integrante se opone: «Los protocolos se aprobaron hace dos años y no se pueden tocar hasta la próxima reforma del PEI»."
+  },
+  {
+   "id": "C322",
+   "titulo": "Educación para la sexualidad desde preescolar",
+   "texto": "En una institución de Yopal, un grupo de acudientes pide al comité escolar de convivencia que el proyecto pedagógico de educación para la sexualidad y construcción de ciudadanía empiece solo en 6.° y que cada familia decida si su hijo participa. La docente de Tecnología e Informática, integrante del comité, consulta el Decreto 1965 de 2013 para saber qué le corresponde al comité frente a esos proyectos."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F44",
+   "familia": "DIS-DIDAC",
+   "titulo": "Ambientes de aprendizaje y diseño de ATE (Orientaciones 2022, 4.5)",
+   "lectura": "El numeral 4.5 de las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022) explica cómo diseñar los ambientes de aprendizaje del área. Un ambiente de aprendizaje es una relación pedagógica intencional que el docente concibe y dispone para que los estudiantes interactúen y logren cambios cognitivos, actitudinales y de habilidades; en él se articulan las estrategias didácticas y el diseño de las Actividades Tecnológicas Escolares (ATE). Los ambientes virtuales no son exclusivos de la educación a distancia: enriquecen la clase presencial y amplían la realidad física, no la reemplazan, y su diseño parte de un enfoque pedagógico y de estrategias didácticas, no de la interfaz. Las ATE, tomadas del documento del MEN de 1996, se fundamentan en la identificación y solución de problemas concretos que combinan la acción con la reflexión. Para diseñarlas, el documento sugiere: considerar las características cognitivas, físicas, morales y sociales del grado, para adecuar el lenguaje, los saberes previos y las secuencias; definir cuál o cuáles de los cuatro componentes se abordan, sin que cada ATE deba incluir los cuatro; definir las competencias a favorecer; y elegir las evidencias más acordes con la ATE, sin abordarlas todas. Los ambientes del área pueden ser laboratorios, talleres, aulas, museos, ambientes virtuales u offline. En la prueba, desconfíe de las opciones que reducen la tecnología al computador o que exigen cubrirlo todo en una sola actividad.",
+   "puntos": [
+    "Ambiente de aprendizaje: situaciones que el docente concibe y dispone con una intencionalidad de aprendizaje.",
+    "El ambiente virtual enriquece la clase presencial; lo digital amplía lo físico, no lo reemplaza.",
+    "Un AVA se diseña desde el enfoque pedagógico y las estrategias didácticas; la interfaz viene después.",
+    "ATE: identificación y solución de problemas concretos que combinan la acción con la reflexión.",
+    "Diseño de ATE: características del grado, componentes a abordar, competencias y evidencias más acordes.",
+    "Ambientes del área: laboratorios, talleres, aulas, museos, ambientes virtuales u offline."
+   ],
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "fundamentadas en el proceso de identificación y solución de problemas concretos que exijan la combinación de la acción con la reflexión",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Considerar las características cognitivas, físicas, morales y sociales del grado o conjunto de grados para las que se va a realizar la ATE.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "En los ambientes de aprendizaje de la tecnología se articulan las estrategias, tal como se presentaron previamente y el diseño de las ATE.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.1"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q431",
+   "caso": "C305",
+   "familia": "PED-INCL",
+   "dificultad": 2,
+   "competencia": "Participación de las familias en la educación inclusiva",
+   "enunciado": "Según el artículo 2.3.3.5.2.3.11 del Decreto 1075 de 2015 (Decreto 1421 de 2017), frente al ofrecimiento de la madre lo procedente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reconocer y valorar los saberes de la madre, y vincularla a la escuela de familias para fortalecer una comunidad incluyente.",
+     "j": "Es correcta. El decreto obliga a los establecimientos a reconocer y valorar las prácticas y saberes de las familias y a promover su participación, entre otros medios, aprovechando la escuela de familias para fortalecer una comunidad educativa cada vez más incluyente."
+    },
+    {
+     "l": "B",
+     "t": "limitar la participación de la madre a las reuniones del PIAR, porque allí se acuerdan los ajustes que requiere su hijo.",
+     "j": "Es incorrecta. Las reuniones del PIAR son un espacio de participación, pero no el único. La norma pide desarrollar estrategias de vinculación de las familias, como las redes de familias inclusivas y la escuela de familias, no reducirlas al seguimiento individual."
+    },
+    {
+     "l": "C",
+     "t": "remitir a la madre a la secretaría de educación, que es la entidad encargada de asesorar a las familias de estos estudiantes.",
+     "j": "Es incorrecta. La secretaría también acompaña a las familias, pero el decreto asigna esa tarea tanto a los establecimientos como a las secretarías. Remitirla desconoce que el colegio debe valorar sus saberes y vincularla a sus propios espacios, como la escuela de familias."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La palabra clave del caso es que la madre ofrece sus saberes y el coordinador la restringe a las reuniones del PIAR. El artículo 2.3.3.5.2.3.11 dice que los establecimientos y las secretarías deberán reconocer y valorar las prácticas y saberes de las familias y promover su participación, entre otros medios, con el aprovechamiento de la escuela de familias para fortalecer una comunidad educativa cada vez más incluyente. Por eso lo procedente es vincularla. En la CNSC, la familia del estudiante con discapacidad es corresponsable y tiene un rol activo: desconfíe de las opciones que la reducen a firmar actas o que trasladan toda la responsabilidad a otra entidad.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.11 (Decreto 1421 de 2017)",
+   "consejo": "Familias de estudiantes con discapacidad: se reconocen sus saberes y se vinculan con redes de familias, escuela de familias e instancias escolares.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Los establecimientos y las secretarías deberán reconocer y valorar las prácticas y saberes de las familias y desarrollar estrategias enfocadas a promover su participación y vinculación en el proceso educativo de los estudiantes",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.11"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "ii) el aprovechamiento de la escuela de familias para fortalecer una comunidad educativa cada vez más incluyente",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.11"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q432",
+   "caso": "C306",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Responsabilidades del rector en el Sistema Nacional de Convivencia Escolar",
+   "enunciado": "De acuerdo con el artículo 18 de la Ley 1620 de 2013, la objeción de la docente se sustenta en que al rector le corresponde",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "liderar cada año la revisión del PEI, el manual y el sistema de evaluación, en un proceso participativo con los estudiantes.",
+     "j": "Es correcta. El numeral 3 del artículo 18 dice que el rector debe liderar la revisión y ajuste del PEI, el manual de convivencia y el sistema institucional de evaluación anualmente, en un proceso participativo que involucre a los estudiantes y a la comunidad educativa."
+    },
+    {
+     "l": "B",
+     "t": "revisar el manual con el equipo directivo cuando lo solicite la secretaría, para asegurar su plena coherencia técnica y jurídica.",
+     "j": "Es incorrecta. La ley no condiciona la revisión a una solicitud de la secretaría ni la deja en manos del equipo directivo. Fija una revisión anual y participativa; trabajar solo con coordinadores es justamente lo que la docente cuestiona en la propuesta del rector."
+    },
+    {
+     "l": "C",
+     "t": "liderar la revisión del manual cada tres años, siempre que la comunidad educativa conozca la versión final aprobada.",
+     "j": "Es incorrecta. Socializar la versión final no reemplaza la participación en la revisión, y la ley no habla de tres años sino de una revisión anual. La opción conserva los dos errores de la propuesta del rector: la periodicidad y la falta de participación."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El caso tiene dos condiciones: el rector quiere revisar el manual y el SIEE cada tres años y solo con los coordinadores. El numeral 3 del artículo 18 de la Ley 1620 de 2013 responde a ambas: le corresponde liderar la revisión y ajuste del PEI, el manual de convivencia y el sistema institucional de evaluación anualmente, en un proceso participativo que involucre a los estudiantes y en general a la comunidad educativa. La opción correcta debe recoger las dos palabras clave, anual y participativo. En la CNSC, revise cada condición del enunciado: un distractor suele corregir una parte del error y conservar la otra.",
+   "fuente": "Ley 1620 de 2013, art. 18, num. 3",
+   "consejo": "Rector y Ley 1620: revisión del PEI, manual y SIEE anualmente y con participación de estudiantes y comunidad.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "3. Liderar la revisión y ajuste del proyecto educativo institucional, el manual de convivencia, y el sistema institucional de evaluación anualmente, en un proceso participativo que involucre a los estudiantes y en general a la comunidad educativa, en el marco del Plan de Mejoramiento Institucional.",
+     "ubicacion": "Ley 1620 de 2013, art. 18, num. 3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q433",
+   "caso": "C307",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Responsabilidades de los docentes en el Sistema Nacional de Convivencia Escolar",
+   "enunciado": "Según el artículo 19 de la Ley 1620 de 2013, sobre la afirmación del docente es acertado decir que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reportar los casos es una de sus responsabilidades, y también le corresponde participar en la evaluación del clima y aportar al manual.",
+     "j": "Es correcta. El artículo 19 sí incluye identificar, reportar y hacer seguimiento a los casos, pero añade participar de la evaluación del clima escolar y contribuir a la construcción y aplicación del manual de convivencia. El docente acierta en una parte y omite las demás responsabilidades."
+    },
+    {
+     "l": "B",
+     "t": "tiene razón, porque la ley asigna a los docentes únicamente la identificación, el reporte y el seguimiento de los casos de acoso escolar.",
+     "j": "Es incorrecta. Es una verdad a medias: el numeral 1 asigna esas tareas, pero la lista sigue con transformar las prácticas pedagógicas, participar en la evaluación del clima escolar y contribuir al manual. Por eso no basta con reportar."
+    },
+    {
+     "l": "C",
+     "t": "debe participar solo si es miembro del comité, porque la evaluación del clima y el manual son funciones exclusivas de ese órgano.",
+     "j": "Es incorrecta. La ley asigna estas responsabilidades a los docentes en general, no solo a los que integran el comité escolar de convivencia. El comité lidera procesos, pero eso no convierte la participación de los demás docentes en algo opcional."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El docente dice que su responsabilidad es solo reportar. El artículo 19 de la Ley 1620 de 2013 enumera varias responsabilidades de los docentes: identificar, reportar y hacer seguimiento a los casos; transformar las prácticas pedagógicas; participar de los procesos de formación y de evaluación del clima escolar; y contribuir a la construcción y aplicación del manual de convivencia. Por eso la respuesta acertada reconoce lo que dice bien y corrige lo que omite. La trampa típica de la CNSC es la verdad a medias: una opción que repite una parte correcta de la norma como si fuera toda la norma.",
+   "fuente": "Ley 1620 de 2013, art. 19",
+   "consejo": "Docente y Ley 1620: reportar casos, transformar prácticas, evaluar el clima escolar y contribuir al manual de convivencia.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "3. Participar de los procesos de actualización y de formación docente y de evaluación del clima escolar del establecimiento educativo.",
+     "ubicacion": "Ley 1620 de 2013, art. 19, num. 3"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "4. Contribuir a la construcción y aplicación del manual de convivencia.",
+     "ubicacion": "Ley 1620 de 2013, art. 19, num. 4"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q435",
+   "caso": "C309",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Rol del docente en la estrategia de narrativas transmedia",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática (2022), en esta estrategia el docente actúa como",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "productor de los contenidos multimedia del proyecto, que los estudiantes consumen y analizan luego para escribir sus propias narrativas.",
+     "j": "Es incorrecta. En la estrategia son los estudiantes quienes desarrollan competencias de producción y terminan con una producción en multimedios. Si el docente produce todo y ellos solo consumen, se pierde la construcción narrativa conjunta que propone el documento."
+    },
+    {
+     "l": "B",
+     "t": "narrador de historias, que motiva la curiosidad de los estudiantes y posibilita sus interacciones en una construcción conjunta.",
+     "j": "Es correcta. Las Orientaciones dicen textualmente que el docente toma un rol de narrador de historias, quien motiva la curiosidad de las y los estudiantes y posibilita sus interacciones en un proceso de construcción narrativa conjunta."
+    },
+    {
+     "l": "C",
+     "t": "evaluador externo, que interviene solo al final del proyecto para calificar la producción multimedia de cada grupo.",
+     "j": "Es incorrecta. La evaluación es parte del trabajo docente, pero la estrategia no lo ubica al margen del proceso. Al motivar la curiosidad y posibilitar las interacciones, el docente acompaña todas las etapas, desde el núcleo narrativo común hasta la producción final."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La pregunta pide el rol del docente en las narrativas transmedia. Las Orientaciones Curriculares dicen que el docente toma un rol de narrador de historias, quien motiva la curiosidad de los estudiantes y posibilita sus interacciones en un proceso de construcción narrativa conjunta, mientras ellos desarrollan competencias transmediáticas en cinco etapas: núcleo narrativo común, narrativas paralelas, organización hipertextual, mundos narrativos alternos y producción en multimedios. En la CNSC, las estrategias activas ubican al docente como mediador que motiva y posibilita: desconfíe de las opciones que lo ponen a producir todo o a mirar desde afuera.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.2",
+   "consejo": "Narrativas transmedia: el docente es narrador de historias que motiva y posibilita la construcción narrativa conjunta.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "El docente toma un rol de narrador de historias, quien motiva la curiosidad de las y los estudiantes y posibilita sus interacciones en un proceso de construcción narrativa conjunta.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q436",
+   "caso": "C310",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Definición y duración de la educación básica",
+   "enunciado": "De acuerdo con el artículo 19 de la Ley 115 de 1994, la docente debe explicar que la educación básica obligatoria",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "comprende once grados, de primero a undécimo, y cada institución define sus áreas de acuerdo con su PEI.",
+     "j": "Es incorrecta. Repite el error del acudiente: la básica no llega a undécimo, porque los grados décimo y undécimo corresponden a la media. Además, la ley no deja las áreas a la libre elección, sino que exige un currículo común de áreas fundamentales."
+    },
+    {
+     "l": "B",
+     "t": "comprende nueve grados, y cada institución organiza libremente su currículo sin áreas comunes, de acuerdo con su PEI.",
+     "j": "Es incorrecta. Acierta en el número de grados, pero falla en el currículo: la ley dice que la básica se estructura en torno a un currículo común de áreas fundamentales. El PEI concreta ese currículo, pero no elimina las áreas comunes."
+    },
+    {
+     "l": "C",
+     "t": "comprende nueve grados y se estructura en torno a un currículo común de áreas fundamentales del conocimiento.",
+     "j": "Es correcta. El artículo 19 dice que la educación básica obligatoria comprende nueve grados y se estructurará en torno a un currículo común, conformado por las áreas fundamentales del conocimiento y de la actividad humana."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El acudiente comete dos errores: cuenta once grados y cree que cada colegio elige sus áreas. El artículo 19 de la Ley 115 de 1994 dice que la educación básica obligatoria corresponde a la primaria y la secundaria, comprende nueve grados y se estructurará en torno a un currículo común, conformado por las áreas fundamentales del conocimiento y de la actividad humana. Por eso la respuesta debe corregir las dos cosas. En la CNSC aparecen a menudo opciones que corrigen un dato y conservan el otro error; lea cada parte de la opción contra la norma.",
+   "fuente": "Ley 115 de 1994, art. 19",
+   "consejo": "Básica obligatoria: nueve grados (primaria y secundaria) con currículo común de áreas fundamentales.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "comprende nueve (9) grados y se estructurará en torno a un currículo común, conformado por las áreas fundamentales del conocimiento y de la actividad humana",
+     "ubicacion": "Ley 115 de 1994, art. 19"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q437",
+   "caso": "C311",
+   "familia": "PED-CURR",
+   "dificultad": 2,
+   "competencia": "Objetivos generales de la educación básica en el plan de área",
+   "enunciado": "Según el artículo 20 de la Ley 115 de 1994, el objetivo general al que la unidad aporta de manera más directa es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "fomentar el interés y el desarrollo de actitudes hacia la práctica investigativa de los estudiantes.",
+     "j": "Es incorrecta. Es un objetivo general de la básica y la unidad podría tocarlo, pero el enunciado pide el más directo para una unidad centrada en razonar y resolver problemas. Sería la respuesta si la unidad girara en torno a formular preguntas e indagar."
+    },
+    {
+     "l": "B",
+     "t": "ampliar el razonamiento lógico y analítico para solucionar problemas de la tecnología y la vida cotidiana.",
+     "j": "Es correcta. El literal c) del artículo 20 habla de ampliar y profundizar en el razonamiento lógico y analítico para la interpretación y solución de los problemas de la ciencia, la tecnología y de la vida cotidiana, que es exactamente lo que hace la unidad."
+    },
+    {
+     "l": "C",
+     "t": "propiciar la formación social, ética y moral, y los demás valores del desarrollo humano de cada educando.",
+     "j": "Es incorrecta. También es un objetivo general de la básica, pero la unidad no se centra en valores sino en calcular, comparar y diagnosticar. Sería la respuesta si el énfasis fuera, por ejemplo, la responsabilidad en el uso de la energía como valor."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El enunciado da la palabra clave: la unidad se centra en razonar para resolver problemas de la tecnología y de la vida cotidiana. El literal c) del artículo 20 de la Ley 115 de 1994 fija como objetivo general de la básica ampliar y profundizar en el razonamiento lógico y analítico para la interpretación y solución de los problemas de la ciencia, la tecnología y de la vida cotidiana. Las otras opciones también son objetivos de la básica, por eso no basta con reconocerlos: hay que escoger el que coincide con lo que la unidad hace. En la CNSC, cuando todas las opciones son normas reales, decide el detalle del caso.",
+   "fuente": "Ley 115 de 1994, art. 20, lit. c)",
+   "consejo": "Art. 20 c) Ley 115: razonamiento lógico y analítico para resolver problemas de la ciencia, la tecnología y la vida cotidiana.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "c) Ampliar y profundizar en el razonamiento lógico y analítico para la interpretación y solución de los problemas de la ciencia, la tecnología y de la vida cotidiana;",
+     "ubicacion": "Ley 115 de 1994, art. 20, lit. c)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q438",
+   "caso": "C312",
+   "familia": "PED-CURR",
+   "dificultad": 3,
+   "competencia": "Objetivos específicos del ciclo de primaria y diversidad lingüística",
+   "enunciado": "De acuerdo con el artículo 21 de la Ley 115 de 1994, el proyecto debería orientarse a desarrollar las habilidades comunicativas",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "en lengua castellana, y dejar la lengua materna para el ámbito familiar y comunitario de los estudiantes.",
+     "j": "Es incorrecta. Es la propuesta inicial de la docente. La ley no reserva la lengua materna al hogar: para los grupos étnicos con tradición lingüística propia, el objetivo de la primaria incluye desarrollar las habilidades comunicativas también en esa lengua."
+    },
+    {
+     "l": "B",
+     "t": "en lengua materna, y aplazar el trabajo en lengua castellana hasta la educación básica secundaria.",
+     "j": "Es incorrecta. Corrige el error inicial, pero cae en el contrario. La ley no aplaza el castellano: pide desarrollar las habilidades comunicativas en lengua castellana y también en la lengua materna, de manera simultánea en el ciclo de primaria."
+    },
+    {
+     "l": "C",
+     "t": "en lengua castellana y también en la lengua materna de los estudiantes del grupo étnico.",
+     "j": "Es correcta. El literal c) del artículo 21 fija como objetivo de la primaria el desarrollo de las habilidades comunicativas básicas en lengua castellana y también en la lengua materna, en el caso de los grupos étnicos con tradición lingüística propia."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El caso describe estudiantes de un grupo étnico con tradición lingüística propia en 4.°, es decir, en el ciclo de primaria. El literal c) del artículo 21 de la Ley 115 de 1994 establece el desarrollo de las habilidades comunicativas básicas para leer, comprender, escribir, escuchar, hablar y expresarse correctamente en lengua castellana y también en la lengua materna, en el caso de esos grupos. La palabra clave es «también»: no se trata de escoger una lengua, sino de trabajar ambas. En la CNSC, los distractores suelen corregir un extremo con el extremo contrario; la respuesta correcta integra lo que la norma dice.",
+   "fuente": "Ley 115 de 1994, art. 21, lit. c)",
+   "consejo": "Primaria y grupos étnicos: habilidades comunicativas en castellano y también en la lengua materna.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "c) El desarrollo de las habilidades comunicativas básicas para leer, comprender, escribir, escuchar, hablar y expresarse correctamente en lengua castellana y también en la lengua materna, en el caso de los grupos étnicos con tradición lingüística propia, así como el fomento de la afición por la lectura;",
+     "ubicacion": "Ley 115 de 1994, art. 21, lit. c)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q439",
+   "caso": "C313",
+   "familia": "LC-INF",
+   "dificultad": 2,
+   "competencia": "Inferir la condición común de dos literales de un texto normativo",
+   "enunciado": "A partir de los dos literales que lee la docente, se puede inferir que la propuesta del docente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "no es coherente con el texto, porque ambos literales vinculan lo que se aprende al desarrollo intelectual y la edad.",
+     "j": "Es correcta. Los dos literales repiten la misma condición: la comprensión del medio y la asimilación de conceptos se dan de acuerdo con el desarrollo intelectual y la edad. Enseñar con la misma profundidad en todos los grados desconoce esa condición común."
+    },
+    {
+     "l": "B",
+     "t": "es coherente con el texto, porque ambos literales piden que todos los estudiantes asimilen los mismos conceptos científicos.",
+     "j": "Es incorrecta. Los literales hablan de asimilar conceptos científicos, pero no dicen que deban ser los mismos ni con la misma profundidad. La opción pasa por alto la frase que se repite en los dos: de acuerdo con el desarrollo intelectual y la edad."
+    },
+    {
+     "l": "C",
+     "t": "no es coherente con el texto, porque ambos literales reservan los conceptos científicos para los grados cuarto y quinto.",
+     "j": "Es incorrecta. La conclusión es acertada, pero la razón no está en el texto: ningún literal menciona grados específicos ni reserva los conceptos para el final del ciclo. Es una inferencia que va más allá de lo que dicen los fragmentos leídos."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La pregunta pide una inferencia apoyada en los dos literales. Ambos terminan con una condición casi idéntica: «de acuerdo con el desarrollo intelectual correspondiente a la edad» y «de acuerdo con el desarrollo intelectual y la edad». Si la comprensión y la asimilación dependen del desarrollo y la edad, enseñar con la misma profundidad de 1.° a 5.° no es coherente con el texto. Una de las opciones llega a la conclusión correcta con una razón inventada, y eso la invalida. En lectura crítica, la CNSC evalúa tanto la conclusión como su soporte en el texto: la razón tiene que estar escrita en el fragmento.",
+   "fuente": "Ley 115 de 1994, art. 21, lits. f) y g)",
+   "consejo": "Inferencia válida: conclusión correcta y razón escrita en el texto. Una buena conclusión con una razón inventada es incorrecta.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "g) La asimilación de conceptos científicos en las áreas de conocimiento que sean objeto de estudio, de acuerdo con el desarrollo intelectual y la edad;",
+     "ubicacion": "Ley 115 de 1994, art. 21, lit. g)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q440",
+   "caso": "C314",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Ambientes virtuales de aprendizaje en la clase presencial",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática (2022), la docente puede responder que un ambiente virtual de aprendizaje",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reemplaza la modalidad presencial física, por lo que conviene que siga siendo el espacio principal de trabajo del área.",
+     "j": "Es incorrecta. Defiende el aula virtual, pero con un argumento contrario al documento, que afirma que la realidad digital electrónica no es un reemplazo de la modalidad presencial física sino su ampliación. Cae en el extremo opuesto al del coordinador."
+    },
+    {
+     "l": "B",
+     "t": "es sobre todo un repositorio de archivos, útil para guardar las guías del área aunque no se usen en clase.",
+     "j": "Es incorrecta. Reduce el ambiente virtual a un depósito de documentos. Las Orientaciones lo definen como un espacio digital diseñado intencionalmente, con elementos de interacción, información y co-construcción entre estudiantes y docentes."
+    },
+    {
+     "l": "C",
+     "t": "también enriquece las actividades de clase en entornos físicos, porque integra las TIC con enfoques pedagógicos.",
+     "j": "Es correcta. El documento dice que los ambientes virtuales de aprendizaje se usan no solo en la educación a distancia o virtual, sino que enriquecen las actividades de clase en entornos físicos, a partir de la integración de las TIC con múltiples enfoques pedagógicos."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El argumento del coordinador es que los ambientes virtuales solo sirven para la educación a distancia. Las Orientaciones Curriculares responden de forma directa: un ambiente virtual de aprendizaje es un espacio digital diseñado intencionalmente que se usa no solo en la educación a distancia o virtual, sino que enriquece las actividades de clase en entornos físicos. Además, aclaran que lo digital no reemplaza lo presencial, sino que lo amplía y extiende. Por eso la respuesta correcta no es ni cerrar el aula ni convertirla en el espacio principal. En la CNSC, desconfíe de las opciones que defienden una idea correcta con un argumento extremo.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.2",
+   "consejo": "AVA: no solo para educación a distancia; enriquece la clase presencial y la amplía, no la reemplaza.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "que son utilizados no solo en la educación a distancia o virtual, sino que enriquecen las actividades de clase en entornos físicos, a partir de la integración de tecnologías de información y comunicación con múltiples enfoques pedagógicos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La realidad digital electrónica no es un reemplazo de la modalidad presencial física sino su ampliación, extensión",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q441",
+   "caso": "C315",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Punto de partida para diseñar un ambiente virtual de aprendizaje",
+   "enunciado": "De acuerdo con las Orientaciones Curriculares (2022), para diseñar el ambiente virtual el docente debería partir de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "un diseño de interfaz con colores, fondos y personajes llamativos que motiven a los estudiantes de 6.°.",
+     "j": "Es incorrecta. El documento sí menciona colores, fondos y personajes llamativos, pero como parte del diseño comunicativo y de interfaz que se construye después. Es lo que el docente está haciendo primero, y por eso el jefe de área le pide revisar el orden."
+    },
+    {
+     "l": "B",
+     "t": "un enfoque pedagógico y unas estrategias didácticas acordes con el proceso de formación y el contexto institucional.",
+     "j": "Es correcta. Las Orientaciones dicen que para diseñar ambientes virtuales de aprendizaje es necesario partir de un enfoque pedagógico y de estrategias didácticas acordes con el proceso de formación y el contexto institucional, y a partir de allí generar información, actividades y evaluación."
+    },
+    {
+     "l": "C",
+     "t": "la plataforma LMS que tenga la institución, y adaptar las actividades del área a los módulos que esta ofrece.",
+     "j": "Es incorrecta. El LMS aparece en el documento como el lugar donde pueden integrarse los recursos, no como el punto de partida. Empezar por la plataforma hace que la herramienta defina la pedagogía, cuando el documento pide lo contrario."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso pregunta por el orden: el docente empieza por la interfaz. Las Orientaciones Curriculares dicen que para diseñar ambientes virtuales de aprendizaje es necesario partir de un enfoque pedagógico y de estrategias didácticas acordes con el proceso de formación y el contexto institucional; a partir de allí se genera la información, las actividades de interacción y la evaluación, que se revelan en un diseño comunicativo y de interfaz con colores y personajes llamativos. Los distractores mencionan elementos que sí están en el texto, pero en otro momento del proceso. En la CNSC, la pedagogía va antes que la herramienta.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.2",
+   "consejo": "Diseño de un AVA: primero el enfoque pedagógico y las estrategias; la interfaz y el LMS vienen después.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "para diseñar ambientes virtuales de aprendizaje, es necesario partir de un enfoque pedagógico y de estrategias didácticas acordes con el proceso de formación y el contexto institucional",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q442",
+   "caso": "C316",
+   "familia": "DIS-COMP",
+   "dificultad": 2,
+   "competencia": "Componentes del área en el diseño de una ATE",
+   "enunciado": "Según las sugerencias de las Orientaciones Curriculares (2022) para el diseño de ATE, la observación del jefe de área",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "no se ajusta al documento, porque basta con definir qué componentes se abordan, sin que cada ATE deba incluir los cuatro.",
+     "j": "Es correcta. La segunda sugerencia dice que se debe definir cuál o cuáles de los cuatro componentes se quiere abordar y aclara que no necesariamente cada ATE debe considerar los cuatro componentes. La docente ya hizo esa definición."
+    },
+    {
+     "l": "B",
+     "t": "se ajusta al documento, porque las ATE integran las dimensiones de la tecnología y por eso deben cubrir todos los componentes.",
+     "j": "Es incorrecta. El documento dice que las ATE integran saberes de las dimensiones de la tecnología, pero dimensiones y componentes no son lo mismo. Además, la sugerencia sobre componentes dice expresamente que no es necesario abordar los cuatro en cada ATE."
+    },
+    {
+     "l": "C",
+     "t": "se ajusta al documento solo para 6.°, porque en ese grado las ATE deben introducir los cuatro componentes del área.",
+     "j": "Es incorrecta. Las sugerencias de diseño no establecen una excepción por grado. La regla general es definir qué componentes se abordan, sin obligación de incluir los cuatro, y considerar las características del grado para adecuar lenguaje y secuencias."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La docente definió dos componentes y explicó su elección; el jefe de área exige los cuatro. Entre las sugerencias para el diseño de ATE, las Orientaciones Curriculares piden definir cuál o cuáles de los cuatro componentes de la tecnología se quieren abordar y aclaran que no necesariamente cada ATE debe considerar los cuatro componentes. Por eso la observación no se ajusta al documento. Uno de los distractores confunde dimensiones con componentes, una trampa frecuente. En la CNSC, recuerde que la cobertura de los cuatro componentes se logra en el plan de área a lo largo del año, no en cada actividad.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3",
+   "consejo": "Diseño de ATE: se define qué componentes se abordan; no cada ATE debe trabajar los cuatro.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Definir cuál(es) de los cuatro componentes de la tecnología se quiere abordar",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "No necesariamente cada ATE debe considerar los cuatro componentes.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q443",
+   "caso": "C317",
+   "familia": "DIS-COMP",
+   "dificultad": 2,
+   "competencia": "Selección de evidencias de aprendizaje para una ATE",
+   "enunciado": "De acuerdo con las sugerencias de las Orientaciones Curriculares (2022) para el diseño de ATE, el docente debería",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "conservar las catorce evidencias del grado, porque así garantiza que la ATE cubra todo lo previsto en la tabla.",
+     "j": "Es incorrecta. Es lo que hizo el docente. El documento aclara que no es necesario abordar todas las evidencias propuestas en la tabla para el grado en una ATE; la cobertura se planea a lo largo del año, no en una sola actividad."
+    },
+    {
+     "l": "B",
+     "t": "elegir las evidencias de aprendizaje más acordes con la ATE, sin abordar todas las que propone la tabla del grado.",
+     "j": "Es correcta. La cuarta sugerencia dice que se deben elegir las evidencias de aprendizaje más acordes con la ATE diseñada y que tampoco es necesario abordar todas las propuestas en la tabla para el grado."
+    },
+    {
+     "l": "C",
+     "t": "elegir solo las evidencias que puedan medirse con una prueba escrita, para que la calificación final sea más objetiva.",
+     "j": "Es incorrecta. El criterio que da el documento es la coherencia con la ATE, no el tipo de instrumento. Además, las evidencias sugieren acciones de evaluación, coevaluación o heteroevaluación, no solo pruebas escritas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El docente incluye todas las evidencias del grado en una ATE de dos semanas. Entre las sugerencias para diseñar ATE, las Orientaciones Curriculares piden elegir aquellas evidencias de aprendizaje más acordes con la ATE diseñada y aclaran que tampoco es necesario abordar todas las propuestas en la tabla para el grado. Las evidencias dan cuenta del progreso hacia los propósitos de formación y sugieren acciones de evaluación, coevaluación o heteroevaluación. En la CNSC, la planeación de calidad es selectiva y coherente: desconfíe de las opciones que confunden cantidad de contenidos con calidad o que reducen la evaluación a la prueba escrita.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3",
+   "consejo": "Diseño de ATE: se eligen las evidencias más acordes con la actividad; no hace falta abordarlas todas.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Elegir aquellas evidencias de aprendizaje más acordes con la ATE diseñada, tampoco es necesario que se aborden todas las propuestas en la tabla para el grado.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q444",
+   "caso": "C318",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Ambientes para el aprendizaje de la tecnología y la informática",
+   "enunciado": "Según las Orientaciones Curriculares (2022), frente a la afirmación del docente es acertado decir que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el área puede desarrollarse, porque sus ambientes pueden ser talleres, aulas, ambientes virtuales u offline, entre otros.",
+     "j": "Es correcta. El documento dice que los ambientes para el aprendizaje de la tecnología y la informática bien pueden ser laboratorios, talleres, aulas, museos, ambientes virtuales, ambientes offline, entre otros. La sede tiene aula, taller y equipos sin conexión."
+    },
+    {
+     "l": "B",
+     "t": "el área puede desarrollarse, pero solo con contenidos teóricos de informática hasta que la sede tenga conectividad.",
+     "j": "Es incorrecta. Reconoce que el área no se suspende, pero la reduce a teoría. Las Orientaciones proponen ambientes como talleres y ambientes offline, que permiten actividades prácticas de diseño, construcción y uso de herramientas sin depender de internet."
+    },
+    {
+     "l": "C",
+     "t": "el área no puede desarrollarse plenamente, porque el laboratorio de informática con internet es su ambiente propio.",
+     "j": "Es incorrecta. Repite el argumento del docente. El documento no identifica un único ambiente propio del área; menciona una variedad que incluye aulas, talleres, museos y ambientes offline, además de los laboratorios y los ambientes virtuales."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El docente afirma que el único ambiente del área es la sala de informática con internet. Las Orientaciones Curriculares dicen que los ambientes para el aprendizaje de la tecnología y la informática bien pueden ser laboratorios, talleres, aulas, museos, ambientes virtuales, ambientes offline, entre otros. La sede rural cuenta con aula, taller, huerta y equipos sin conexión, de modo que el área puede desarrollarse, incluidas actividades prácticas. En la CNSC, la tecnología no se reduce a los computadores: el área abarca artefactos, procesos y sistemas, y la respuesta correcta suele aprovechar los recursos del contexto en lugar de esperar condiciones ideales.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3",
+   "consejo": "Ambientes del área: laboratorios, talleres, aulas, museos, ambientes virtuales u offline. No depende solo de internet.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "los ambientes para el aprendizaje de la tecnología y la informática bien pueden ser laboratorios, talleres, aulas, museos, ambientes virtuales, ambientes offline, entre otros",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q445",
+   "caso": "C319",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 3,
+   "competencia": "Escala de valoración institucional y equivalencia con la escala nacional",
+   "enunciado": "Según lo que retoman las Orientaciones Curriculares (2022) del artículo 2.3.3.3.3.5 del Decreto 1075 de 2015, sobre la escala es correcto afirmar que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cada docente puede definir la escala de su área, siempre que la explique a los estudiantes al iniciar el año escolar.",
+     "j": "Es incorrecta. Socializar la escala con los estudiantes es una buena práctica, pero no le da al docente la facultad de crearla. La norma ubica la autonomía en el establecimiento, que define y adopta su escala en el sistema de evaluación."
+    },
+    {
+     "l": "B",
+     "t": "el establecimiento define en su sistema de evaluación una escala propia, en equivalencia con la escala de valoración nacional.",
+     "j": "Es correcta. El documento recuerda que cada establecimiento, en ejercicio de su autonomía, definirá y adoptará en su sistema de evaluación su escala en equivalencia con la escala de valoración nacional, para facilitar la movilidad de los estudiantes."
+    },
+    {
+     "l": "C",
+     "t": "el establecimiento debe usar solo la escala nacional, sin escalas propias, para facilitar el traslado de los estudiantes.",
+     "j": "Es incorrecta. Acierta en que el propósito es facilitar la movilidad, pero se equivoca en el medio: la norma permite que el establecimiento adopte una escala propia, siempre que tenga equivalencia con la escala nacional de bajo, básico, alto y superior."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El docente confunde dos autonomías: la del establecimiento y la suya. Las Orientaciones Curriculares retoman el artículo 2.3.3.3.3.5 del Decreto 1075 de 2015: con el fin de facilitar la movilidad de los estudiantes, cada establecimiento, en ejercicio de su autonomía, definirá y adoptará en su sistema de evaluación su escala en equivalencia con la escala nacional de bajo, básico, alto y superior. Por eso el docente debe usar la escala adoptada en el SIEE. Un distractor acierta en la movilidad, pero elimina la escala propia. En la CNSC, la autonomía para evaluar es institucional y se ejerce a través del SIEE.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.1; Decreto 1075 de 2015, art. 2.3.3.3.3.5",
+   "consejo": "Escala de valoración: la define el establecimiento en su SIEE, con equivalencia a la nacional (bajo, básico, alto, superior).",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "cada establecimiento en ejercicio de su autonomía definirá y adoptará en su sistema de evaluación su escala en equivalencia con la escala de valoración nacional (bajo, básico, alto y superior)",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q446",
+   "caso": "C320",
+   "familia": "NOR-CONV-RUTA",
+   "dificultad": 3,
+   "competencia": "Diferenciar las acciones de promoción, prevención y atención",
+   "enunciado": "De acuerdo con el artículo 37 del Decreto 1965 de 2013, las decisiones del comité corresponden a acciones del componente de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "promoción, porque se concentran en el fomento de la convivencia y en el mejoramiento general del clima escolar.",
+     "j": "Es incorrecta. La promoción se concentra en políticas institucionales de fomento de la convivencia para todos. Aquí el comité parte de un riesgo identificado en un grado y diseña un protocolo, que el decreto ubica entre las acciones de prevención."
+    },
+    {
+     "l": "B",
+     "t": "atención, porque responden a situaciones de ciberacoso que pueden llegar a afectar a estudiantes de 9.° de la institución.",
+     "j": "Es incorrecta. La atención se activa cuando ya ocurre una situación que afecta la convivencia. El caso aclara que aún no hay casos reportados; el comité actúa antes, a partir de los riesgos que mostró la encuesta de clima escolar."
+    },
+    {
+     "l": "C",
+     "t": "prevención, porque identifican riesgos a partir del clima escolar y diseñan un protocolo para la atención oportuna.",
+     "j": "Es correcta. El artículo 37 incluye entre las acciones de prevención la identificación de los riesgos de ocurrencia de las situaciones más comunes a partir del clima escolar y el diseño de protocolos para la atención oportuna e integral de esas situaciones."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El caso tiene dos pistas: aún no hay casos reportados y el comité parte de un riesgo identificado en la encuesta de clima escolar. El artículo 37 del Decreto 1965 de 2013 dice que las acciones de prevención buscan intervenir oportunamente en comportamientos que podrían afectar los derechos, e incluye la identificación de los riesgos a partir de las particularidades del clima escolar y el diseño de protocolos para la atención oportuna e integral. La atención exige una situación ya ocurrida, y la promoción se refiere a políticas generales de convivencia. En la CNSC, pregunte siempre: ¿ya pasó, puede pasar o es para todos?",
+   "fuente": "Decreto 1965 de 2013, art. 37",
+   "consejo": "Prevención: identificar riesgos desde el clima escolar y diseñar protocolos antes de que ocurra la situación.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "1. La identificación de los riesgos de ocurrencia de las situaciones más comunes que afectan la convivencia escolar y el ejercicio de los Derechos Humanos, sexuales y reproductivos, a partir de las particularidades del clima escolar",
+     "ubicacion": "Decreto 1965 de 2013, art. 37, num. 1"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "3. El diseño de protocolos para la atención oportuna e integral de las situaciones más comunes que afectan la convivencia escolar",
+     "ubicacion": "Decreto 1965 de 2013, art. 37, num. 3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q447",
+   "caso": "C321",
+   "familia": "NOR-CONV-RUTA",
+   "dificultad": 2,
+   "competencia": "Actualización permanente de manuales y protocolos de la Ruta",
+   "enunciado": "Según el parágrafo del artículo 37 del Decreto 1965 de 2013, frente a la objeción lo procedente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "mantener los protocolos sin cambios hasta la próxima reforma del PEI, para dar estabilidad a las decisiones del comité.",
+     "j": "Es incorrecta. Repite la objeción. El decreto no condiciona los ajustes a la reforma del PEI; al contrario, habla de la actualización y ajuste permanente de los manuales y de los protocolos de la Ruta de Atención Integral."
+    },
+    {
+     "l": "B",
+     "t": "revisar y ajustar el manual y los protocolos de la Ruta, a partir de la información del sistema y de otras fuentes.",
+     "j": "Es correcta. El parágrafo dice que los comités, a partir de la información del Sistema Unificado de Convivencia Escolar y de otras fuentes, armonizan las estrategias, lo que conlleva la actualización y ajuste permanente de los manuales de convivencia y de los protocolos de la Ruta."
+    },
+    {
+     "l": "C",
+     "t": "enviar la información a la secretaría de educación, para que sea esta la que ajuste los protocolos de la institución.",
+     "j": "Es incorrecta. Las entidades territoriales también forman parte del sistema, pero el decreto asigna la revisión a los comités en el ámbito de sus competencias, y el manual y los protocolos del colegio se ajustan en la institución, no en la secretaría."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La objeción supone que los protocolos son fijos hasta la reforma del PEI. El parágrafo del artículo 37 del Decreto 1965 de 2013 dice que, para disminuir los riesgos, los comités del sistema, a partir de la información del Sistema Unificado de Convivencia Escolar y de otras fuentes, armonizan políticas y estrategias, lo que conlleva la actualización y ajuste permanente de los manuales de convivencia y de los protocolos de la Ruta de Atención Integral. Por eso lo procedente es revisarlos con los datos de 6.°. En la CNSC, la palabra «permanente» descarta las opciones que esperan una reforma o trasladan la tarea a otra entidad.",
+   "fuente": "Decreto 1965 de 2013, art. 37, parágrafo",
+   "consejo": "Manual y protocolos de la Ruta: se actualizan y ajustan de manera permanente con la información del sistema.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Lo anterior conlleva la revisión de las políticas; la actualización y ajuste permanente de los manuales de convivencia, de los programas educativos institucionales y de los protocolos de la Ruta de Atención Integral",
+     "ubicacion": "Decreto 1965 de 2013, art. 37, parágrafo"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q448",
+   "caso": "C322",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "competencia": "Acciones de promoción del comité escolar de convivencia",
+   "enunciado": "Según el Decreto 1965 de 2013, entre las acciones de promoción le corresponde al comité escolar de convivencia",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "fortalecer estos proyectos desde preescolar, garantizando el derecho a recibir información fundamentada en evidencia científica.",
+     "j": "Es correcta. El decreto asigna al comité fortalecer la implementación y evaluación de los proyectos de educación para la sexualidad y construcción de ciudadanía desde preescolar, y dice que deben garantizar el derecho a recibir información fundamentada en evidencia científica."
+    },
+    {
+     "l": "B",
+     "t": "implementar estos proyectos desde 6.°, cuando los estudiantes tienen la madurez necesaria para tomar decisiones autónomas.",
+     "j": "Es incorrecta. Es la propuesta de los acudientes. El decreto habla de proyectos desde preescolar, para que los estudiantes vayan desarrollando progresivamente las competencias para la toma de decisiones autónomas, no de empezar cuando ya se espera esa madurez."
+    },
+    {
+     "l": "C",
+     "t": "ofrecer estos proyectos como actividad opcional, para que cada familia decida si su hijo participa o no en ellos.",
+     "j": "Es incorrecta. Las familias participan en la comunidad educativa, pero el decreto plantea estos proyectos como un derecho de niñas, niños y adolescentes a recibir información fundamentada en evidencia científica, no como una actividad opcional que dependa de cada familia."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Los acudientes piden dos cosas: empezar en 6.° y dejar la participación a cada familia. El Decreto 1965 de 2013, entre las acciones de promoción del comité escolar de convivencia, incluye fortalecer la implementación y evaluación de proyectos pedagógicos de educación para la sexualidad y construcción de ciudadanía desde preescolar, acordes con el contexto sociocultural, y señala que deben garantizar el derecho de niñas, niños y adolescentes a recibir información fundamentada en evidencia científica. Por eso el comité no puede aceptar ninguna de las dos peticiones. En la CNSC, la palabra clave es derecho: lo que la norma garantiza como derecho no se vuelve opcional.",
+   "fuente": "Decreto 1965 de 2013, art. 36, num. 3, lit. d)",
+   "consejo": "Comité escolar: fortalece desde preescolar los proyectos de educación para la sexualidad, con información basada en evidencia científica.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "d. Fortalecer la implementación y evaluación de proyectos pedagógicos de educación para la sexualidad y construcción de ciudadanía desde preescolar, que correspondan a las particularidades socioculturales del contexto en el que se encuentra el establecimiento educativo.",
+     "ubicacion": "Decreto 1965 de 2013, art. 36, num. 3, lit. d)"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Éstos proyectos deben garantizar el derecho que tienen niñas, niños y adolescentes de recibir información fundamentada en evidencia científica",
+     "ubicacion": "Decreto 1965 de 2013, art. 36, num. 3, lit. d)"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K087",
+   "ficha": "F44",
+   "familia": "DIS-DIDAC",
+   "dificultad": 1,
+   "competencia": "Fundamento de las Actividades Tecnológicas Escolares (ATE)",
+   "enunciado": "Según las Orientaciones Curriculares (2022), que retoman el documento del MEN de 1996, las ATE están fundamentadas en",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la reproducción guiada de montajes tecnológicos, siguiendo paso a paso las instrucciones del docente.",
+     "j": "Es incorrecta. Seguir instrucciones puede formar parte de una actividad, pero el documento no fundamenta las ATE en la reproducción de montajes. Las define a partir de problemas concretos que el estudiante identifica y resuelve combinando acción y reflexión."
+    },
+    {
+     "l": "B",
+     "t": "la exposición teórica de conceptos del área, que después se verifican mediante ejercicios escritos.",
+     "j": "Es incorrecta. Una ATE no parte de la exposición de conceptos para luego comprobarlos por escrito. El documento dice que promueve acciones dinámicas que implican recursos cognitivos y físicos para resolver una situación concreta."
+    },
+    {
+     "l": "C",
+     "t": "la identificación y solución de problemas concretos que exijan la combinación de la acción con la reflexión.",
+     "j": "Es correcta. Las Orientaciones citan al MEN (1996): las ATE están fundamentadas en el proceso de identificación y solución de problemas concretos que exijan la combinación de la acción con la reflexión."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La pregunta pide el fundamento de las ATE. Las Orientaciones Curriculares retoman el documento del MEN de 1996 y las describen como actividades fundamentadas en el proceso de identificación y solución de problemas concretos que exijan la combinación de la acción con la reflexión, a través de las cuales todos los estudiantes adquieran repertorios para enfrentar las realidades cambiantes del entorno. Por eso una ATE implica recursos cognitivos y físicos al mismo tiempo. En la CNSC, cuando una opción describe una actividad de puro hacer sin pensar, o de puro pensar sin hacer, no corresponde a una ATE: la clave es la combinación de acción y reflexión.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3",
+   "consejo": "ATE = problema concreto + acción + reflexión.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "fundamentadas en el proceso de identificación y solución de problemas concretos que exijan la combinación de la acción con la reflexión",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K088",
+   "ficha": "F44",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Características del grado en el diseño de una ATE",
+   "enunciado": "Según las Orientaciones Curriculares (2022), considerar las características cognitivas, físicas, morales y sociales del grado al diseñar una ATE es importante para",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "adecuar el lenguaje, los saberes previos y las secuencias de acciones y actividades de la ATE.",
+     "j": "Es correcta. El documento dice que esa primera sugerencia es importante para la adecuación del lenguaje, los saberes previos y las secuencias de acciones y actividades propuestas para alcanzar la intencionalidad pedagógica."
+    },
+    {
+     "l": "B",
+     "t": "seleccionar a los estudiantes que pueden participar en las actividades más complejas de la ATE.",
+     "j": "Es incorrecta. Conocer las características del grado no sirve para excluir estudiantes de las actividades. El documento lo usa para ajustar la ATE al grupo, y la definición de las ATE habla de que todos los estudiantes adquieran repertorios clave."
+    },
+    {
+     "l": "C",
+     "t": "definir la valoración mínima que debe obtener cada grupo del grado para aprobar la ATE.",
+     "j": "Es incorrecta. La valoración se rige por el sistema institucional de evaluación y por las evidencias de aprendizaje. La sugerencia sobre las características del grado se refiere al lenguaje, los saberes previos y la secuencia de actividades."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La primera sugerencia de las Orientaciones Curriculares para diseñar una ATE es considerar las características cognitivas, físicas, morales y sociales del grado o conjunto de grados. El documento explica para qué: es importante para la adecuación del lenguaje, los saberes previos y las secuencias de acciones y actividades propuestas para alcanzar la intencionalidad pedagógica. Es decir, el docente ajusta la actividad al grupo, no el grupo a la actividad. En la CNSC, desconfíe de las opciones que usan el diagnóstico del grupo para excluir estudiantes o para fijar notas; el diagnóstico sirve para planear mejor y hacer la ATE accesible para todos.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3",
+   "consejo": "Características del grado → adecuar lenguaje, saberes previos y secuencia de actividades.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Esto es importante para la adecuación del lenguaje, los saberes previos y las secuencias de acciones y actividades propuestas para alcanzar la intencionalidad pedagógica.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.5.3"
+    }
+   ]
+  }
+ ]
+}
