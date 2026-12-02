@@ -1,0 +1,639 @@
+{
+ "id": "coord-2026-12-02",
+ "fecha": "2026-12-02",
+ "cargo": "coordinador",
+ "nota": "Lectura K018 (Guía 34: evaluación y mejoramiento en el ciclo de la calidad; 1.8 características de un establecimiento en proceso de mejoramiento) con cinco ítems. Rota GAC-SEGUIM, GAC-SIEE, GAF-TALENTO, GAF-FONDOS, GDI-MEJORA, GDI-PEI, GDI-AREAS, GDI-ROL, GCO-CONV, GCO-INCL y PSI-INIC. Formatos ingreso 2022 y ascenso 2024 (la correcta es la de nivel avanzado).",
+ "casos": [
+  {
+   "id": "CK76",
+   "titulo": "Dos fuentes que no se hablan",
+   "texto": "En el consejo académico de cierre de año, el área de matemáticas informa que casi todos los estudiantes de noveno aprobaron la asignatura, pero en las pruebas Saber el grado quedó mayoritariamente en el nivel más bajo. Un docente sostiene que las pruebas externas no reflejan el trabajo del aula y que deben dejarse de lado; otro responde que las notas internas no dicen nada y que solo cuentan las pruebas Saber. El rector le pide a usted que oriente el análisis."
+  },
+  {
+   "id": "CK77",
+   "titulo": "Después de la evaluación de desempeño",
+   "texto": "Usted apoyó al rector en la evaluación anual de desempeño de los docentes. Al consolidar los resultados, encuentra que siete docentes obtuvieron su valoración más baja en la misma competencia: la evaluación de los aprendizajes de sus estudiantes. El rector ya notificó los resultados y le pregunta a usted qué hacer ahora con esa información."
+  },
+  {
+   "id": "CK78",
+   "titulo": "Un plan hecho por fuera",
+   "texto": "La secretaría de educación ofrece a la institución el apoyo de una firma consultora. En la reunión del equipo directivo, el rector propone que la firma haga la autoevaluación y redacte el plan de mejoramiento completo «para no cargar a los docentes», y que la institución solo lo apruebe y lo ejecute. Le pide a usted su concepto antes de responder a la secretaría."
+  },
+  {
+   "id": "CK79",
+   "titulo": "Sin jornadas de integración",
+   "texto": "Durante la jornada deportiva y cultural del mes pasado se presentaron dos conflictos fuertes entre grupos de décimo. En la reunión de docentes, varios proponen suprimir por el resto del año las jornadas de integración, las salidas y los torneos, y usar ese tiempo en refuerzo académico, «porque allí es donde empiezan los problemas». Le piden a usted como coordinador que tome la decisión."
+  },
+  {
+   "id": "CK80",
+   "titulo": "La carta de navegación en un cajón",
+   "texto": "En una reunión de docentes, usted pregunta por las metas del plan de mejoramiento aprobado el año pasado y casi nadie las conoce. La secretaria académica explica que el PEI, el plan de mejoramiento y el plan de estudios están en la rectoría «para quien los quiera consultar». Desde su aprobación nadie ha revisado cómo van las acciones del plan. El rector le pide a usted una propuesta."
+  },
+  {
+   "id": "CK81",
+   "titulo": "El auditorio para el bazar comunal",
+   "texto": "La junta de acción comunal del barrio pide el auditorio de la institución para un bazar un solo sábado y ofrece pagar una suma por su uso. La misma semana, una cooperativa propone tomar en arriendo la cafetería escolar durante todo el año. El rector le pide a usted que revise qué exige el Decreto 1075 para responder primero a la junta."
+  },
+  {
+   "id": "CK82",
+   "titulo": "Llega un estudiante sordo",
+   "texto": "En febrero se matricula en sexto un estudiante sordo que se comunica en Lengua de Señas Colombiana. La institución no cuenta con intérprete y los docentes dicen que no saben cómo trabajar con él. La familia pregunta quién debe garantizar el apoyo y teme que su hijo pierda las primeras semanas de clase."
+  },
+  {
+   "id": "CK83",
+   "titulo": "La nota sin firma",
+   "texto": "Una estudiante de octavo le entrega a usted una nota en la que cuenta que tres compañeros les exigen dinero a otros a la salida del colegio, y le pide que no digan que fue ella quien informó. El director de grupo propone hacer un careo en el salón entre ella y los señalados «para que se aclare todo»; otro docente sugiere informar a las familias de los señalados quién hizo la denuncia, «por debido proceso»."
+  },
+  {
+   "id": "CK84",
+   "titulo": "Buenas prácticas que nadie conoce",
+   "texto": "En la autoevaluación institucional, los docentes señalan que las experiencias exitosas de aula (un club de robótica en una sede, un proyecto de lectura en otra) no se identifican ni se divulgan, que no existen mecanismos de comunicación interna y que cada sede trabaja por su cuenta. Usted debe ubicar este hallazgo en el proceso que le corresponde según el Cuadro 3 de la Guía 34."
+  },
+  {
+   "id": "CK85",
+   "titulo": "La promoción anticipada que no aparece",
+   "texto": "En marzo, el consejo directivo aprobó la promoción anticipada de una estudiante de quinto a sexto, por recomendación del consejo académico y con el consentimiento de sus padres. En junio, la familia solicita una constancia y la secretaría encuentra que la decisión solo figura en el acta del consejo directivo. La secretaria le pregunta a usted qué debe quedar en el registro escolar."
+  },
+  {
+   "id": "CK86",
+   "titulo": "«Firma tú los contratos»",
+   "texto": "El rector saldrá dos semanas a una capacitación y le dice a usted: «Quedas a cargo. Firma los contratos del Fondo que están pendientes y ordena los pagos; la Resolución 3842 dice que haces las demás funciones que yo te asigne». La secretaría de educación no ha expedido ningún acto que lo encargue a usted de la rectoría."
+  },
+  {
+   "id": "CK87",
+   "titulo": "Antes de que llueva",
+   "texto": "Usted coordina también una sede rural a la que se llega por una vía destapada. Los pronósticos anuncian lluvias fuertes para el próximo mes y, según los docentes, en temporadas anteriores la vía quedó cerrada varios días y los niños perdieron clases sin ninguna actividad. Faltan cuatro semanas para que empiece la temporada."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "id": "CO108",
+   "tipo": "caso",
+   "caso": "CK76",
+   "familia": "GAC-SEGUIM",
+   "dificultad": 2,
+   "enunciado": "Según la Guía 34, la orientación que usted da para el análisis es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "tomar como referencia solo las pruebas Saber, porque son externas y estandarizadas y por eso miden mejor lo que saben los estudiantes del grado.",
+     "j": "Es incorrecta. Da por buena solo una de las dos fuentes: la Guía 34 reconoce que también las evaluaciones que hacen los docentes en sus actividades pedagógicas dan información valiosa sobre lo que saben y saben hacer."
+    },
+    {
+     "l": "B",
+     "t": "analizar juntas las evaluaciones del aula y las pruebas Saber, porque ambas informan qué saben y saben hacer, y definir acciones de mejora.",
+     "j": "Es correcta. Integra las dos fuentes que nombra la Guía 34 y les da su sentido: evaluar permite saber cómo se está frente a las metas y, con base en los resultados, definir acciones concretas para mejorar."
+    },
+    {
+     "l": "C",
+     "t": "privilegiar las valoraciones de los docentes, porque la evaluación del aula es permanente y conoce mejor el proceso de cada estudiante del grado.",
+     "j": "Es incorrecta. Es el error contrario: descarta las pruebas periódicas, que la Guía 34 incluye entre las fuentes de información valiosa, y deja sin explicar la distancia entre aprobar la asignatura y el resultado externo."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 34 (1.7) explica que evaluar permite saber cómo se está frente a los objetivos y metas y, con base en los resultados, definir acciones concretas para mejorar. Añade que tanto las evaluaciones que hacen los docentes en sus actividades pedagógicas como las periódicas (pruebas Saber y examen de Estado) dan información valiosa sobre qué tanto saben y saben hacer los estudiantes. Por eso el coordinador no elige una fuente contra la otra: las cruza, interpreta la diferencia entre ellas y la convierte en acciones de mejora. En la CNSC, desconfíe de las opciones que descartan una fuente de información; la respuesta suele integrar los datos y terminar en una acción.",
+   "fuente": "Guía 34 MEN (2008), 1.7 Uso de referentes nacionales para mejorar.",
+   "consejo": "Evaluaciones del aula + pruebas periódicas (Saber, examen de Estado): ambas informan; se cruzan para definir acciones concretas de mejora.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "evaluar permite saber cómo se está frente a los objetivos y metas propuestas y, con base en los resultados obtenidos, definir acciones concretas para mejorar",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Las evaluaciones realizadas a los estudiantes por los docentes en desarrollo de las actividades pedagógicas, así como las que se llevan a cabo periódicamente (pruebas SABER y examen de Estado), dan información valiosa sobre qué tanto saben y saben hacer en las áreas fundamentales.",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    }
+   ],
+   "competencia": "Uso de resultados de evaluación",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO109",
+   "tipo": "caso",
+   "caso": "CK77",
+   "familia": "GAF-TALENTO",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "enviar a los siete docentes un listado de cursos virtuales sobre evaluación y pedirles que entreguen el certificado antes de terminar el año.",
+     "j": "Es incorrecta (nivel satisfactorio). Reconoce la necesidad de formación, pero la atiende de forma individual y sin concertar con cada docente un plan ni hacerle seguimiento; tampoco lleva la necesidad común al plan institucional."
+    },
+    {
+     "l": "B",
+     "t": "archivar los protocolos en la carpeta de cada docente, porque la evaluación ya fue notificada y el proceso de este año quedó concluido.",
+     "j": "Es incorrecta (nivel inferior). Trata la evaluación como un trámite terminado. La norma dice que sus resultados sirven para diseñar los planes de mejoramiento institucional y de desarrollo personal y profesional."
+    },
+    {
+     "l": "C",
+     "t": "proponer al rector concertar con cada docente su plan de desarrollo profesional y llevar la necesidad común al plan de mejoramiento.",
+     "j": "Es correcta (nivel avanzado). Usa la evaluación para lo que sirve: identificar necesidades de formación, concertar planes de desarrollo con seguimiento periódico e incorporar al plan de mejoramiento institucional la debilidad común."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La Guía 34 (1.7) dice que la valoración periódica del desempeño de docentes y directivos da elementos para identificar sus fortalezas y necesidades de formación para superar las dificultades. El Decreto 1075 (art. 2.4.1.5.1.3) agrega que los resultados de la evaluación de desempeño hacen parte de la autoevaluación institucional y sirven para diseñar los planes de mejoramiento institucional y de desarrollo personal y profesional, y el evaluador debe concertar con el evaluado ese plan, con seguimiento periódico. El coordinador apoya al rector en este proceso. El nivel avanzado convierte un patrón común en acción institucional; mandar cursos sueltos es satisfactorio y archivar es inferior.",
+   "fuente": "Guía 34 MEN (2008), 1.7; Decreto 1075 de 2015, arts. 2.4.1.5.1.3, 2.4.1.5.1.6 y 2.4.1.5.1.11.",
+   "consejo": "Evaluación de desempeño: identifica necesidades de formación y alimenta el plan de desarrollo profesional y el plan de mejoramiento.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "la valoración periódica del desempeño de los docentes y directivos da elementos para identificar sus fortalezas y necesidades de formación para superar las dificultades",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Los resultados de la evaluación anual de desempeño laboral harán parte de la autoevaluación institucional y servirán para el diseño de los planes de mejoramiento institucional y de desarrollo personal y profesional de docentes y directivos docentes.",
+     "ubicacion": "Decreto 1075, art. 2.4.1.5.1.3"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Concertar con el evaluado un plan de desarrollo personal y profesional, objeto de seguimiento periódico",
+     "ubicacion": "Decreto 1075, art. 2.4.1.5.1.11, literal d"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "el evaluador contará con el apoyo de los coordinadores del establecimiento educativo",
+     "ubicacion": "Decreto 1075, art. 2.4.1.5.1.6"
+    }
+   ],
+   "competencia": "Evaluación de desempeño y formación",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO110",
+   "tipo": "caso",
+   "caso": "CK78",
+   "familia": "GDI-MEJORA",
+   "dificultad": 3,
+   "enunciado": "De acuerdo con la Guía 34, el concepto que usted da es que el mejoramiento",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "se logra fortaleciendo la capacidad de la institución para formular, ejecutar y seguir su propio plan, con la firma como apoyo y asesoría.",
+     "j": "Es correcta. La Guía 34 dice que el mejoramiento se logra fortaleciendo la capacidad de los establecimientos para formular, ejecutar y hacer seguimiento a sus planes; el apoyo externo sirve si fortalece esa capacidad y no la reemplaza."
+    },
+    {
+     "l": "B",
+     "t": "se logra con un plan técnicamente sólido, por lo que conviene que lo redacte la firma y que la institución se dedique a ejecutarlo.",
+     "j": "Es incorrecta. Es el distractor más atractivo porque cuida el tiempo de los docentes, pero separa a la institución de la formulación de su plan y de la autoevaluación, que es donde se construye la capacidad de mejorar."
+    },
+    {
+     "l": "C",
+     "t": "se logra al subir los resultados en las pruebas externas, por lo que el plan debe concentrarse en preparar a los estudiantes para ellas.",
+     "j": "Es incorrecta. Reduce el mejoramiento a un resultado y lo convierte en entrenamiento para la prueba; la Guía 34 lo define como capacidad institucional para formular, ejecutar y hacer seguimiento a los planes."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El caso pide dos pasos. Primero, recordar que la Guía 34 define el mejoramiento como el tercer elemento del ciclo de la calidad y dice que se logra fortaleciendo la capacidad de los establecimientos para formular, ejecutar y hacer seguimiento a los resultados de sus planes. Segundo, aplicar esa idea al ofrecimiento: la autoevaluación permite a la propia institución conocer en qué aspectos debe centrar la atención, y la Resolución 3842 asigna al coordinador participar en ella y en el plan. Una firma puede asesorar, pero si redacta todo, la institución no gana capacidad. La CNSC premia las opciones que dejan el proceso en manos de la comunidad educativa.",
+   "fuente": "Guía 34 MEN (2008), 1.7; Resolución 3842 de 2022, 1.3.1, función 12.",
+   "consejo": "Mejoramiento = fortalecer la capacidad propia para formular, ejecutar y hacer seguimiento al plan; el apoyo externo asesora, no reemplaza.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "El tercer elemento del ciclo de la calidad es el mejoramiento. Éste se logra mediante el fortalecimiento de la capacidad de los establecimientos y centros educativos para formular, ejecutar y hacer seguimiento a los resultados de sus planes de mejoramiento.",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "la autoevaluación permite conocer cuáles son los aspectos que contribuyen al logro de los objetivos institucionales y en los que es necesario centrar la atención para seguir avanzando",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Participar y apoyar el proceso anual de autoevaluación institucional y el desarrollo del Plan de Mejoramiento Institucional.",
+     "ubicacion": "Resolución 3842, 1.3.1, función 12"
+    }
+   ],
+   "competencia": "Mejoramiento como capacidad institucional",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO111",
+   "tipo": "caso",
+   "caso": "CK79",
+   "familia": "GCO-CONV",
+   "dificultad": 2,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "suprimir las jornadas por el resto del año, como proponen los docentes, y retomarlas cuando los grupos de décimo mejoren su comportamiento.",
+     "j": "Es incorrecta (nivel inferior). Elimina los espacios donde los estudiantes construyen relaciones y aprenden a convivir, y deja el conflicto sin tratar; el problema se traslada a otros momentos de la jornada."
+    },
+    {
+     "l": "B",
+     "t": "mantener las jornadas con más docentes vigilando a décimo y advertir que cualquier nuevo conflicto llevará a suspenderlas.",
+     "j": "Es incorrecta (nivel mínimo). Conserva el espacio, pero solo desde el control y la amenaza de sanción; no aprovecha el conflicto como oportunidad pedagógica ni involucra a los estudiantes en la solución."
+    },
+    {
+     "l": "C",
+     "t": "mantener las jornadas y planear con orientación y los estudiantes estrategias para tratar los conflictos como oportunidad de aprender.",
+     "j": "Es correcta (nivel avanzado). Reconoce el valor formativo de los espacios lúdicos que describe la Guía 34 y asume los conflictos como oportunidad pedagógica, como pide la Ley 1620, con participación de los estudiantes."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La Guía 34 (1.8) dice que para niñas, niños y jóvenes el establecimiento es también un espacio lúdico donde construyen relaciones de amistad y afecto, y donde viven sus temores y conflictos; esas relaciones contribuyen a construir sus estructuras éticas, emocionales y cognitivas. La Ley 1620 (art. 20) pide ambientes donde los conflictos se asumen como oportunidad pedagógica, resuelta con diálogo y concertación. Por eso el nivel avanzado no suprime el espacio ni se limita a vigilarlo: lo mantiene y le da intención formativa con orientación y estudiantes. La Resolución 3842 asigna al coordinador promover una sana convivencia y clima institucional. Suprimir es inferior; vigilar y amenazar es mínimo.",
+   "fuente": "Guía 34 MEN (2008), 1.8; Ley 1620 de 2013, art. 20; Resolución 3842 de 2022, 1.3.1, función 5.",
+   "consejo": "Los espacios lúdicos forman; el conflicto se asume como oportunidad pedagógica, no como razón para suprimir la convivencia.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Para las niñas, niños y jóvenes, el establecimiento educativo es también un espacio lúdico donde, además de aprender y desarrollar sus competencias, construyen relaciones de amistad y afecto tanto con sus iguales como con personas mayores.",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "En él también viven sus temores y conflictos. Estas relaciones contribuirán, de manera significativa, a la construcción de sus estructuras éticas, emocionales y cognitivas, así como a sus formas de comportamiento.",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "donde los conflictos se asumen como oportunidad pedagógica que permite su solución mediante el diálogo, la concertación y el reconocimiento a la diferencia",
+     "ubicacion": "Ley 1620 de 2013, art. 20"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Promover y propiciar una sana convivencia y clima institucional",
+     "ubicacion": "Resolución 3842, 1.3.1, función 5"
+    }
+   ],
+   "competencia": "Clima escolar y conflicto como oportunidad",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO112",
+   "tipo": "caso",
+   "caso": "CK80",
+   "familia": "GDI-PEI",
+   "dificultad": 2,
+   "enunciado": "Según la Guía 34, lo que corresponde hacer con el PEI, el plan de mejoramiento y el plan de estudios es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "mantenerlos disponibles en la rectoría para quien los solicite y revisarlos completos cuando termine la vigencia del plan de mejoramiento.",
+     "j": "Es incorrecta. Tenerlos disponibles no es lo mismo que darlos a conocer, y esperar al final de la vigencia impide saber a tiempo si las acciones están dando resultado y qué ajustes introducir."
+    },
+    {
+     "l": "B",
+     "t": "darlos a conocer a toda la comunidad para lograr su compromiso y hacer seguimiento permanente a los planes para introducir ajustes.",
+     "j": "Es correcta. Es lo que dice la Guía 34: la carta de navegación debe ser conocida por todos para lograr su compromiso, con seguimiento y evaluación permanentes de los planes para saber qué ajustes se deben introducir."
+    },
+    {
+     "l": "C",
+     "t": "entregar una copia a cada jefe de área para que la socialice y evaluar el avance del plan cuando la secretaría de educación lo solicite.",
+     "j": "Es incorrecta. Mejora la difusión, pero deja el seguimiento a merced de una solicitud externa; la Guía 34 pide seguimiento y evaluación permanentes, liderados por el rector y su equipo directivo."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 34 (1.8) llama al PEI, al plan de mejoramiento y al plan de estudios herramientas para orientar las acciones escolares hacia las metas, una «carta de navegación» que debe ser conocida por todos para lograr su compromiso, bajo el liderazgo del rector y su equipo directivo. Ese compromiso incluye el seguimiento y la evaluación permanentes de los planes, para saber si lo hecho permite alcanzar las metas y qué ajustes introducir. Por eso no basta con guardar los documentos ni con revisarlos al final o cuando lo pida la secretaría. En la prueba, las palabras clave son «conocida por todos» y «seguimiento permanente».",
+   "fuente": "Guía 34 MEN (2008), 1.8 Características de un establecimiento educativo en proceso de mejoramiento.",
+   "consejo": "PEI, plan de mejoramiento y plan de estudios = carta de navegación: conocida por todos y con seguimiento permanente para ajustar.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "la institución tiene una “carta de navegación”, la cual debe ser conocida por todos para lograr su compromiso, bajo el liderazgo del rector y de su equipo directivo",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "además del seguimiento y la evaluación permanentes de los planes y acciones para saber si lo que se ha hecho permite alcanzar las metas y los resultados propuestos, y qué ajustes se deben introducir",
+     "ubicacion": "Guía 34, 1.7 (evaluación y mejoramiento) y 1.8 Características de un establecimiento en proceso de mejoramiento"
+    }
+   ],
+   "competencia": "Socialización y seguimiento del PEI",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO113",
+   "tipo": "caso",
+   "caso": "CK81",
+   "familia": "GAF-FONDOS",
+   "dificultad": 3,
+   "enunciado": "Según el Decreto 1075, para el uso del auditorio ese sábado se requiere",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "un estudio previo que garantice la cobertura de costos y la aprobación de la entidad territorial, porque se cobra por usar el bien.",
+     "j": "Es incorrecta. Es la regla para la explotación permanente de bienes, que aplica a la propuesta de la cooperativa; el bazar es un uso eventual y la norma le fija otros requisitos."
+    },
+    {
+     "l": "B",
+     "t": "la autorización previa del consejo directivo, y que la junta restituya el auditorio en las mismas condiciones en que le fue entregado.",
+     "j": "Es correcta. El Decreto 1075 dice que cuando la explotación del bien es eventual debe contar con la autorización previa del consejo directivo y que quien lo usa debe restituirlo en las mismas condiciones."
+    },
+    {
+     "l": "C",
+     "t": "solo la autorización del rector como ordenador del gasto, y que el pago de la junta se consigne en la cuenta del Fondo de Servicios.",
+     "j": "Es incorrecta. Es atractiva porque el rector administra el Fondo, pero la norma exige para el uso eventual la autorización previa del consejo directivo, no una decisión del rector solo."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El Decreto 1075 (art. 2.3.1.6.3.8, num. 1) distingue dos casos de ingresos operacionales por explotación de bienes. Si la explotación es permanente, como el arriendo de la cafetería todo el año, debe sustentarse con un estudio previo que garantice la cobertura de costos y someterse a aprobación de la entidad territorial. Si es eventual, como el bazar de un sábado, requiere la autorización previa del consejo directivo, y quien usa el bien debe restituirlo en las mismas condiciones en que lo recibió. El razonamiento tiene dos pasos: clasificar el uso (eventual o permanente) y aplicar el requisito que corresponde. La CNSC suele poner como distractor el requisito del otro caso.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.1.6.3.8, num. 1 (Decreto 4791 de 2008).",
+   "consejo": "Explotación eventual de un bien: autorización previa del consejo directivo y restitución en las mismas condiciones; permanente: estudio previo y aprobación de la entidad territorial.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Cuando la explotación del bien sea eventual debe contar con la autorización previa del consejo directivo y quien lo usa deberá restituirlo en las mismas condiciones que le fue entregado.",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.8, num. 1"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "En aquellos casos en que los ingresos operacionales sean por la explotación de bienes de manera permanente, debe sustentarse con estudio previo que garantice la cobertura de costos y someterse a aprobación de la entidad territorial.",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.8, num. 1"
+    }
+   ],
+   "competencia": "Uso de bienes e ingresos operacionales",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO114",
+   "tipo": "caso",
+   "caso": "CK82",
+   "familia": "GCO-INCL",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "pedir a los docentes que le entreguen guías escritas y lo sienten adelante mientras la familia consigue por su cuenta un intérprete particular.",
+     "j": "Es incorrecta (nivel mínimo). Ofrece algunos ajustes, pero traslada a la familia un apoyo que la norma ubica en la entidad territorial y no verifica el reporte del estudiante en el Simat."
+    },
+    {
+     "l": "B",
+     "t": "verificar su reporte en el Simat, gestionar con el rector ante la secretaría el intérprete y acordar mientras tanto ajustes en el aula.",
+     "j": "Es correcta (nivel avanzado). Cumple el reporte que exige el decreto, gestiona el apoyo ante la entidad territorial, que puede contratar intérpretes, y no deja al estudiante sin ajustes razonables mientras llega el apoyo."
+    },
+    {
+     "l": "C",
+     "t": "verificar su reporte en el Simat, solicitar a la secretaría el intérprete y esperar su respuesta antes de hacer cambios en el aula.",
+     "j": "Es incorrecta (nivel satisfactorio). Hace bien el reporte y la solicitud, pero deja al estudiante sin ajustes mientras tanto; los ajustes razonables dependen de las barreras presentes, no de que llegue primero el apoyo externo."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El Decreto 1075 (Decreto 1421) dice que por cada estudiante con discapacidad reportado en el Simat se gira un porcentaje adicional, y que la entidad territorial puede usar esos recursos en líneas de inversión como la contratación de apoyos, priorizando intérpretes de Lengua de Señas Colombiana. El establecimiento debe reportar en el Simat al estudiante en la matrícula. Además, los ajustes razonables no dependen de un diagnóstico, sino de las barreras que impiden el derecho a la educación. El nivel avanzado combina tres acciones: reporte, gestión del apoyo ante la secretaría con el rector y ajustes inmediatos en el aula. Esperar la respuesta (satisfactorio) o pasar la carga a la familia (mínimo) dejan semanas sin apoyo.",
+   "fuente": "Decreto 1075 de 2015, arts. 2.3.3.5.2.2.1, 2.3.3.5.2.2.2, 2.3.3.5.2.3.1 lit. c, num. 2, y 2.3.3.5.1.4, num. 4 (Decreto 1421 de 2017).",
+   "consejo": "Intérprete de LSC: apoyo que contrata la entidad territorial; la institución reporta en el Simat, gestiona y hace ajustes razonables desde ya.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "por cada estudiante con discapacidad reportado en el sistema de matrícula Simat, se girará un 20% o porcentaje adicional",
+     "ubicacion": "Decreto 1421, art. 2.3.3.5.2.2.1"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "contratación de apoyos que requieran los estudiantes, priorizando intérpretes de la Lengua de señas Colombiana",
+     "ubicacion": "Decreto 1421, art. 2.3.3.5.2.2.2"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Reportar en el Simat a los estudiantes con discapacidad en el momento de la matrícula, el retiro o el traslado.",
+     "ubicacion": "Decreto 1421, art. 2.3.3.5.2.3.1, lit. c, num. 2"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Los ajustes razonables pueden ser materiales e inmateriales y su realización no depende de un diagnóstico médico de deficiencia, sino de las barreras visibles e invisibles que se puedan presentar",
+     "ubicacion": "Decreto 1421, art. 2.3.3.5.1.4, num. 4"
+    }
+   ],
+   "competencia": "Apoyos y ajustes razonables",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO115",
+   "tipo": "caso",
+   "caso": "CK83",
+   "familia": "GCO-CONV",
+   "dificultad": 3,
+   "enunciado": "Según el Decreto 1965, al atender la información recibida usted debe",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reunir a la estudiante con los compañeros señalados para contrastar las versiones, porque el protocolo exige escuchar a todas las partes.",
+     "j": "Es incorrecta. Escuchar a las partes es parte del debido proceso, pero confrontar a quien informó con los señalados la expone; el protocolo debe proteger a quien informa de posibles acciones en su contra."
+    },
+    {
+     "l": "B",
+     "t": "informar a las familias de los señalados quién hizo la denuncia, porque el debido proceso exige que conozcan el origen de la queja.",
+     "j": "Es incorrecta. Usa el debido proceso como argumento, pero revela la identidad de quien informó; el Decreto 1965 exige mecanismos de confidencialidad de la información y de protección del informante."
+    },
+    {
+     "l": "C",
+     "t": "garantizar la confidencialidad de la información y proteger a la estudiante de posibles acciones en su contra al activar el protocolo.",
+     "j": "Es correcta. Aplica lo que el Decreto 1965 exige a todo protocolo: mecanismos para garantizar la intimidad y la confidencialidad de la información y mecanismos para proteger a quien informa de posibles acciones en su contra."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El Decreto 1965 (art. 41) fija lo que, como mínimo, deben definir los protocolos del establecimiento. Entre esos aspectos están los mecanismos para garantizar el derecho a la intimidad y a la confidencialidad de las informaciones suministradas por quienes intervienen, y los mecanismos para proteger a quien informe sobre situaciones que afectan la convivencia de posibles acciones en su contra. Por eso, al activar el protocolo, el coordinador escucha a las partes sin exponer a la estudiante: ni careo con los señalados ni revelar su nombre a las familias. Los dos distractores invocan el debido proceso; la CNSC espera que lo combine con la confidencialidad y la protección del informante.",
+   "fuente": "Decreto 1965 de 2013, art. 41, nums. 2 y 3.",
+   "consejo": "Protocolo: confidencialidad de la información y protección de quien informa; el debido proceso no autoriza exponer al informante.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Los mecanismos para garantizar el derecho a la intimidad y a la confidencialidad de los documentos en medio físico o electrónico, así como de las informaciones suministradas por las personas que intervengan en las actuaciones",
+     "ubicacion": "Decreto 1965, art. 41, num. 2"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Los mecanismos mediante los cuales se proteja a quien informe sobre la ocurrencia de situaciones que afecten la convivencia escolar y el ejercicio de los Derechos Humanos, sexuales y reproductivos, de posibles acciones en su contra.",
+     "ubicacion": "Decreto 1965, art. 41, num. 3"
+    }
+   ],
+   "competencia": "Confidencialidad y protección del informante",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO116",
+   "tipo": "caso",
+   "caso": "CK84",
+   "familia": "GDI-AREAS",
+   "dificultad": 2,
+   "enunciado": "Según la Guía 34, este hallazgo corresponde al proceso de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cultura institucional, del área directiva, que incluye mecanismos de comunicación, trabajo en equipo y divulgación de buenas prácticas.",
+     "j": "Es correcta. El Cuadro 3 de la Guía 34 ubica en la cultura institucional los mecanismos de comunicación, el trabajo en equipo, el reconocimiento de logros y la identificación y divulgación de buenas prácticas."
+    },
+    {
+     "l": "B",
+     "t": "clima escolar, del área directiva, que incluye pertenencia y participación, motivación hacia el aprendizaje y actividades extracurriculares.",
+     "j": "Es incorrecta. El clima escolar busca un ambiente sano que propicie el desarrollo y la convivencia de los estudiantes; el club de robótica es extracurricular, pero el hallazgo es que no se identifica ni se divulga."
+    },
+    {
+     "l": "C",
+     "t": "gestión estratégica, del área directiva, que incluye liderazgo, articulación de planes y proyectos, y uso de información para decidir.",
+     "j": "Es incorrecta. La gestión estratégica da herramientas para liderar y articular las acciones institucionales; el hallazgo no trata de articular planes, sino de comunicar y divulgar lo que ya funciona."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El Cuadro 3 de la Guía 34 define la cultura institucional, dentro del área directiva, como el proceso que busca dar sentido, reconocimiento y legitimidad a las acciones institucionales, y le asigna como componentes los mecanismos de comunicación, el trabajo en equipo, el reconocimiento de logros y la identificación y divulgación de buenas prácticas. Los tres elementos del hallazgo (experiencias exitosas sin divulgar, falta de comunicación interna y sedes aisladas) están en esa lista. Clima escolar y gestión estratégica son procesos de la misma área, y por eso confunden. Para clasificar, busque en el hallazgo las palabras que coinciden con los componentes del proceso.",
+   "fuente": "Guía 34 MEN (2008), Cuadro No. 3, Gestión directiva, Cultura institucional.",
+   "consejo": "Cultura institucional: comunicación, trabajo en equipo, reconocimiento de logros y divulgación de buenas prácticas.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Mecanismos de comunicación, trabajo en equipo, reconocimiento de logros, identificación y divulgación de buenas prácticas.",
+     "ubicacion": "Guía 34, Cuadro No. 3, Cultura institucional"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Dar sentido, reconocimiento y legitimidad a las acciones institucionales.",
+     "ubicacion": "Guía 34, Cuadro No. 3, Cultura institucional"
+    }
+   ],
+   "competencia": "Áreas y procesos de gestión",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO117",
+   "tipo": "caso",
+   "caso": "CK85",
+   "familia": "GAC-SIEE",
+   "dificultad": 2,
+   "enunciado": "Según el Decreto 1075, lo que corresponde es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "consignar la promoción en el registro escolar, que además de la identificación lleva valoraciones por grado y novedades académicas.",
+     "j": "Es correcta. La promoción anticipada aprobada se consigna en el acta y en el registro escolar, que debe estar actualizado con los datos de identificación, el informe de valoración por grados y las novedades académicas."
+    },
+    {
+     "l": "B",
+     "t": "dejar la decisión solo en el acta del consejo directivo, porque es la instancia que la aprobó y su acta ya tiene valor de registro oficial.",
+     "j": "Es incorrecta. Es una verdad a medias: la decisión sí se consigna en el acta del consejo directivo, pero la norma agrega que, si es positiva, también se consigna en el registro escolar."
+    },
+    {
+     "l": "C",
+     "t": "anotar la promoción en el registro escolar al terminar el año, porque el registro solo recoge las valoraciones finales de cada grado cursado.",
+     "j": "Es incorrecta. El registro escolar debe mantenerse actualizado e incluir el estado de la evaluación con las novedades académicas que surjan; no se limita a las valoraciones finales de fin de año."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El Decreto 1075 regula los dos momentos. El artículo 2.3.3.3.3.7 dice que la decisión de promoción anticipada se consigna en el acta del consejo directivo y, si es positiva, en el registro escolar. El artículo 2.3.3.3.3.16 exige llevar un registro actualizado de los estudiantes con los datos de identificación personal, el informe de valoración por grados y el estado de la evaluación, incluidas las novedades académicas que surjan. Por eso la promoción se anota ya, no al final del año, y no basta con el acta. El distractor del acta es la verdad a medias típica de la CNSC: correcto en lo que dice, incompleto en lo que omite.",
+   "fuente": "Decreto 1075 de 2015, arts. 2.3.3.3.3.7 y 2.3.3.3.3.16 (Decreto 1290 de 2009).",
+   "consejo": "Registro escolar: actualizado, con identificación, valoración por grados y novedades académicas (como una promoción anticipada).",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "La decisión será consignada en el acta del consejo directivo y, si es positiva, en el registro escolar.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.7"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Los establecimientos educativos deben llevar un registro actualizado de los estudiantes que contenga, además de los datos de identificación personal, el informe de valoración por grados y el estado de la evaluación, que incluya las novedades académicas que surjan.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.16"
+    }
+   ],
+   "competencia": "SIEE: registro escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO118",
+   "tipo": "caso",
+   "caso": "CK86",
+   "familia": "GDI-ROL",
+   "dificultad": 3,
+   "enunciado": "Según las normas citadas, la respuesta que corresponde dar al rector es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "aceptar la tarea, porque la Resolución 3842 permite al rector asignarle las demás funciones que considere, siempre que lo haga por escrito.",
+     "j": "Es incorrecta. Lee solo la mitad de la función: la Resolución 3842 dice que las funciones que asigne el rector deben ser acordes con el cargo y estar en correspondencia con la normatividad vigente."
+    },
+    {
+     "l": "B",
+     "t": "aceptar solo los contratos de menor valor, siempre que el consejo directivo los apruebe antes en una sesión extraordinaria convocada para eso.",
+     "j": "Es incorrecta. Busca un punto medio razonable, pero la aprobación del consejo directivo no traslada al coordinador una responsabilidad que el Decreto 1075 asigna al rector en relación con el Fondo."
+    },
+    {
+     "l": "C",
+     "t": "explicar que las tareas asignadas deben ser acordes con el cargo y la norma, y que contratar y ordenar gastos del Fondo es del rector.",
+     "j": "Es correcta. Combina las dos normas: la función residual del coordinador exige que lo asignado sea acorde con el cargo y la normatividad, y el Decreto 1075 asigna al rector celebrar contratos y ordenar gastos del Fondo."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El caso se resuelve en dos pasos. Primero, la Resolución 3842 (función 17 del coordinador) permite al rector asignar otras funciones, pero con una condición: deben ser acordes con el cargo y estar en correspondencia con la normatividad vigente. Segundo, el Decreto 1075 (art. 2.3.1.6.3.6, num. 4) dice que, en relación con el Fondo de Servicios Educativos, son los rectores o directores rurales los responsables de celebrar los contratos y ordenar los gastos. Sin un acto de la secretaría que lo encargue de la rectoría, el coordinador no asume esas responsabilidades por una instrucción verbal. La CNSC suele usar la función residual «las demás que asigne» como trampa: siempre tiene límites.",
+   "fuente": "Resolución 3842 de 2022, 1.3.1, función 17; Decreto 1075 de 2015, art. 2.3.1.6.3.6, num. 4.",
+   "consejo": "«Las demás que asigne el rector»: solo si son acordes con el cargo y la norma; contratar y ordenar gastos del Fondo es del rector.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Las demás que asigne el rector, las cuales deben estar acordes con el cargo y en correspondencia con la normatividad vigente.",
+     "ubicacion": "Resolución 3842, 1.3.1, función 17"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "En relación con el Fondo de Servicios Educativos, los rectores o directores rurales son responsables de:",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.6"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Celebrar los contratos, suscribir los actos administrativos y ordenar los gastos con cargo a los recursos del Fondo de Servicios Educativos",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.6, num. 4"
+    }
+   ],
+   "competencia": "Límites de las funciones asignadas",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO119",
+   "tipo": "caso",
+   "caso": "CK87",
+   "familia": "PSI-INIC",
+   "dificultad": 2,
+   "enunciado": "La actuación que mejor demuestra la competencia de iniciativa es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "proponer al rector, desde ahora, un plan alterno con los docentes de la sede, con guías y ajustes de horario, e informarlo a las familias.",
+     "j": "Es correcta. Se anticipa al problema que ya conoce y propone una alternativa de solución antes de que ocurra, con los docentes y las familias, que es como la CNSC define la iniciativa."
+    },
+    {
+     "l": "B",
+     "t": "informar a la secretaría de educación sobre el riesgo de la vía y esperar sus instrucciones, para no tomar decisiones fuera de su competencia.",
+     "j": "Es incorrecta. Informar es responsable, pero quedarse esperando no anticipa nada: la iniciativa pide proponer alternativas de solución y trabajar con autonomía frente a las propias responsabilidades."
+    },
+    {
+     "l": "C",
+     "t": "suspender las clases en la sede cuando se cierre la vía y reprogramar con los docentes las actividades perdidas una vez pase la temporada.",
+     "j": "Es incorrecta. Reacciona cuando el problema ya ocurrió y acepta de antemano la pérdida de clases; es una respuesta válida ante una emergencia imprevista, pero aquí el riesgo se conocía con semanas de anticipación."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La guía de orientación de la CNSC define la iniciativa como anticiparse a los problemas proponiendo alternativas de solución, con la habilidad de trabajar proactivamente y con autonomía frente a las responsabilidades. La Resolución 3842 incluye la iniciativa entre las competencias comportamentales del directivo docente. En el caso, el riesgo es conocido y hay cuatro semanas para preparar una respuesta: el coordinador diseña un plan alterno con los docentes, lo presenta al rector y avisa a las familias. Esperar instrucciones o reaccionar cuando la vía ya está cerrada no muestran la competencia. En la psicotécnica, la palabra clave de la iniciativa es «anticiparse».",
+   "fuente": "Guía de orientación al aspirante CNSC 2022, competencia Iniciativa; Resolución 3842 de 2022, 1.1.3.",
+   "consejo": "Iniciativa: anticiparse a los problemas proponiendo alternativas de solución, sin esperar instrucciones ni reaccionar tarde.",
+   "citas": [
+    {
+     "doc": "guia_orientacion_cnsc_2022",
+     "texto": "Anticiparse a los problemas proponiendo alternativas de solución.",
+     "ubicacion": "Guía de orientación CNSC 2022, competencia Iniciativa"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; y orientación al logro.",
+     "ubicacion": "Resolución 3842, 1.1.3 Competencias comportamentales"
+    }
+   ],
+   "competencia": "Iniciativa",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  }
+ ]
+}
