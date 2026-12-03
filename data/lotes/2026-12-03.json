@@ -1,0 +1,950 @@
+{
+ "id": "2026-12-03",
+ "fecha": "2026-12-03",
+ "casos": [
+  {
+   "id": "C341",
+   "titulo": "La presentación con imágenes ajenas",
+   "texto": "En 9.°, cada equipo elabora una presentación digital sobre las fuentes de energía de Casanare. La docente de Tecnología e Informática descubre que varios equipos usaron fotos y textos de internet sin citar a sus autores. Quiere evaluar, además del producto, cómo se posicionan los estudiantes frente a la manipulación de información, los derechos de autor y el plagio."
+  },
+  {
+   "id": "C342",
+   "titulo": "¿Y la nota del liderazgo?",
+   "texto": "Durante la fase de diseño de un proyecto de robótica en 8.°, la docente de Tecnología e Informática observa avances en el liderazgo, la responsabilidad y la manera en que los estudiantes manejan sus emociones cuando el prototipo falla. Un colega le propone asignar una nota numérica de 1 a 5 a la «parte socioemocional» de cada estudiante; otro le dice que eso no es del área y que lo deje por fuera de la evaluación."
+  },
+  {
+   "id": "C343",
+   "titulo": "La rúbrica del filtro de agua",
+   "texto": "Estudiantes de 7.° construyen un filtro de agua casero para una vereda de Yopal. La docente arma una rúbrica con los criterios de evaluación del producto tecnológico que proponen las Orientaciones Curriculares. Para el criterio «el producto tecnológico es resultado de un proceso creativo», necesita escribir la pregunta orientadora que corresponde."
+  },
+  {
+   "id": "C344",
+   "titulo": "Tres títulos, un cargo",
+   "texto": "En un grupo de estudio para el concurso docente de Yopal hay tres profesionales: una ingeniera de petróleos, una comunicadora social y un ingeniero de sistemas. Los tres quieren saber si su título les permitiría aspirar al cargo de docente de ciencias naturales y educación ambiental. Abren la Resolución 3842 de 2022 en los requisitos de ese cargo."
+  },
+  {
+   "id": "C345",
+   "titulo": "La licenciada en producción agropecuaria",
+   "texto": "Una licenciada en producción agropecuaria que trabaja con jóvenes rurales de Yopal piensa inscribirse en el concurso docente. Una amiga le dice que su licenciatura solo le serviría para un cargo de educación técnica agropecuaria, y otra le sugiere que revise los cargos de área de la Resolución 3842 de 2022."
+  },
+  {
+   "id": "C346",
+   "titulo": "Etnoeducación en dos listas",
+   "texto": "Una licenciada en etnoeducación para básica con énfasis en ciencias naturales y educación ambiental, que ha trabajado con comunidades indígenas de Casanare, quiere aspirar al cargo de docente de humanidades y lengua castellana. Argumenta que «la licenciatura en etnoeducación aparece en la lista de ese cargo». Un compañero revisa con ella las dos listas de la Resolución 3842 de 2022."
+  },
+  {
+   "id": "C347",
+   "titulo": "El paréntesis de la lista",
+   "texto": "En el grupo de estudio leen este fragmento de la lista de títulos profesionales para el cargo de docente de ciencias naturales y educación ambiental: «Ecología. Agronomía. Bioingeniería. Biología (solo, con otra opción o con énfasis). Microbiología (solo, con otra opción o con énfasis).». Una bióloga con énfasis en biotecnología pregunta si su título queda incluido."
+  },
+  {
+   "id": "C348",
+   "titulo": "El robot más bonito",
+   "texto": "En una muestra de 10.°, dos equipos presentan un brazo robótico. El del equipo A tiene acabados impecables y funciona con rapidez, pero sus integrantes no logran explicar por qué eligieron sus materiales ni cómo programaron los movimientos. El del equipo B es más rústico y lento, pero el equipo argumenta cada decisión de diseño y explica los saberes que usó para construirlo."
+  },
+  {
+   "id": "C349",
+   "titulo": "La misma escala para todas las sedes",
+   "texto": "La institución tiene una sede urbana con laboratorio de robótica y una sede rural con dos computadores y materiales de reciclaje. Para evaluar los productos tecnológicos de 6.° a 11.°, la coordinación propone usar en las dos sedes y en todos los grados una única escala de valoración, la misma que usa la sede urbana con 11.°."
+  },
+  {
+   "id": "C350",
+   "titulo": "¿Hay que evaluar todo lo de la tabla?",
+   "texto": "Al planear la evaluación de un proyecto de huerta con riego por goteo en una sede rural, un docente nuevo le dice a la docente de Tecnología e Informática que, para cumplir las Orientaciones Curriculares, cada producto debe evaluarse en todas las categorías y todos los objetos de evaluación de la tabla del documento, sin excepción."
+  },
+  {
+   "id": "C351",
+   "titulo": "El comedero de los planos",
+   "texto": "En 6.°, los estudiantes construyen un comedero para aves a partir de unos planos que preparó la docente de Tecnología e Informática. Durante varias clases miden, cortan y ensamblan madera reciclada. Al definir qué evaluar, la docente consulta la estrategia de Construcción - Fabricación de las Orientaciones Curriculares."
+  },
+  {
+   "id": "C352",
+   "titulo": "El mouse desarmado",
+   "texto": "En 8.°, la docente entrega a cada equipo un mouse que la sala de informática dio de baja. Los estudiantes lo desarman, identifican sus partes, explican cómo se relacionan la forma, la función y la estructura de cada una y derivan los principios que le permiten registrar el movimiento. Al final comparan ese mouse con modelos más antiguos y más recientes."
+  },
+  {
+   "id": "C353",
+   "titulo": "Solo el dibujo de la silla",
+   "texto": "En 9.°, los estudiantes rediseñan las sillas de la biblioteca escolar porque varios compañeros con baja estatura no alcanzan a apoyar los pies. Cada equipo entrega un dibujo de su propuesta. El docente de Tecnología e Informática los califica solo por la limpieza y la estética del dibujo; la docente del área le sugiere revisar qué aspectos señalan las Orientaciones Curriculares para las actividades de diseño y rediseño."
+  },
+  {
+   "id": "C354",
+   "titulo": "Lo que sabemos y lo que nos falta",
+   "texto": "Estudiantes de 11.° deben resolver un problema real: el restaurante escolar pierde tiempo contando a mano cuántos estudiantes almuerzan cada día. Antes de proponer cualquier herramienta, la docente les pide escribir dos columnas: qué saben ya de hojas de cálculo y formularios digitales, y qué tendrían que aprender para resolver el problema."
+  },
+  {
+   "id": "C355",
+   "titulo": "¿Atender es remitir?",
+   "texto": "Tras una agresión entre estudiantes de 7.° en la sala de informática, el comité escolar de convivencia discute qué significa el componente de atención de la ruta. Una docente dice que «atender» es remitir siempre el caso a las entidades externas, porque el colegio no es competente. Otro docente responde que el colegio debe resolver todo internamente, sin acudir nunca a otras entidades."
+  },
+  {
+   "id": "C356",
+   "titulo": "Un solo comentario en el grupo",
+   "texto": "Un estudiante de 9.° publica una vez, en el grupo de WhatsApp del curso, un comentario insultante sobre el aspecto físico de una compañera. Al día siguiente lo borra y no vuelve a hacerlo; no hay antecedentes de otros mensajes ni de otras conductas contra ella. Un docente propone tratarlo como ciberacoso escolar «porque ocurrió por redes sociales»."
+  },
+  {
+   "id": "C357",
+   "titulo": "La madre que quiere la expulsión",
+   "texto": "La hija de una madre de familia de 8.° es víctima de mensajes humillantes que varios compañeros difunden por redes sociales. La madre llega a la institución exigiendo que expulsen de inmediato a los responsables y anuncia que, si no lo hacen, publicará los nombres de los estudiantes en redes. La docente de Tecnología e Informática, directora de grupo, la escucha y le explica qué le corresponde a la familia según la Ley 1620."
+  },
+  {
+   "id": "C358",
+   "titulo": "Las firmas para cambiar el manual",
+   "texto": "Un grupo de padres de 10.° recoge firmas para que el manual de convivencia prohíba por completo los celulares en la institución, incluso en las clases de Tecnología e Informática. Entregan las firmas al rector y le piden que adopte el cambio al día siguiente. Otro grupo de docentes opina que los padres no tienen nada que decir sobre el manual, porque es un asunto exclusivo del colegio."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F46",
+   "familia": "NOR-CONV-TIPO",
+   "titulo": "Conflicto, conflicto manejado inadecuadamente y agresión escolar (Decreto 1965, art. 39)",
+   "lectura": "El artículo 39 del Decreto 1965 de 2013 define los conceptos con los que se clasifican las situaciones de convivencia. Un conflicto es una situación en la que hay una incompatibilidad real o percibida entre una o varias personas frente a sus intereses; el conflicto en sí no es una falta, es parte de la vida escolar. Se habla de conflicto manejado inadecuadamente cuando el conflicto no se resuelve de manera constructiva y da lugar a hechos que afectan la convivencia, como altercados, enfrentamientos o riñas entre dos o más miembros de la comunidad educativa, de los cuales por lo menos uno es estudiante, siempre y cuando no exista una afectación al cuerpo o a la salud de los involucrados. La agresión escolar es distinta: es toda acción que busca afectar negativamente a otros miembros de la comunidad educativa, y puede ser física, verbal, gestual, relacional o electrónica. El acoso escolar y el ciberacoso añaden la reiteración. En la prueba, ubique primero si hay una incompatibilidad de intereses o una acción que busca afectar a alguien, y después revise si hubo afectación al cuerpo o a la salud.",
+   "puntos": [
+    "Conflicto: incompatibilidad real o percibida frente a los intereses.",
+    "Conflicto manejado inadecuadamente: no se resuelve de forma constructiva y genera altercados, enfrentamientos o riñas.",
+    "Condición: por lo menos uno es estudiante y no hay afectación al cuerpo o a la salud.",
+    "Agresión escolar: acción que busca afectar negativamente a otros; física, verbal, gestual, relacional o electrónica.",
+    "Acoso y ciberacoso: además, reiteración o continuidad."
+   ],
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Son situaciones que se caracterizan porque hay una incompatibilidad real o percibida entre una o varias personas frente a sus intereses.",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 1"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Son situaciones en las que los conflictos no son resueltos de manera constructiva y dan lugar a hechos que afectan la convivencia escolar, como altercados, enfrentamientos o riñas",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 2"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "La agresión escolar puede ser física, verbal, gestual, relacional y electrónica.",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 3"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q467",
+   "caso": "C341",
+   "familia": "DIS-CTS",
+   "dificultad": 2,
+   "competencia": "Evaluación de los aspectos éticos en Tecnología e Informática",
+   "enunciado": "Según las Orientaciones Curriculares (2022), una estrategia pertinente para evaluar este aspecto ético es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "un cuestionario de definiciones sobre derechos de autor y plagio, porque verifica si conocen los conceptos.",
+     "j": "Es incorrecta. Conocer las definiciones es útil, pero un cuestionario no pone al estudiante frente a un conflicto ni le exige tomar postura. El documento valora la capacidad de emitir juicios éticos, no solo de recordar los conceptos."
+    },
+    {
+     "l": "B",
+     "t": "un estudio de caso o un debate sobre el uso de obras ajenas, porque los obliga a tomar una postura crítica.",
+     "j": "Es correcta. Las Orientaciones mencionan los juegos de roles, las simulaciones, el estudio de caso y los debates, entre otros, porque posicionan al estudiante frente a conflictos con diversas visiones y lo obligan a tomar posturas críticas."
+    },
+    {
+     "l": "C",
+     "t": "una rúbrica sobre el diseño y la claridad de la presentación, porque el producto refleja su manera de proceder.",
+     "j": "Es incorrecta. Una rúbrica de diseño evalúa la calidad formal del producto, que es otro aspecto. La docente quiere valorar la manera de proceder frente al plagio y los derechos de autor, y para eso se necesita una situación que exija emitir un juicio ético."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La palabra clave es «aspecto ético». Las Orientaciones Curriculares dicen que la evaluación de los aspectos éticos y estéticos valora la manera de proceder frente a hechos como la manipulación de información, los derechos de autor, la protección de datos o el plagio. Para evaluarlos proponen juegos de roles, simulaciones, estudio de caso, matrices de seguimiento, exposiciones y debates, porque ponen a la niña, niño o adolescente frente a conflictos y lo obligan a tomar posturas críticas. Un cuestionario mide recuerdo y una rúbrica de diseño mide el producto. En la CNSC, lo ético se evalúa con situaciones que exijan tomar postura.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1",
+   "consejo": "Aspectos éticos y estéticos → juegos de roles, simulaciones, estudio de caso, debates: exigen tomar postura crítica.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Los juegos de roles, las simulaciones, el estudio de caso, las matrices de seguimiento, las exposiciones, los debates y la evaluación y análisis de los productos tecnológicos pueden permitir su evaluación",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "(manipulación de información, derechos de autor, protección de datos, plagio, piratería, robo de identidad, entre otras)",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q468",
+   "caso": "C342",
+   "familia": "PED-EVAL",
+   "dificultad": 3,
+   "competencia": "Retroalimentación de los aprendizajes socioemocionales",
+   "enunciado": "De acuerdo con las Orientaciones Curriculares (2022), frente a lo socioemocional la docente debería",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "asignarle una nota numérica en cada periodo, porque todo lo que se evidencia en el proyecto debe calificarse.",
+     "j": "Es incorrecta. Es la propuesta del primer colega. El documento dice que lo socioemocional puede evidenciarse en estas estrategias, pero aclara que no necesariamente debe ser calificado; lo que sí pide es retroalimentarlo."
+    },
+    {
+     "l": "B",
+     "t": "dejarlo fuera del proceso evaluativo del área, porque solo se evalúan los conocimientos de tecnología e informática.",
+     "j": "Es incorrecta. Es la propuesta del segundo colega. Las Orientaciones incluyen expresamente el compromiso, la responsabilidad, el trabajo en equipo y el liderazgo entre los aprendizajes que estas estrategias permiten valorar, así que no se dejan por fuera."
+    },
+    {
+     "l": "C",
+     "t": "evidenciarlo y retroalimentarlo durante el proyecto, aunque no necesariamente tenga que convertirlo en una nota.",
+     "j": "Es correcta. El documento dice que estas estrategias permiten evidenciar el tema socioemocional, que no necesariamente debe ser calificado, pero sí retroalimentado. La docente puede comentarlo con cada estudiante sin estar obligada a ponerle una nota."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las dos propuestas del caso son extremos y ambos fallan. Las Orientaciones Curriculares dicen que estrategias como los juegos de roles, el estudio de caso o los debates permiten valorar el compromiso, la responsabilidad, la creatividad, el trabajo en equipo y el liderazgo, así como evidenciar el tema socioemocional, que no necesariamente debe ser calificado, pero sí retroalimentado. Por eso no se excluye del proceso, pero tampoco se exige convertirlo en nota. En la CNSC, distinga evaluar de calificar: la evaluación formativa incluye retroalimentar aspectos que no siempre se traducen en una calificación.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1",
+   "consejo": "Lo socioemocional: se evidencia y se retroalimenta; no necesariamente se califica.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "evidenciar el tema socioemocional (que no necesariamente debe ser calificado, pero si retroalimentado)",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "permiten valorar otros aprendizajes como el compromiso, la responsabilidad, la creatividad, el trabajo en equipo, el liderazgo",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q469",
+   "caso": "C343",
+   "familia": "DIS-DISENO",
+   "dificultad": 3,
+   "competencia": "Criterios para evaluar el producto tecnológico",
+   "enunciado": "Según las Orientaciones Curriculares (2022), la pregunta que corresponde a ese criterio es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "¿Cómo se dio el paso del problema a la solución y de qué modo emergieron las ideas, los diseños y los materiales?",
+     "j": "Es correcta. Para el criterio del proceso creativo, el documento pregunta cómo se dio el paso del problema a la solución y de qué modo emergieron las ideas, los diseños, la selección de formas, estructuras, materiales y procesos."
+    },
+    {
+     "l": "B",
+     "t": "¿Qué saberes se seleccionaron como útiles para concretar el funcionamiento del filtro y de cada una de sus partes?",
+     "j": "Es incorrecta. Es una pregunta real del documento, pero corresponde a otro criterio: el producto cumple con una función específica. Allí se pregunta por los saberes útiles para concretar el funcionamiento, no por el proceso creativo."
+    },
+    {
+     "l": "C",
+     "t": "¿Qué decisiones se tomaron para argumentar que esta es la solución más adecuada para la vereda en este momento?",
+     "j": "Es incorrecta. También es una pregunta del documento, pero del criterio que dice que el producto brinda una alternativa de solución a un problema o necesidad, en un contexto temporal y geográfico, no del criterio del proceso creativo."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las tres preguntas salen del mismo listado de criterios de las Orientaciones Curriculares, por eso los distractores son muy cercanos. El criterio 1 dice que el producto tecnológico es resultado de un proceso creativo y pregunta cómo se dio el paso del problema a la solución y de qué modo emergieron las ideas, diseños, formas, estructuras, materiales y procesos. La pregunta sobre decisiones y contexto corresponde al criterio de alternativa de solución, y la de los saberes útiles para el funcionamiento, al de función específica. En la CNSC, asocie «proceso creativo» con el recorrido del problema a la solución y con el origen de las ideas.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2",
+   "consejo": "Proceso creativo → ¿cómo se pasó del problema a la solución y cómo emergieron las ideas?",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "1. El producto tecnológico es resultado de un proceso creativo. ¿Cómo se dio el paso del problema a la solución? ¿De qué modo emergieron las ideas, diseños, la selección de formas, estructuras, materiales, procesos?",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "3. Cumple con una función específica. ¿Qué saberes se seleccionaron como útiles para concretar el funcionamiento del producto?",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q470",
+   "caso": "C344",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 2,
+   "competencia": "Requisitos de título para el cargo de ciencias naturales",
+   "enunciado": "Según los requisitos de la Resolución 3842 de 2022 para ese cargo, cumple el requisito de título",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la comunicadora social, porque los títulos profesionales se admiten en cualquier cargo de área.",
+     "j": "Es incorrecta. Comunicación Social sí aparece en la Resolución, pero en la lista de títulos profesionales del docente de humanidades y lengua castellana. En la lista del cargo de ciencias naturales y educación ambiental no aparece ese programa."
+    },
+    {
+     "l": "B",
+     "t": "el ingeniero de sistemas, porque las ingenierías se admiten en el cargo de ciencias naturales.",
+     "j": "Es incorrecta. La Resolución no admite cualquier ingeniería para este cargo: enumera ingenierías específicas, como la ambiental, la química, la agronómica o la de petróleos, y la ingeniería de sistemas no está entre ellas."
+    },
+    {
+     "l": "C",
+     "t": "la ingeniera de petróleos, porque su programa está entre las ingenierías listadas para el cargo.",
+     "j": "Es correcta. Entre los títulos profesionales universitarios del cargo de ciencias naturales y educación ambiental, la Resolución enumera varias ingenierías, entre ellas la petroquímica, la de petróleos y la química."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "En los requisitos, la Resolución 3842 enumera los títulos que habilitan cada cargo; por eso hay que buscar el programa concreto en la lista del cargo, no razonar por la categoría general. Para el docente de ciencias naturales y educación ambiental, la lista de títulos profesionales incluye ingenierías como la bioquímica, sanitaria y ambiental, agronómica, forestal, petroquímica, de petróleos y química. No incluye la ingeniería de sistemas, y Comunicación Social aparece en otro cargo, el de humanidades y lengua castellana. En la CNSC, la verificación de requisitos mínimos se hace contra la lista del empleo al que se inscribe.",
+   "fuente": "Resolución 3842 de 2022, 2.1.4.6",
+   "consejo": "Requisitos de título: busque el programa exacto en la lista del cargo; «ingeniería» no basta.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "forestal, petroquímica, de petróleos, química, agroindustrial",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6 Docente de ciencias naturales y educación ambiental"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Ingenierías: bioquímica, sanitaria y ambiental, en procesos agroindustriales, geográfica y ambiental, agroforestal, agrícola, agropecuaria, agronómica, agroindustrial, forestal, petroquímica, de petróleos, química, agroindustrial, agronómica, ambiental, del desarrollo ambiental y del medio ambiente",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6 (lista completa de ingenierías del cargo)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q471",
+   "caso": "C345",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 1,
+   "competencia": "Requisitos de título para el cargo de ciencias naturales",
+   "enunciado": "Según la Resolución 3842 de 2022, la Licenciatura en producción agropecuaria aparece entre los requisitos del cargo de docente de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ciencias naturales y educación ambiental, en la lista de licenciaturas admitidas para el cargo.",
+     "j": "Es correcta. La lista de licenciaturas del cargo de ciencias naturales y educación ambiental incluye, en su numeral 10, la Licenciatura en producción agropecuaria, y también la Licenciatura en ciencias agropecuarias."
+    },
+    {
+     "l": "B",
+     "t": "humanidades y lengua castellana, en la lista de licenciaturas admitidas para el cargo.",
+     "j": "Es incorrecta. La lista de humanidades y lengua castellana contiene licenciaturas en lengua castellana, literatura, lingüística, idiomas o español, entre otras, pero no la Licenciatura en producción agropecuaria."
+    },
+    {
+     "l": "C",
+     "t": "ciencias naturales y educación ambiental, en la lista de títulos profesionales universitarios.",
+     "j": "Es incorrecta. Acierta en el cargo, pero no en la lista. La producción agropecuaria aparece como licenciatura en la lista de licenciaturas; en la de títulos profesionales del cargo aparecen programas como Ecología, Agronomía o Biología."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Es una pregunta de reconocimiento del dato. En los requisitos del docente de ciencias naturales y educación ambiental, la Resolución 3842 enumera primero las licenciaturas en educación admitidas; allí aparecen la Licenciatura en producción agropecuaria y la Licenciatura en ciencias agropecuarias. Después viene una lista separada de títulos profesionales universitarios, como Ecología, Agronomía, Biología o algunas ingenierías. La amiga se equivoca al pensar que la licenciatura solo serviría para la educación técnica. En la CNSC, revise en qué cargo y en qué lista (licenciaturas o profesionales) aparece el título antes de inscribirse.",
+   "fuente": "Resolución 3842 de 2022, 2.1.4.6",
+   "consejo": "Producción agropecuaria y ciencias agropecuarias: licenciaturas admitidas para ciencias naturales y educación ambiental.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "10.Licenciatura en producción agropecuaria.",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6 Docente de ciencias naturales y educación ambiental"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "12.Licenciatura en ciencias agropecuarias (solo o con otra opción, con énfasis).",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "2.1.4.6 Docente de ciencias naturales y educación ambiental. Licenciatura en Educación",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6 (encabezado de la lista de licenciaturas)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q472",
+   "caso": "C346",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 3,
+   "competencia": "Requisitos de título: el énfasis de la licenciatura",
+   "enunciado": "Según la Resolución 3842 de 2022, la conclusión correcta sobre su título es que cumple el requisito",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "de los dos cargos, porque una licenciatura en etnoeducación aparece en las listas de ambos.",
+     "j": "Es incorrecta. Es una verdad a medias: la etnoeducación aparece en las dos listas, pero cada una con un énfasis distinto. La de lengua castellana exige el énfasis en lengua castellana y bilingüismo, que no es el de su título."
+    },
+    {
+     "l": "B",
+     "t": "del cargo de ciencias naturales, porque es el énfasis que la lista de ese cargo nombra.",
+     "j": "Es correcta. La lista de ciencias naturales y educación ambiental incluye la Licenciatura en etnoeducación para básica con énfasis en ciencias naturales y educación ambiental, que coincide exactamente con su título."
+    },
+    {
+     "l": "C",
+     "t": "del cargo de lengua castellana, porque su experiencia con comunidades suple el énfasis.",
+     "j": "Es incorrecta. La Resolución verifica el título y no permite que la experiencia reemplace el énfasis exigido. La lista de lengua castellana pide la etnoeducación con énfasis en lengua castellana y bilingüismo, que ella no tiene."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso exige leer el título completo y no solo su primera palabra. La Resolución 3842 incluye dos licenciaturas en etnoeducación, cada una en un cargo distinto: la Licenciatura en etnoeducación para básica con énfasis en lengua castellana y bilingüismo, en humanidades y lengua castellana, y la Licenciatura en etnoeducación para básica con énfasis en ciencias naturales y educación ambiental, en ciencias naturales. El énfasis define el cargo. Por eso ella cumple el requisito de ciencias naturales, pero no el de lengua castellana. En la CNSC, compare el nombre completo del título con el de la lista, palabra por palabra.",
+   "fuente": "Resolución 3842 de 2022, 2.1.4.5 y 2.1.4.6",
+   "consejo": "Mismo tipo de licenciatura en dos listas: el énfasis del título decide el cargo.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "14.Licenciatura en etnoeducación para básica con énfasis en ciencias naturales y educación ambiental.",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6 Docente de ciencias naturales y educación ambiental"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "14.Licenciatura en etnoeducación para básica con énfasis en lengua castellana y bilingúismo.",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.5 Docente de humanidades y lengua castellana"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q473",
+   "caso": "C347",
+   "familia": "LC-LIT",
+   "dificultad": 2,
+   "competencia": "Lectura literal de una lista con aclaraciones entre paréntesis",
+   "enunciado": "De acuerdo con una lectura literal del fragmento, la respuesta correcta para la bióloga es que su título",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "queda incluido, porque el paréntesis admite el programa de Biología también cuando tiene un énfasis.",
+     "j": "Es correcta. El paréntesis que acompaña a Biología dice «solo, con otra opción o con énfasis», es decir, admite el programa por sí solo, combinado con otra opción o con un énfasis, como el de biotecnología."
+    },
+    {
+     "l": "B",
+     "t": "queda excluido, porque el fragmento solo admite el programa de Biología cuando se cursa sin énfasis.",
+     "j": "Es incorrecta. Lee el paréntesis al revés: la palabra «solo» es una de tres posibilidades, no una restricción. El mismo paréntesis agrega «con otra opción o con énfasis», de modo que un énfasis no excluye el título."
+    },
+    {
+     "l": "C",
+     "t": "queda incluido, porque el paréntesis acompaña a todos los programas de la lista, incluida Ecología.",
+     "j": "Es incorrecta. La conclusión coincide, pero la razón no está en el texto: en el fragmento, el paréntesis acompaña solo a Biología y a Microbiología, no a Ecología, Agronomía ni Bioingeniería. Una razón que no está en el texto invalida la opción."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Es una pregunta de lectura literal sobre una aclaración entre paréntesis. En el fragmento, Biología va seguida de «(solo, con otra opción o con énfasis)»: el texto admite el programa por sí solo, combinado con otra opción o con un énfasis. Por eso el título de bióloga con énfasis en biotecnología queda incluido. Una opción lee «solo» como una restricción y otra llega a la conclusión correcta con una razón que el fragmento no dice, porque el paréntesis no acompaña a todos los programas. En lectura crítica, la CNSC premia la opción cuya conclusión y cuya razón salen literalmente del texto.",
+   "fuente": "Resolución 3842 de 2022, 2.1.4.6",
+   "consejo": "Lectura literal: «(solo, con otra opción o con énfasis)» son tres posibilidades; verifique a qué palabra acompaña el paréntesis.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Biología (solo, con otra opción o con énfasis).",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6 Docente de ciencias naturales y educación ambiental"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Microbiología (solo, con otra opción o con énfasis).",
+     "ubicacion": "Resolución 3842 de 2022, 2.1.4.6"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q474",
+   "caso": "C348",
+   "familia": "DIS-DISENO",
+   "dificultad": 3,
+   "competencia": "Objeto de la evaluación del producto tecnológico",
+   "enunciado": "Según las Orientaciones Curriculares (2022), el énfasis de la evaluación de estos productos debe estar en",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "los acabados y la eficiencia del brazo, porque muestran la calidad final del producto que se fabricó.",
+     "j": "Es incorrecta. Es lo que favorecería al equipo A. El documento dice expresamente que el énfasis de la evaluación no será el producto, sus acabados, su eficiencia o eficacia, aunque la calidad sí sea una categoría de análisis."
+    },
+    {
+     "l": "B",
+     "t": "el saber puesto en la materialización, es decir, las decisiones y saberes que hicieron posible el brazo.",
+     "j": "Es correcta. Las Orientaciones dicen que el objeto de evaluación será la determinación de la materialización del producto y el saber puesto en su concretización, que es lo que el equipo B logra explicar."
+    },
+    {
+     "l": "C",
+     "t": "la eficacia del brazo en la tarea, porque el producto debe responder a la necesidad que se planteó.",
+     "j": "Es incorrecta. Responder a la necesidad es importante, pero el texto también excluye la eficacia como énfasis de la evaluación. Lo que se evalúa es el saber que hay detrás de la materialización, no si el brazo cumple su tarea mejor que otro."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las opciones A y C son atractivas porque la calidad y la respuesta a la necesidad son valiosas en un producto. Pero las Orientaciones Curriculares son explícitas: el énfasis de la evaluación no será el producto, sus acabados, su eficiencia o eficacia, sino la determinación de su materialización, el saber puesto en su concretización; ese será el objeto de evaluación. El equipo B, aunque tenga un brazo más rústico, muestra ese saber al argumentar sus decisiones. En la CNSC, en Tecnología e Informática el producto es una evidencia del aprendizaje, y lo que se evalúa es el conocimiento que lo hizo posible.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2",
+   "consejo": "Producto tecnológico: se evalúa el saber puesto en su materialización, no los acabados, la eficiencia ni la eficacia.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "el énfasis de la evaluación no será el producto, sus acabados, su eficiencia o eficacia, sino la determinación de su materialización",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q475",
+   "caso": "C349",
+   "familia": "PED-EVAL",
+   "dificultad": 2,
+   "competencia": "Escala de valoración del producto tecnológico",
+   "enunciado": "Según las Orientaciones Curriculares (2022), la escala de valoración del producto debería definirse de acuerdo con",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el grado escolar, la complejidad de la problemática y la disponibilidad de los recursos y medios.",
+     "j": "Es correcta. El documento dice que resta definir la escala de valoración de acuerdo con tres criterios: grado escolar, complejidad de la problemática y disponibilidad de los recursos y medios para su concreción."
+    },
+    {
+     "l": "B",
+     "t": "el resultado de las pruebas externas, la complejidad de la problemática y el número de estudiantes.",
+     "j": "Es incorrecta. Solo acierta en uno de los tres criterios. Las Orientaciones no mencionan las pruebas externas ni el número de estudiantes; mencionan el grado escolar y la disponibilidad de recursos y medios, que son las diferencias del caso."
+    },
+    {
+     "l": "C",
+     "t": "el nivel más alto de la institución, para que todas las sedes y grados apunten a la misma meta.",
+     "j": "Es incorrecta. Es la propuesta de la coordinación. Una escala única tomada de 11.° en la sede con laboratorio ignora el grado escolar y los recursos disponibles, dos de los tres criterios que el documento pide tener en cuenta."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El caso muestra dos diferencias: los grados son distintos y las sedes no tienen los mismos recursos. Las Orientaciones Curriculares dicen que, una vez definido el objeto de evaluación del producto, resta definir cuál es la escala de valoración de acuerdo con tres criterios: grado escolar, complejidad de la problemática y disponibilidad de los recursos y medios para su concreción. Por eso una escala única tomada de 11.° en la sede con laboratorio no es pertinente. En la CNSC, la evaluación se contextualiza: lo que se espera del producto depende del grado, del problema planteado y de los medios disponibles.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2",
+   "consejo": "Escala de valoración del producto: grado escolar + complejidad del problema + recursos y medios disponibles.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "resta definir cuál es la escala de valoración de acuerdo con tres criterios: grado escolar, complejidad de la problemática y disponibilidad de los recursos y medios para su concreción",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q476",
+   "caso": "C350",
+   "familia": "PED-CURR",
+   "dificultad": 2,
+   "competencia": "Uso contextualizado de las categorías de evaluación",
+   "enunciado": "Según las Orientaciones Curriculares (2022), la afirmación del docente nuevo es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acertada, porque la tabla define el conjunto obligatorio de objetos que se evalúan en todo producto.",
+     "j": "Es incorrecta. Es lo que cree el docente nuevo. El documento aclara que no se pretende que las categorías ni todos los objetos de evaluación deban ser considerados en su totalidad; la tabla presenta opciones, no una lista obligatoria."
+    },
+    {
+     "l": "B",
+     "t": "inexacta, porque el docente elige con su visión crítica y su contexto cuáles categorías le son útiles.",
+     "j": "Es correcta. Las Orientaciones dicen que estas categorías deben complementarse con la visión crítica de los docentes según sus contextos locales y regionales, para determinar cuáles le son útiles en el trabajo con sus estudiantes."
+    },
+    {
+     "l": "C",
+     "t": "inexacta, porque las categorías de la tabla solo se usan en los grados de la educación media técnica.",
+     "j": "Es incorrecta. Llega a la conclusión correcta con una razón inventada. El documento no limita las categorías a la media técnica; lo que dice es que no deben considerarse en su totalidad y que el docente decide cuáles usar según su contexto."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La tabla de las Orientaciones Curriculares presenta algunas categorías de análisis (función, efectos e impactos, decisiones de diseño y calidad) con sus objetos de evaluación. El mismo documento aclara que no se pretende que estas categorías o todos los objetos de evaluación deban ser considerados en su totalidad; deben complementarse con la visión crítica de los docentes según sus contextos locales y regionales, que determinan cuáles le son útiles. Por eso la afirmación del docente nuevo es inexacta. En la CNSC, las orientaciones del MEN son referentes flexibles que el docente adapta a su contexto, no listas de chequeo obligatorias.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2",
+   "consejo": "Tabla de objetos de evaluación: opciones que el docente elige según su contexto; no se aplican en su totalidad.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "no se pretende que estas categorías o todos los objetos de evaluación que aquí se indican deban ser considerados en su totalidad",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "deben ser complementadas con la visión crítica de los docentes según sus contextos locales y regionales",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q477",
+   "caso": "C351",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Qué evaluar en la estrategia de construcción y fabricación",
+   "enunciado": "Según las Orientaciones Curriculares (2022), en esta estrategia la docente debe valorar el avance de los estudiantes en",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la capacidad propositiva y creativa para formular varias alternativas de solución al diseño del comedero.",
+     "j": "Es incorrecta. Ese aspecto corresponde a las actividades de diseño y rediseño, en las que el estudiante configura alternativas de respuesta. Aquí el comedero ya fue diseñado por la docente y los estudiantes lo construyen a partir de los planos."
+    },
+    {
+     "l": "B",
+     "t": "la interpretación de los planos y la selección de los recursos, los materiales y las herramientas.",
+     "j": "Es correcta. Para Construcción - Fabricación, el documento pide valorar, entre otros aspectos, la interpretación de los planos de construcción y la selección de los recursos, los materiales y las herramientas para la fabricación."
+    },
+    {
+     "l": "C",
+     "t": "el desarrollo histórico de los comederos y su evolución a través del tiempo y sus perfeccionamientos.",
+     "j": "Es incorrecta. El desarrollo histórico del producto es un aspecto de la estrategia de análisis de productos tecnológicos, en la que se estudia un producto existente. En la fabricación lo central es materializar el producto con técnicas y herramientas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "En la Construcción - Fabricación, dicen las Orientaciones Curriculares, el estudiante alcanza las competencias mediante la construcción de algo diseñado por él mismo u otra persona, aprendiendo técnicas, uso de herramientas y selección de materiales. Por eso la evaluación compara su avance en la interpretación de planos, la selección de recursos, materiales y herramientas, la apropiación de técnicas de fabricación, las condiciones de calidad y la argumentación del proceso. Las otras opciones son aspectos reales, pero de otras estrategias: diseño y rediseño, y análisis de productos. En la CNSC, empareje cada estrategia con lo que se evalúa en ella.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7",
+   "consejo": "Fabricación → planos, selección de materiales y herramientas, técnicas, calidad y argumentación del proceso.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Interpretación de los planos de construcción o de los esquemas de elaboración o producción.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Selección de los recursos, los materiales y las herramientas, para proceder a la fabricación del producto.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q478",
+   "caso": "C352",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Reconocer la estrategia didáctica y lo que se evalúa en ella",
+   "enunciado": "Según la Tabla 7 de las Orientaciones Curriculares (2022), la estrategia usada y un aspecto pertinente para evaluarla son",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la fabricación, evaluando la apropiación de los métodos y técnicas que se usan para producir el mouse.",
+     "j": "Es incorrecta. Los estudiantes no fabrican nada: desarman un producto existente. La apropiación de técnicas de fabricación es propia de la estrategia de Construcción - Fabricación, en la que se materializa un producto a partir de un diseño."
+    },
+    {
+     "l": "B",
+     "t": "el diseño y rediseño, evaluando la identificación de las condiciones del problema de diseño del mouse.",
+     "j": "Es incorrecta. Sería correcta si los estudiantes propusieran un mouse nuevo o mejorado para un problema. En el caso no hay problema de diseño que resolver: se estudia un producto que ya existe para comprender sus principios."
+    },
+    {
+     "l": "C",
+     "t": "el análisis de productos, evaluando el dominio de los conceptos de forma, función y estructura del mouse.",
+     "j": "Es correcta. En el análisis de productos tecnológicos el estudiante deriva los principios que rigen un producto, y la Tabla 7 incluye como aspecto el dominio independiente de los conceptos forma, función y estructura."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Hay que hacer dos pasos: reconocer la estrategia y elegir lo que se evalúa en ella. Los estudiantes estudian un producto existente, derivan sus principios y lo comparan con versiones anteriores; eso es análisis de productos tecnológicos, en el que el estudiante adquiere el saber subyacente a su concepción, diseño y fabricación. La Tabla 7 indica, entre los aspectos a evaluar, el dominio independiente de los conceptos forma, función y estructura y el desarrollo histórico del producto. Las otras opciones nombran estrategias reales, pero el caso no tiene fabricación ni problema de diseño. En la CNSC, identifique primero qué hacen los estudiantes con el artefacto.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7",
+   "consejo": "Desarmar y explicar un producto existente = análisis de productos → forma, función, estructura e historia.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Dominio independiente de los conceptos forma, función y estructura tanto para artefactos concretos como informáticos.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La niña, niño o adolescente alcanza las competencias del área mediante el análisis de un producto tecnológico del cual deriva los principios que lo rigen",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q479",
+   "caso": "C353",
+   "familia": "DIS-DISENO",
+   "dificultad": 2,
+   "competencia": "Qué evaluar en las actividades de diseño y rediseño",
+   "enunciado": "Según las Orientaciones Curriculares (2022), un aspecto que también debería evaluar el docente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la aplicación de condiciones de calidad, de estética y de acabados en la silla que se fabrica.",
+     "j": "Es incorrecta. Ese aspecto pertenece a la estrategia de Construcción - Fabricación, que valora el producto fabricado. Además, sigue centrado en la estética, que es justo lo único que el docente ya está calificando del dibujo."
+    },
+    {
+     "l": "B",
+     "t": "la implementación del plan de trabajo, conforme a los momentos de desarrollo que se establecieron.",
+     "j": "Es incorrecta. Implementar un plan de trabajo por momentos es un aspecto de la estrategia de solución de problemas. En una actividad de diseño y rediseño el foco está en comprender el problema de diseño y proponer alternativas."
+    },
+    {
+     "l": "C",
+     "t": "la identificación de las condiciones del problema de diseño para definir una solución tecnológica.",
+     "j": "Es correcta. Para las actividades de diseño y rediseño, el documento incluye la identificación de las condiciones del problema de diseño, la capacidad propositiva, la búsqueda de información, la presentación y la argumentación."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El docente reduce la evaluación a la apariencia del dibujo, que es solo el recurso para presentar la propuesta. Las Orientaciones Curriculares dicen que en las actividades de diseño y rediseño se valora el avance en la identificación de las condiciones del problema de diseño, la capacidad propositiva y creativa para formular alternativas, la búsqueda y selección de información, la presentación de la alternativa y la argumentación sobre el proceso. En este caso, comprender que el problema es la estatura de los usuarios es lo esencial. Las otras opciones son aspectos de otras estrategias. En la CNSC, en diseño se evalúa la comprensión del problema y el proceso, no solo la presentación.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7",
+   "consejo": "Diseño/Rediseño → condiciones del problema, alternativas, información, presentación y argumentación.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Identificación de las condiciones del problema de diseño para definir una solución tecnológica o informática.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Capacidad propositiva y creativa para formular alternativas de solución considerando las características del problema de diseño planteado.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q480",
+   "caso": "C354",
+   "familia": "DIS-DIDAC",
+   "dificultad": 1,
+   "competencia": "Qué evaluar en la estrategia de solución de problemas",
+   "enunciado": "Según la Tabla 7 de las Orientaciones Curriculares (2022), la actividad de las dos columnas corresponde al aspecto de evaluación llamado",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "búsqueda y selección de la información para sustentar la solución al problema de diseño planteado.",
+     "j": "Es incorrecta. La búsqueda y selección de información es un aspecto de las actividades de diseño y rediseño. En el caso, los estudiantes aún no buscan información: primero reconocen qué saben y qué les falta aprender."
+    },
+    {
+     "l": "B",
+     "t": "reconocimiento de los saberes que se tienen y de los que se deben aprender para solucionar el problema.",
+     "j": "Es correcta. En la estrategia de solución de problemas, la Tabla 7 incluye el reconocimiento de los saberes que se tienen y de los que se deben aprender, que es exactamente lo que piden las dos columnas."
+    },
+    {
+     "l": "C",
+     "t": "implementación del plan de trabajo conforme a los momentos de desarrollo establecidos para el problema.",
+     "j": "Es incorrecta. Es un aspecto real de la misma estrategia, pero de un momento posterior. Implementar el plan requiere primero haberlo planteado, y antes de eso los estudiantes deben reconocer los saberes con que cuentan y los que necesitan."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "En la solución de problemas, dicen las Orientaciones Curriculares, el estudiante alcanza las competencias resolviendo un problema específico donde reconoce los saberes con que cuenta y los que necesita aprender, busca información, propone un plan de trabajo, lo ejecuta y evalúa la respuesta. Entre los aspectos de evaluación, la Tabla 7 incluye el reconocimiento de los saberes que se tienen y de los que se deben aprender para solucionar el problema. Las dos columnas de la docente corresponden a ese aspecto. En la CNSC, ubique cada actividad en el momento de la estrategia: primero reconocer saberes, después planear e implementar.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7",
+   "consejo": "Solución de problemas: variables del problema → saberes que tengo y que me faltan → plan → implementación.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Reconocimiento de los saberes que se tienen y de los que se deben aprender para solucionar el problema.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Implementación del plan de trabajo conforme a los momentos de desarrollo establecidos.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.3, Tabla 7"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q481",
+   "caso": "C355",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Acciones del componente de atención de la ruta",
+   "enunciado": "Según el artículo 38 del Decreto 1965 de 2013, las acciones de atención consisten en asistir a la comunidad educativa mediante",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "los protocolos de las entidades externas del sistema, que asumen siempre el caso cuando hay una agresión.",
+     "j": "Es incorrecta. Es la postura de la primera docente. El artículo pone en primer lugar los protocolos internos del establecimiento y prevé activar los de otros actores solo cuando fuere necesario, no en todos los casos."
+    },
+    {
+     "l": "B",
+     "t": "los protocolos internos del establecimiento, que resuelven el caso sin acudir nunca a otros actores del sistema.",
+     "j": "Es incorrecta. Es la postura del segundo docente. El artículo sí incluye la activación, cuando fuere necesario, de los protocolos de atención de los demás actores del Sistema Nacional de Convivencia Escolar."
+    },
+    {
+     "l": "C",
+     "t": "los protocolos internos del establecimiento y, cuando fuere necesario, la activación de los de otros actores.",
+     "j": "Es correcta. El artículo 38 define la atención como asistir mediante la aplicación de los protocolos internos y la activación, cuando fuere necesario, de los protocolos de los demás actores del Sistema Nacional de Convivencia Escolar."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las dos posturas del caso toman solo una mitad de la norma. El artículo 38 del Decreto 1965 define las acciones de atención como aquellas que permiten asistir a los miembros de la comunidad educativa mediante la implementación y aplicación de los protocolos internos de los establecimientos educativos y la activación, cuando fuere necesario, de los protocolos de atención de los demás actores del Sistema Nacional de Convivencia Escolar, en el ámbito de su competencia. El colegio actúa primero con sus protocolos y remite cuando la situación lo exige. En la CNSC, desconfíe de las opciones con «siempre» o «nunca» frente a la ruta de atención.",
+   "fuente": "Decreto 1965 de 2013, art. 38",
+   "consejo": "Atención = protocolos internos + activación de otros actores del sistema cuando fuere necesario.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "mediante la implementación y aplicación de los protocolos internos de los establecimientos educativos y la activación cuando fuere necesario, de los protocolos de atención que para el efecto se tengan implementados por parte de los demás actores que integran el Sistema Nacional de Convivencia Escolar",
+     "ubicacion": "Decreto 1965 de 2013, art. 38"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q482",
+   "caso": "C356",
+   "familia": "NOR-CONV-TIPO",
+   "dificultad": 3,
+   "competencia": "Agresión electrónica y ciberacoso escolar",
+   "enunciado": "Según las definiciones del artículo 39 del Decreto 1965 de 2013, la conducta descrita corresponde a",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ciberacoso escolar, porque es una forma de intimidación con uso de tecnologías como las redes sociales.",
+     "j": "Es incorrecta. Es la propuesta del docente. El ciberacoso exige el uso deliberado de tecnologías para ejercer maltrato psicológico y continuado. Un solo comentario, borrado y sin repetición, no cumple la condición de continuidad."
+    },
+    {
+     "l": "B",
+     "t": "agresión electrónica, porque es un comentario insultante sobre otra persona hecho a través de redes sociales.",
+     "j": "Es correcta. El decreto define la agresión electrónica como toda acción que busque afectar negativamente a otros por medios electrónicos, e incluye realizar comentarios insultantes u ofensivos sobre otros a través de redes sociales."
+    },
+    {
+     "l": "C",
+     "t": "conflicto manejado inadecuadamente, porque no hubo ninguna afectación al cuerpo o a la salud de la compañera.",
+     "j": "Es incorrecta. La ausencia de afectación al cuerpo es una condición de esa definición, pero no basta. El conflicto manejado inadecuadamente parte de una incompatibilidad de intereses no resuelta, y aquí hay una acción que busca afectar a la compañera."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso enfrenta dos definiciones cercanas del artículo 39 del Decreto 1965. La agresión electrónica es toda acción que busque afectar negativamente a otros a través de medios electrónicos, e incluye realizar comentarios insultantes u ofensivos sobre otros a través de redes sociales. El ciberacoso escolar, en cambio, es toda forma de intimidación con uso deliberado de tecnologías para ejercer maltrato psicológico y continuado. El dato clave es que el comentario fue único, se borró y no se repitió: falta la continuidad. En la CNSC, que algo ocurra en redes no basta para hablar de ciberacoso; busque la reiteración.",
+   "fuente": "Decreto 1965 de 2013, art. 39, nums. 3 y 5",
+   "consejo": "Un comentario ofensivo en redes = agresión electrónica; ciberacoso exige maltrato psicológico y continuado.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Es toda acción que busque afectar negativamente a otros a través de medios electrónicos. Incluye la divulgación de fotos o videos íntimos o humillantes en Internet, realizar comentarios insultantes u ofensivos sobre otros a través de redes sociales",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 3, lit. e"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "para ejercer maltrato psicológico y continuado",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 5"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K091",
+   "ficha": "F46",
+   "familia": "NOR-CONV-TIPO",
+   "dificultad": 1,
+   "competencia": "Definición de conflicto en el Decreto 1965",
+   "enunciado": "Según el artículo 39 del Decreto 1965 de 2013, un conflicto es una situación que se caracteriza porque",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "hay una incompatibilidad real o percibida entre una o varias personas frente a sus intereses.",
+     "j": "Es correcta. Es la definición literal del numeral 1 del artículo 39. El conflicto se define por la incompatibilidad de intereses, real o percibida, y no por la existencia de un daño o de una agresión."
+    },
+    {
+     "l": "B",
+     "t": "hay una acción de uno o varios integrantes que busca afectar negativamente a otros miembros.",
+     "j": "Es incorrecta. Esa es la definición de agresión escolar, del numeral 3 del mismo artículo. La agresión se caracteriza por la intención de afectar a otros, mientras que el conflicto solo supone intereses incompatibles."
+    },
+    {
+     "l": "C",
+     "t": "hay una conducta negativa, intencional, metódica y sistemática contra un estudiante o una estudiante.",
+     "j": "Es incorrecta. Esa descripción corresponde al acoso escolar, que el decreto toma del artículo 2 de la Ley 1620 de 2013. El acoso exige reiteración y relación de poder asimétrica; el conflicto no exige ninguna de las dos."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 39 del Decreto 1965 de 2013 define los conceptos de la convivencia escolar en orden de gravedad. El conflicto aparece primero: son situaciones que se caracterizan porque hay una incompatibilidad real o percibida entre una o varias personas frente a sus intereses. No implica agresión ni daño, y por eso puede tramitarse pedagógicamente. La agresión escolar, en cambio, es una acción que busca afectar negativamente a otros, y el acoso añade la conducta metódica, sistemática y reiterada. En la CNSC, reconocer que el conflicto es normal y no una falta es la base para clasificar bien las situaciones.",
+   "fuente": "Decreto 1965 de 2013, art. 39, num. 1",
+   "consejo": "Conflicto = intereses incompatibles (reales o percibidos); no supone agresión.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Son situaciones que se caracterizan porque hay una incompatibilidad real o percibida entre una o varias personas frente a sus intereses.",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K092",
+   "ficha": "F46",
+   "familia": "NOR-CONV-TIPO",
+   "dificultad": 2,
+   "competencia": "Conflicto manejado inadecuadamente",
+   "enunciado": "Según el artículo 39 del Decreto 1965 de 2013, un altercado entre dos estudiantes por un conflicto no resuelto se considera conflicto manejado inadecuadamente siempre y cuando",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ocurra dentro del establecimiento y durante la jornada escolar, y no por fuera de él.",
+     "j": "Es incorrecta. La definición del numeral 2 no pone como condición el lugar ni el horario. Las condiciones que nombra son que por lo menos uno de los involucrados sea estudiante y que no exista afectación al cuerpo o a la salud."
+    },
+    {
+     "l": "B",
+     "t": "sea la primera vez que ocurre entre los mismos estudiantes y no se haya repetido.",
+     "j": "Es incorrecta. La definición no habla de primera vez ni de repetición; la reiteración es un rasgo del acoso escolar. Lo que exige el numeral 2 es que no exista una afectación al cuerpo o a la salud de los involucrados."
+    },
+    {
+     "l": "C",
+     "t": "no exista una afectación al cuerpo o a la salud de cualquiera de los involucrados.",
+     "j": "Es correcta. El numeral 2 termina con esa condición: los altercados, enfrentamientos o riñas son conflictos manejados inadecuadamente siempre y cuando no exista una afectación al cuerpo o a la salud de cualquiera de los involucrados."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El numeral 2 del artículo 39 del Decreto 1965 define los conflictos manejados inadecuadamente como situaciones en las que los conflictos no se resuelven de manera constructiva y dan lugar a hechos que afectan la convivencia, como altercados, enfrentamientos o riñas entre dos o más miembros de la comunidad educativa, de los cuales por lo menos uno es estudiante. La definición se cierra con la condición clave: siempre y cuando no exista una afectación al cuerpo o a la salud de cualquiera de los involucrados. Si hay esa afectación, la situación ya no encaja en esta definición. En la CNSC, la afectación al cuerpo o a la salud es una frontera que cambia la clasificación.",
+   "fuente": "Decreto 1965 de 2013, art. 39, num. 2",
+   "consejo": "Conflicto manejado inadecuadamente: altercado o riña sin afectación al cuerpo ni a la salud.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "siempre y cuando no exista una afectación al cuerpo o a la salud de cualquiera de los involucrados",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 2"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "como altercados, enfrentamientos o riñas entre dos o más miembros de la comunidad educativa de los cuales por lo menos uno es estudiante",
+     "ubicacion": "Decreto 1965 de 2013, art. 39, num. 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q483",
+   "caso": "C357",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "competencia": "Deberes de la familia frente a la Ruta de Atención Integral",
+   "enunciado": "Según el artículo 22 de la Ley 1620 de 2013, frente a esta situación a la familia le corresponde",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "conocer y seguir la Ruta de Atención Integral, de acuerdo con las instrucciones del manual de convivencia.",
+     "j": "Es correcta. El numeral 7 del artículo 22 dice que la familia deberá conocer y seguir la Ruta de Atención Integral cuando se presente un caso de violencia escolar, de acuerdo con las instrucciones del manual de convivencia."
+    },
+    {
+     "l": "B",
+     "t": "decidir con el rector la sanción de los responsables, porque la familia de la víctima participa en el proceso.",
+     "j": "Es incorrecta. La familia sí participa, pero la ley no le asigna decidir sanciones. Su papel es conocer y seguir la ruta y usar los mecanismos establecidos; las decisiones se toman en las instancias y con el debido proceso del manual."
+    },
+    {
+     "l": "C",
+     "t": "acudir primero a las redes sociales para alertar a otras familias, porque así se protege a los demás estudiantes.",
+     "j": "Es incorrecta. Exponer a otros estudiantes en redes no es un mecanismo de la ruta y puede vulnerar sus derechos. La ley pide utilizar los mecanismos legales y los de la Ruta de Atención Integral para restituir los derechos de la hija."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La reacción de la madre es comprensible, pero la Ley 1620 le indica otro camino. El artículo 22 dice que la familia deberá conocer y seguir la Ruta de Atención Integral cuando se presente un caso de violencia escolar, de acuerdo con las instrucciones impartidas en el manual de convivencia, y utilizar los mecanismos legales existentes y los de la ruta para restituir los derechos de sus hijos cuando sean agredidos. La familia participa activamente, pero dentro de la ruta y sin reemplazar a las instancias. En la CNSC, la respuesta correcta encauza a la familia hacia la ruta y el debido proceso, no hacia la sanción inmediata o la exposición pública.",
+   "fuente": "Ley 1620 de 2013, art. 22, nums. 7 y 8",
+   "consejo": "Familia: conocer y seguir la ruta según el manual y usar sus mecanismos para restituir derechos.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Conocer y seguir la Ruta de Atención Integral cuando se presente un caso de violencia escolar, la vulneración de los derechos sexuales y reproductivos o una situación que lo amerite, de acuerdo con las instrucciones impartidas en el manual de convivencia del respectivo establecimiento educativo.",
+     "ubicacion": "Ley 1620 de 2013, art. 22, num. 7"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Utilizar los mecanismos legales existentes y los establecidos en la Ruta de Atención Integral a que se refiere esta ley, para restituir los derechos de sus hijos cuando estos sean agredidos.",
+     "ubicacion": "Ley 1620 de 2013, art. 22, num. 8"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q484",
+   "caso": "C358",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Participación de la familia en el ajuste del manual de convivencia",
+   "enunciado": "Según el artículo 22 de la Ley 1620 de 2013, la participación de las familias en el ajuste del manual debe darse",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "mediante las firmas de la mayoría de los padres, que obligan al rector a adoptar el cambio de inmediato.",
+     "j": "Es incorrecta. Es lo que piden los padres. La ley reconoce su participación, pero la canaliza a través de las instancias de participación definidas en el PEI; reunir firmas no reemplaza ese procedimiento ni obliga al rector a adoptar el cambio."
+    },
+    {
+     "l": "B",
+     "t": "a través de las instancias de participación definidas en el proyecto educativo institucional del colegio.",
+     "j": "Es correcta. El numeral 4 del artículo 22 dice que la familia deberá participar en la revisión y ajuste del manual de convivencia a través de las instancias de participación definidas en el proyecto educativo institucional."
+    },
+    {
+     "l": "C",
+     "t": "solo por medio de los docentes, porque la revisión del manual es una tarea exclusiva del equipo del colegio.",
+     "j": "Es incorrecta. Es la postura del grupo de docentes. La ley no reserva el manual al equipo del colegio: dice expresamente que la familia, como parte de la comunidad educativa, deberá participar en su revisión y ajuste."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las dos posturas del caso fallan por extremos opuestos: una salta el procedimiento y la otra excluye a las familias. El artículo 22 de la Ley 1620 dice que la familia, como parte de la comunidad educativa, deberá participar en la revisión y ajuste del manual de convivencia a través de las instancias de participación definidas en el proyecto educativo institucional del establecimiento. Es decir, la participación es un deber y un derecho, pero se ejerce por los canales institucionales que el propio PEI define. En la CNSC, busque la opción que reconoce la participación y la encauza por las instancias del PEI.",
+   "fuente": "Ley 1620 de 2013, art. 22, num. 4",
+   "consejo": "Familia y manual: participa en su revisión y ajuste a través de las instancias de participación del PEI.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Participar en la revisión y ajuste del manual de convivencia a través de las instancias de participación definidas en el proyecto educativo institucional del establecimiento educativo.",
+     "ubicacion": "Ley 1620 de 2013, art. 22, num. 4"
+    }
+   ]
+  }
+ ]
+}
