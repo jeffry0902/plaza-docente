@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-05",
+ "fecha": "2026-12-05",
+ "casos": [
+  {
+   "id": "C381",
+   "titulo": "Eso no es de matemáticas",
+   "texto": "La docente de Tecnología e Informática propone al docente de Matemáticas de 7.° un proyecto conjunto: los estudiantes medirán el consumo eléctrico de los equipos de la sala de informática, lo representarán en gráficas y calcularán costos para proponer ahorros. Él responde que en su clase solo trabaja ejercicios del libro, porque «los problemas de tecnología no son de matemáticas». Ella revisa el artículo 22 de la Ley 115."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q507",
+   "caso": "C381",
+   "familia": "PED-CURR",
+   "dificultad": 3,
+   "competencia": "Integración de las matemáticas con la tecnología en la secundaria",
+   "enunciado": "Según el artículo 22 de la Ley 115 de 1994, el argumento más sólido para la propuesta de la docente es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la ley pide desarrollar el razonamiento lógico con los sistemas numéricos, métricos y de conjuntos.",
+     "j": "Es incorrecta. Es una verdad a medias: el literal c) sí habla de desarrollar el razonamiento lógico mediante esos sistemas, pero esa parte no responde al colega. El argumento decisivo está en la segunda mitad del literal, sobre su utilización en problemas de la tecnología."
+    },
+    {
+     "l": "B",
+     "t": "la ley pide comprender la dimensión práctica de los conocimientos teóricos en la solución de problemas.",
+     "j": "Es incorrecta. El literal f) es un buen apoyo general para el aprendizaje práctico, pero no menciona las matemáticas ni la tecnología. El literal c) es más preciso porque une el razonamiento lógico matemático con los problemas de la tecnología."
+    },
+    {
+     "l": "C",
+     "t": "la ley pide usar el razonamiento lógico en la solución de problemas de la ciencia, de la tecnología y de la vida.",
+     "j": "Es correcta. El literal c) del artículo 22 propone desarrollar el razonamiento lógico mediante los sistemas numéricos, métricos y otros, así como para su utilización en la interpretación y solución de los problemas de la ciencia, de la tecnología y de la vida cotidiana."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Hay dos opciones que suenan bien. La B usa el literal f), que habla de la dimensión práctica de los conocimientos teóricos, pero no menciona la tecnología. La A usa el literal c), pero solo su primera mitad. La respuesta completa es la segunda mitad del literal c): el razonamiento lógico, mediante el dominio de los sistemas numéricos, geométricos, métricos y otros, se desarrolla también para su utilización en la interpretación y solución de los problemas de la ciencia, de la tecnología y los de la vida cotidiana. Eso contradice directamente al colega. En la CNSC, elija la opción que responde al argumento del caso, no solo la que cita una norma verdadera.",
+   "fuente": "Ley 115 de 1994, art. 22, lit. c",
+   "consejo": "Secundaria, lit. c): razonamiento lógico para resolver problemas de la ciencia, de la tecnología y de la vida.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "así como para su utilización en la interpretación y solución de los problemas de la ciencia, de la tecnología y los de la vida cotidiana",
+     "ubicacion": "Ley 115 de 1994, art. 22, lit. c"
+    }
+   ],
+   "motivo_cuarentena": "Verificación ciega: B (lit. f) también defendible como respaldo del proyecto."
+  }
+ ]
+}
