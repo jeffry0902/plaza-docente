@@ -13,6 +13,8 @@ window.PLAZA_CONFIG = {
   maxRepasoPorReto: 4,
   vidas: 5,
   simulacroPreguntas: 30,
+  // simulacros aplazados: "AAAA-MM": "fecha nueva" (si un mes no se puede el primer sábado)
+  simulacroAplazado: { "2026-12": "2026-12-12" },
   minutosPorPregunta: 3,
   horaSimulacro: "08:00",
   vapidPublic: "BJsHJbs-oKq4i26aQNEJvVe5IKLRxNhsLHD5_UMyRD81bT05EwqqM0Wr-TqXoiWgukYeGcFy08Xg-rC5jfUK42w",

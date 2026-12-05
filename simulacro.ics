@@ -18,6 +18,8 @@ DTSTAMP:20261112T120000Z
 DTSTART;TZID=America/Bogota:20261205T080000
 DTEND;TZID=America/Bogota:20261205T093000
 RRULE:FREQ=MONTHLY;BYDAY=1SA;UNTIL=20271231T235959Z
+EXDATE;TZID=America/Bogota:20261205T080000
+RDATE;TZID=America/Bogota:20261212T080000
 SUMMARY:⏱️ Simulacro del mes - Plaza Docente
 DESCRIPTION:Presenta el simulacro mensual en la app Plaza Docente: 30 preguntas en 90 minutos\, sin interrupciones\, con lápiz y papel.
 BEGIN:VALARM

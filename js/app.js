@@ -372,15 +372,16 @@ function terminarSesion() {
 }
 
 /* ---------- simulacro mensual ---------- */
+function fechaSimulacro(y, m) { return CFG.simulacroAplazado?.[`${y}-${pad(m + 1)}`] || primerSabado(y, m); }
 function primerSabado(y, m) { const d = new Date(y, m, 1, 12); while (d.getDay() !== 6) d.setDate(d.getDate() + 1); return fechaISO(d); }
 function simulacroInfo() {
   const now = new Date(), y = now.getFullYear(), m = now.getMonth(), h = hoy();
   const mesKey = `${y}-${pad(m + 1)}`;
   const hecho = S.estado.simulacros.some(x => x.fecha.startsWith(mesKey));
-  const fechaMes = primerSabado(y, m);
+  const fechaMes = fechaSimulacro(y, m);
   const inicio = S.estado.perfil.inicio || h;
   if (!hecho && h >= fechaMes && fechaMes >= inicio) return { disponible: true, fecha: fechaMes, dias: 0 };
-  const prox = (h < fechaMes && !hecho) ? fechaMes : primerSabado(m === 11 ? y + 1 : y, (m + 1) % 12);
+  const prox = (h < fechaMes && !hecho) ? fechaMes : fechaSimulacro(m === 11 ? y + 1 : y, (m + 1) % 12);
   return { disponible: false, fecha: prox, dias: difDias(h, prox) };
 }
 function cerrarSimulacro() {
@@ -515,7 +516,7 @@ function modalInfoSim() {
   const m = modal(`<div class="center"><div style="font-size:52px">⏱️</div><h2>${sim.disponible ? "¡Hoy es tu simulacro!" : "Próximo simulacro"}</h2>
     <p class="score" style="font-size:30px;color:var(--violet)">${sim.disponible ? "Disponible hoy" : `${fechaLarga(sim.fecha)}`}</p>
     ${sim.disponible ? "" : `<p><b>Faltan ${sim.dias} ${sim.dias === 1 ? "día" : "días"}.</b></p>`}</div>
-    <ul class="small"><li>Cada primer sábado del mes desde las 8:00 a. m., como el examen real.</li><li>${CFG.simulacroPreguntas} preguntas en ${CFG.simulacroPreguntas * CFG.minutosPorPregunta} minutos, sin retroalimentación hasta el final.</li><li>Reserva un espacio tranquilo, con lápiz y papel.</li></ul>
+    <ul class="small"><li>Cada primer sábado del mes desde las 8:00 a. m., como el examen real.${CFG.simulacroAplazado?.[sim.fecha.slice(0, 7)] ? ` <b>Este mes se aplazó al ${fechaLarga(sim.fecha)}.</b>` : ""}</li><li>${CFG.simulacroPreguntas} preguntas en ${CFG.simulacroPreguntas * CFG.minutosPorPregunta} minutos, sin retroalimentación hasta el final.</li><li>Reserva un espacio tranquilo, con lápiz y papel.</li></ul>
     ${hechos.length ? `<p class="small"><b>Tus últimos simulacros:</b> ${hechos.map(x => `${fechaLarga(x.fecha)}: ${x.puntaje.toLocaleString("es-CO", { maximumFractionDigits: 2 })}`).join(" · ")}</p>` : ""}
     ${sim.disponible ? `<button class="btn violet mt" data-m="ir">Presentar simulacro</button>` : ""}
     <button class="btn sec mt" data-m="ics">📅 Agregar recordatorios al calendario</button><button class="btn ghost" data-m="cerrar">Cerrar</button>`);
@@ -547,7 +548,7 @@ function vistaHistorial() {
   for (let k = 0; k < offset; k++) celdas += `<span></span>`;
   for (let dd = 1; dd <= diasMes; dd++) {
     const f = `${CAL.mes}-${pad(dd)}`, A = actividadDe(f), fut = f > d, antes = f < ini;
-    const nivel = A.n === 0 ? 0 : A.n < 6 ? 1 : A.n < 12 ? 2 : 3, sim = primerSabado(y, m - 1) === f;
+    const nivel = A.n === 0 ? 0 : A.n < 6 ? 1 : A.n < 12 ? 2 : 3, sim = fechaSimulacro(y, m - 1) === f;
     celdas += `<button class="cal-d n${nivel} ${A.reto ? "reto" : ""} ${f === d ? "hoy" : ""} ${fut || antes ? "fut" : ""} ${CAL.dia === f ? "sel" : ""}" data-a="calDia" data-f="${f}" ${antes ? "disabled" : ""}>
       <span>${dd}</span>${A.reto ? "<i>🔥</i>" : sim ? "<i>⏱️</i>" : A.lect.length || A.conc.length ? "<i>•</i>" : ""}</button>`;
   }
