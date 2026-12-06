@@ -1,0 +1,900 @@
+{
+ "id": "2026-12-06",
+ "fecha": "2026-12-06",
+ "casos": [
+  {
+   "id": "C395",
+   "titulo": "Manuales de uso",
+   "texto": "En una reunión de área, la docente de Lengua Castellana y la de Tecnología e Informática leen juntas el literal a) del artículo 22 de la Ley 115 de 1994: «El desarrollo de la capacidad para comprender textos y expresar correctamente mensajes complejos, orales y escritos en lengua castellana, así como para entender, mediante un estudio sistemático, los diferentes elementos constitutivos de la lengua». Quieren que los estudiantes de 8.° escriban los manuales de uso de una aplicación que ellos mismos diseñaron."
+  },
+  {
+   "id": "C396",
+   "titulo": "La denuncia que llega del colegio",
+   "texto": "Una estudiante de 7.° le cuenta a su directora de grupo que un adulto ajeno al colegio la agredió sexualmente durante el fin de semana. El rector activa de inmediato la Ruta de Atención Integral. En el comité escolar de convivencia se discute cuál de las entidades del Sistema Nacional de Convivencia Escolar tiene a su cargo, según la Ley 1620, recibir la denuncia y adoptar las medidas de emergencia y de protección."
+  },
+  {
+   "id": "C397",
+   "titulo": "Festival por la convivencia",
+   "texto": "La Secretaría de Educación de Yopal quiere incluir en su plan de prevención de la violencia escolar un festival de música, teatro y deporte que ocupe las tardes de los estudiantes. Un funcionario pregunta cuál entidad del orden nacional tiene, según la Ley 1620, la tarea de promover estrategias de ese tipo dentro del Sistema Nacional de Convivencia Escolar."
+  },
+  {
+   "id": "C398",
+   "titulo": "Una casa pequeña",
+   "texto": "En el comité de convivencia, la orientadora comenta que un estudiante de 6.° vive con su madre y tres hermanos en una casa muy pequeña y que la familia tiene pocos ingresos. La madre trabaja todo el día, pero lo cuida, lo lleva al colegio y está pendiente de sus tareas. Un docente propone pedir al ICBF que el niño sea ubicado fuera de su familia «para que esté mejor»."
+  },
+  {
+   "id": "C399",
+   "titulo": "La salida pedagógica",
+   "texto": "Durante una salida pedagógica a una feria tecnológica, organizada por la institución en horario escolar, un estudiante de 9.° se aleja del grupo para tomar fotos de unos drones y tarda media hora en regresar. Cuando el grupo vuelve al colegio, el docente de Tecnología responsable de la salida comenta a sus colegas: «El cuidado de los muchachos es asunto de los padres; nosotros respondemos solo por lo académico»."
+  },
+  {
+   "id": "C400",
+   "titulo": "En su propia lengua",
+   "texto": "A una sede rural de Yopal llega un estudiante de 5.° que pertenece a una comunidad indígena de la región. Durante el trabajo en grupo de Tecnología e Informática, le explica a un compañero de su misma comunidad, en su lengua materna, cómo armar el circuito. La docente le pide que no vuelva a hacerlo, porque «en el colegio solo se habla español», y anota la falta en el observador."
+  },
+  {
+   "id": "C401",
+   "titulo": "Las contraseñas cambiadas",
+   "texto": "Dos estudiantes de 10.° son señalados de haber cambiado las contraseñas de las cuentas de varios compañeros en la plataforma del colegio. El comité escolar de convivencia revisa los registros de acceso y se dispone a acordar las medidas pedagógicas. El coordinador propone no citarlos, porque «los registros técnicos son claros» y, en todo caso, sus padres ya fueron informados y pueden opinar por ellos."
+  },
+  {
+   "id": "C402",
+   "titulo": "Criterios al final del periodo",
+   "texto": "En marzo, varios padres de 7.° piden a la docente de Tecnología e Informática que les explique los criterios, procedimientos e instrumentos con los que evaluará a sus hijos durante el año. Ella responde que los dará a conocer al cierre del primer periodo, junto con el informe de evaluación, para que «no se presten a reclamos anticipados»."
+  },
+  {
+   "id": "C403",
+   "titulo": "Un criterio para mi hijo",
+   "texto": "Un padre de familia de 9.° no está de acuerdo con que, en Tecnología e Informática, el proyecto final tenga más peso que las pruebas escritas. Le pide a la docente que cambie ese criterio solo para su hijo y anuncia que se quejará si no lo hace. La institución está revisando su sistema institucional de evaluación para el próximo año."
+  },
+  {
+   "id": "C404",
+   "titulo": "Promovida, pero sin bases",
+   "texto": "Una estudiante llega trasladada desde otro municipio con una constancia de desempeño que dice que fue promovida a 8.°. En la evaluación diagnóstica de Tecnología e Informática, la institución receptora encuentra que nunca ha usado hojas de cálculo ni ha programado con bloques, temas que el grupo de 8.° ya trabaja. El coordinador sugiere matricularla en 7.° para que «no se atrase»."
+  },
+  {
+   "id": "C405",
+   "titulo": "El plan de mejoramiento",
+   "texto": "Al terminar el segundo periodo, un estudiante de 10.° firmó con la docente de Tecnología e Informática un plan de mejoramiento con actividades para superar sus dificultades en programación. Tres semanas después no ha entregado ninguna y le dice a la docente que «eso es problema de la profesora, que es la que tiene que enseñar»."
+  },
+  {
+   "id": "C406",
+   "titulo": "Talentos en programación",
+   "texto": "En una institución de Yopal, el equipo de inclusión quiere organizar la atención de dos estudiantes con capacidades excepcionales en programación. Una docente propone basarse solo en la Sección 2 del Capítulo 5, Título 3, Parte 3, Libro 2 del Decreto 1075 de 2015, porque, según ella, «desde 2017 allí quedó todo lo de inclusión y lo anterior se derogó»."
+  },
+  {
+   "id": "C407",
+   "titulo": "¿Dónde busco?",
+   "texto": "Un docente de Tecnología e Informática debe revisar la norma sobre la atención educativa a la población con discapacidad para proponer ajustes razonables en el PIAR de un estudiante de 6.°. Un colega le recomienda buscar en la Sección 1 del Capítulo 5, Título 3, Parte 3, Libro 2 del Decreto 1075 de 2015, «que es la sección de inclusión»."
+  },
+  {
+   "id": "C408",
+   "titulo": "La universidad y la inclusión",
+   "texto": "Una universidad de la Orinoquía prepara la documentación sobre las condiciones de calidad de un programa de licenciatura que ofrecerá en Yopal. La oficina de calidad pregunta qué debe enviar al Ministerio de Educación Nacional, según los parágrafos que el Decreto 1421 de 2017 adicionó a los artículos 2.5.3.2.2.1 y 2.5.3.2.2.2 del Decreto 1075 de 2015, en relación con la población con discapacidad."
+  },
+  {
+   "id": "C409",
+   "titulo": "¿Desde cuándo rige?",
+   "texto": "En una capacitación sobre educación inclusiva, un asistente afirma que el Decreto 1421 de 2017 empezó a regir un año después de su expedición, para que las instituciones tuvieran tiempo de adaptarse, y que no derogó ninguna disposición anterior. La capacitadora le pide revisar el último artículo del decreto."
+  },
+  {
+   "id": "C410",
+   "titulo": "Fuera del colegio",
+   "texto": "A la salida del colegio, un estudiante de 11.°, de 16 años, amenaza con un arma blanca a un compañero y le quita el celular. El rector activa la Ruta de Atención Integral y la Comisaría de Familia, tras conocer el caso, lo remite según la ruta. En el consejo de profesores alguien pregunta quién debe intervenir ahora, según la Ley 1620."
+  },
+  {
+   "id": "C411",
+   "titulo": "El enlace con la policía",
+   "texto": "En la jornada de planeación institucional, el rector de una institución de Yopal quiere dejar claro con qué autoridad tendrá contacto directo en los casos de la Ruta de Atención Integral que requieran apoyo policial. Un docente propone que cada director de grupo llame por su cuenta al cuadrante de policía más cercano cuando lo necesite."
+  },
+  {
+   "id": "C412",
+   "titulo": "La informática es neutral",
+   "texto": "En 10.°, la docente de Tecnología e Informática organiza un debate sobre ética y tecnología. Un estudiante sostiene que los dilemas éticos solo aparecen con desarrollos como la energía nuclear o la manipulación biomédica, y que la informática «es neutral: todo depende de quién la use». La docente prepara su respuesta con la Guía 30 del MEN."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F49",
+   "familia": "NOR-SIST",
+   "titulo": "Responsabilidad penal, Policía de Infancia y Sistema de Información Unificado (Ley 1620, arts. 27 y 28)",
+   "lectura": "Los artículos 27 y 28 de la Ley 1620 de 2013 cierran el mapa de actores y abren el de herramientas. El artículo 27 dice que el coordinador del Sistema de Responsabilidad Penal para Adolescentes, las autoridades judiciales especializadas y los demás entes de ese Sistema intervienen en los casos de violencia escolar que trasciendan el ámbito escolar y revistan las características de una conducta punible, cuando les sean remitidos por el ICBF, las Comisarías de Familia o la Personería. Además, en la Ruta de Atención Integral, la Policía de Infancia y Adolescencia es el enlace con los rectores o directores. El artículo 28 crea el Sistema de Información Unificado de Convivencia Escolar para la identificación, registro y seguimiento de los casos de acoso, violencia escolar y vulneración de derechos sexuales y reproductivos; garantiza el derecho a la intimidad y la confidencialidad de las personas involucradas. Sus estadísticas e informes, junto con datos de encuestas e investigaciones de otras fuentes, sirven de base para la toma de decisiones y para reorientar estrategias y programas de convivencia. En la prueba, recuerde: el sistema de información identifica, registra y hace seguimiento; no publica nombres ni sanciona.",
+   "puntos": [
+    "Conducta punible que trasciende el colegio → Sistema de Responsabilidad Penal para Adolescentes.",
+    "Policía de Infancia y Adolescencia: enlace con los rectores en la Ruta de Atención Integral.",
+    "Sistema de Información Unificado: identificación, registro y seguimiento de casos.",
+    "El sistema garantiza la intimidad y la confidencialidad de las personas involucradas.",
+    "Sus estadísticas, junto con encuestas e investigaciones, orientan decisiones y estrategias."
+   ],
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "para la identificación, registro y seguimiento de los casos de acoso, violencia escolar y de vulneración de derechos sexuales y reproductivos que afecten a los niños, niñas y adolescentes de los establecimientos educativos",
+     "ubicacion": "Ley 1620 de 2013, art. 28"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Este sistema garantizará el derecho a la intimidad y la confidencialidad de las personas involucradas",
+     "ubicacion": "Ley 1620 de 2013, art. 28"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "En la Ruta de Atención Integral, la Policía de Infancia y Adolescencia es el enlace con los rectores o directores de los establecimientos educativos.",
+     "ubicacion": "Ley 1620 de 2013, art. 27"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q521",
+   "caso": "C395",
+   "familia": "LC-LIT",
+   "dificultad": 2,
+   "competencia": "Identificar lo que dice literalmente un enunciado normativo",
+   "enunciado": "Según el literal a), además de comprender textos y expresar mensajes complejos, ese objetivo de la secundaria incluye",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "entender, mediante un estudio sistemático, los diferentes elementos constitutivos de la lengua.",
+     "j": "Es correcta. Después de la expresión «así como», el literal a) agrega una segunda capacidad: entender, mediante un estudio sistemático, los diferentes elementos constitutivos de la lengua. Es lo que el texto dice de forma literal."
+    },
+    {
+     "l": "B",
+     "t": "valorar la lengua castellana como medio de expresión literaria y estudiar la creación literaria.",
+     "j": "Es incorrecta. Ese contenido existe en el artículo 22, pero corresponde al literal b), no al a). La pregunta pide lo que dice el literal citado en el caso, y allí no se habla de la expresión ni de la creación literaria."
+    },
+    {
+     "l": "C",
+     "t": "comprender y expresarse en una lengua extranjera, como la que aparece en muchas aplicaciones.",
+     "j": "Es incorrecta. La comprensión y la capacidad de expresarse en una lengua extranjera es el literal l) del mismo artículo. El literal a) se refiere solo a la lengua castellana y a sus elementos constitutivos."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Es una pregunta de lectura literal sobre un solo literal. El texto tiene dos partes unidas por «así como»: primero, la capacidad para comprender textos y expresar correctamente mensajes complejos, orales y escritos, en lengua castellana; después, la capacidad para entender, mediante un estudio sistemático, los diferentes elementos constitutivos de la lengua. Las otras opciones traen contenidos reales del mismo artículo 22 (literales b y l), y por eso son atractivas, pero no están en el literal a). En la CNSC, cuando el enunciado delimita un fragmento, responda solo con lo que ese fragmento dice, aunque otra opción sea verdadera en otra parte de la norma.",
+   "fuente": "Ley 115 de 1994, art. 22, lit. a",
+   "consejo": "Lit. a): comprender y expresar en castellano «así como» entender los elementos constitutivos de la lengua.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "así como para entender, mediante un estudio sistemático, los diferentes elementos constitutivos de la lengua",
+     "ubicacion": "Ley 115 de 1994, art. 22, lit. a"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q522",
+   "caso": "C396",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Funciones del ICBF frente a los casos que llegan por la ruta",
+   "enunciado": "Entre las entidades que mencionan los artículos 24 a 26 de la Ley 1620 de 2013, la que tiene a su cargo esa función es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el personero municipal, porque atiende los casos que el comité escolar de convivencia no pudo resolver.",
+     "j": "Es incorrecta. El personero atiende los casos no resueltos por el Comité Escolar de Convivencia, pero este caso no llega por esa vía: llega por la activación de la ruta que hace el rector, y para eso la ley asigna la función al ICBF."
+    },
+    {
+     "l": "B",
+     "t": "el ICBF, porque recibe denuncias de los casos que llegan por la activación de la ruta del rector.",
+     "j": "Es correcta. El numeral 3 del artículo 24 encarga al ICBF recibir denuncias y adoptar las medidas de emergencia y de protección cuando los niños son víctimas de delitos o en los casos que provienen de la activación de la ruta por parte de los rectores."
+    },
+    {
+     "l": "C",
+     "t": "el comisario de familia, una vez que el comité escolar de convivencia haya agotado su instancia.",
+     "j": "Es incorrecta. Es la norma correcta aplicada al momento equivocado. El numeral 4 sí habla del comisario de familia después del comité, pero para medidas de prevención o protección; ante un delito con activación de la ruta, la ley no exige esperar al comité."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Hay dos numerales del artículo 24 que se confunden. El numeral 3 encarga al ICBF recibir denuncias y adoptar las medidas de emergencia y de protección necesarias en los casos en que los niños son víctimas de delitos o en los que provienen de la activación de la ruta de atención integral por parte de los rectores. El numeral 4 habla del comisario de familia una vez agotada la instancia del comité escolar, para medidas de prevención o protección. Aquí hay un posible delito y el rector ya activó la ruta: no hay que esperar al comité. En la CNSC, ante un delito contra un estudiante, la respuesta nunca es esperar a que se agote la instancia escolar.",
+   "fuente": "Ley 1620 de 2013, art. 24, num. 3",
+   "consejo": "Delito o caso que llega por la ruta activada por el rector → el ICBF recibe la denuncia y adopta medidas de emergencia.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "El Instituto Colombiano de Bienestar Familiar, en su carácter de coordinador del Sistema Nacional de Bienestar Familiar, será el encargado de",
+     "ubicacion": "Ley 1620 de 2013, art. 24"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Recibir denuncias y adoptar las medidas de emergencia y de protección necesarias en los casos en que los niños, las niñas y los adolescentes sean víctimas de delitos",
+     "ubicacion": "Ley 1620 de 2013, art. 24, num. 3"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "que provienen de la activación de la ruta de atención integral por parte de los rectores de los establecimientos educativos",
+     "ubicacion": "Ley 1620 de 2013, art. 24, num. 3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q523",
+   "caso": "C397",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "competencia": "Papel del Ministerio de Cultura en el Sistema Nacional de Convivencia Escolar",
+   "enunciado": "Según la Ley 1620 de 2013, la entidad que promueve estrategias de ese tipo en el Sistema es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el Ministerio de Cultura, que promueve el arte, la recreación y el deporte contra la violencia escolar.",
+     "j": "Es correcta. El artículo 25 dice que el Ministerio de Cultura promoverá estrategias que, mediante el arte, la recreación, la cultura y el deporte, aporten a la prevención y mitigación de situaciones de violencia escolar y al uso del tiempo libre."
+    },
+    {
+     "l": "B",
+     "t": "el ICBF, que da los lineamientos a las autoridades administrativas y a los consejos de política social.",
+     "j": "Es incorrecta. El ICBF sí da lineamientos a las autoridades administrativas y a los consejos territoriales de política social, pero esa función es de coordinación. La promoción de estrategias de arte, cultura y deporte la asigna la ley a otra entidad."
+    },
+    {
+     "l": "C",
+     "t": "la Personería, que orienta e instruye a los habitantes de su jurisdicción en el ejercicio de sus derechos.",
+     "j": "Es incorrecta. Orientar e instruir a los habitantes en sus derechos es una función real del personero según el artículo 26, pero no es una entidad del orden nacional ni se encarga de promover estrategias artísticas o deportivas."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Cada entidad del Sistema Nacional de Convivencia Escolar tiene una función propia en la Ley 1620. El artículo 25 dice que el Ministerio de Cultura, en el marco del Sistema, promoverá estrategias que mediante el arte, la recreación, la cultura y el deporte aporten a la prevención y mitigación de situaciones de violencia escolar, a la cualificación del uso del tiempo libre y a la formulación de iniciativas de convivencia y cultura ciudadana. Un festival de música, teatro y deporte para ocupar las tardes encaja exactamente con esa descripción. El ICBF coordina y protege; el personero atiende casos no resueltos y orienta. En la CNSC, asocie cada entidad con su verbo: el Ministerio de Cultura promueve.",
+   "fuente": "Ley 1620 de 2013, art. 25",
+   "consejo": "Ministerio de Cultura: arte, recreación, cultura y deporte para prevenir la violencia escolar y cualificar el tiempo libre.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "promoverá estrategias que mediante el arte, la recreación, la cultura y el deporte, aporten a la prevención y mitigación de situaciones de violencia escolar y a la cualificación del uso de tiempo libre",
+     "ubicacion": "Ley 1620 de 2013, art. 25"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q524",
+   "caso": "C398",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Derecho a tener una familia y a no ser separado de ella",
+   "enunciado": "De acuerdo con el artículo 22 de la Ley 1098 de 2006, la propuesta del docente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "procede, porque la falta de recursos impide garantizar los derechos del niño a la alimentación y la vivienda.",
+     "j": "Es incorrecta. Confunde pobreza con desprotección. El artículo 22 permite la separación solo cuando la familia no garantiza las condiciones para el ejercicio de los derechos, y prohíbe expresamente que la condición económica sea la causa."
+    },
+    {
+     "l": "B",
+     "t": "no procede, porque en ningún caso la condición económica de la familia puede dar lugar a la separación.",
+     "j": "Es correcta. El artículo 22 dice que en ningún caso la condición económica de la familia podrá dar lugar a la separación. Además, el caso describe una madre que cuida al niño, lo lleva al colegio y acompaña sus tareas."
+    },
+    {
+     "l": "C",
+     "t": "procede solo si la madre lo acepta por escrito, porque así se respeta su papel de representante legal.",
+     "j": "Es incorrecta. La aceptación escrita de la madre no cambia la causa de la propuesta, que sigue siendo económica. El código no convierte la pobreza en motivo de separación por el hecho de que la familia firme su conformidad."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 22 del Código de la Infancia y la Adolescencia reconoce el derecho de los niños a tener y crecer en el seno de la familia, a ser acogidos y no ser expulsados de ella. Solo pueden ser separados cuando la familia no garantice las condiciones para la realización y el ejercicio de sus derechos, y la norma cierra con una regla tajante: en ningún caso la condición económica de la familia podrá dar lugar a la separación. En el caso, la única razón es la falta de recursos, y la madre cumple con el cuidado. En la CNSC, la pobreza nunca justifica separar a un estudiante de su familia; lo que procede es apoyar a la familia.",
+   "fuente": "Ley 1098 de 2006, art. 22",
+   "consejo": "La condición económica de la familia nunca es causa de separación del niño.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En ningún caso la condición económica de la familia podrá dar lugar a la separación.",
+     "ubicacion": "Ley 1098 de 2006, art. 22"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q525",
+   "caso": "C399",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Custodia y cuidado personal en el ámbito institucional",
+   "enunciado": "Según el artículo 23 de la Ley 1098 de 2006, la afirmación del docente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acertada, porque la ley asigna la custodia a los padres, que deben asumirla de forma permanente y solidaria.",
+     "j": "Es incorrecta. Es una verdad a medias: el artículo 23 sí dice que los padres asumen la custodia en forma permanente y solidaria, pero agrega que la obligación de cuidado personal se extiende a quienes conviven con los niños en el ámbito institucional."
+    },
+    {
+     "l": "B",
+     "t": "inexacta, porque durante la jornada escolar la custodia pasa por completo de los padres a la institución.",
+     "j": "Es incorrecta. Exagera la norma en sentido contrario. El artículo no dice que la custodia pase por completo a la institución: dice que la obligación de cuidado personal se extiende a quienes conviven con el niño, sin quitarles a los padres la suya."
+    },
+    {
+     "l": "C",
+     "t": "inexacta, porque la obligación de cuidado personal se extiende a quienes conviven con ellos en lo institucional.",
+     "j": "Es correcta. El artículo 23 dice que la obligación de cuidado personal se extiende, además, a quienes convivan con los niños en los ámbitos familiar, social o institucional. Durante una salida organizada por el colegio, el docente tiene ese deber."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Dos opciones dicen que el docente se equivoca, pero difieren en el alcance. El artículo 23 de la Ley 1098 dice que los niños tienen derecho a que sus padres asuman directa y oportunamente su custodia, y luego agrega: la obligación de cuidado personal se extiende, además, a quienes convivan con ellos en los ámbitos familiar, social o institucional. La palabra clave es «se extiende»: el deber de los padres no desaparece, pero el docente que acompaña a los estudiantes en una actividad institucional también lo tiene. En la CNSC, recuerde que el docente responde por el cuidado de los estudiantes a su cargo, no solo por lo académico.",
+   "fuente": "Ley 1098 de 2006, art. 23",
+   "consejo": "El cuidado personal se extiende a quienes conviven con el niño en el ámbito institucional: el docente también responde.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "La obligación de cuidado personal se extiende, además, a quienes convivan con ellos en los ámbitos familiar, social o institucional, o a sus representantes legales.",
+     "ubicacion": "Ley 1098 de 2006, art. 23"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q526",
+   "caso": "C400",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Derecho a la identidad: lengua de origen y cultura",
+   "enunciado": "Según el artículo 25 de la Ley 1098 de 2006, la actuación de la docente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "desconoce el derecho del niño a preservar su lengua de origen, su cultura y su idiosincrasia.",
+     "j": "Es correcta. El artículo 25 reconoce el derecho a la identidad y dice que los niños tienen derecho a preservar su lengua de origen, su cultura e idiosincrasia. Prohibirle usarla y anotarlo como falta contradice ese derecho."
+    },
+    {
+     "l": "B",
+     "t": "es adecuada, porque la escuela debe garantizar que todos aprendan y usen la lengua castellana.",
+     "j": "Es incorrecta. Es una verdad a medias: aprender la lengua castellana es un objetivo de la educación, pero eso no autoriza a prohibir la lengua de origen. El código protege expresamente el derecho a preservarla como parte de la identidad."
+    },
+    {
+     "l": "C",
+     "t": "es adecuada en la clase, porque fuera del aula el estudiante puede seguir usando su propia lengua.",
+     "j": "Es incorrecta. Limitar el derecho a los espacios fuera del aula no lo respeta. El artículo 25 no establece esa restricción, y en el caso el estudiante usaba su lengua precisamente para aprender y ayudar a un compañero."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 25 de la Ley 1098 regula el derecho a la identidad: el nombre, la nacionalidad y la filiación, y además dice que los niños tienen derecho a preservar su lengua de origen, su cultura e idiosincrasia. En el caso, el estudiante usa su lengua para explicar el circuito a un compañero, es decir, la usa para aprender. Prohibirla y registrarla como falta en el observador vulnera ese derecho. Enseñar la lengua castellana es compatible con respetar la lengua materna; no la reemplaza. En la CNSC, desconfíe de las opciones que convierten un rasgo de la identidad cultural de un estudiante en una falta disciplinaria.",
+   "fuente": "Ley 1098 de 2006, art. 25",
+   "consejo": "Identidad: derecho a preservar la lengua de origen, la cultura y la idiosincrasia.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Tienen derecho a preservar su lengua de origen, su cultura e idiosincrasia.",
+     "ubicacion": "Ley 1098 de 2006, art. 25"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q527",
+   "caso": "C401",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Derecho al debido proceso y a ser escuchado",
+   "enunciado": "Según el artículo 26 de la Ley 1098 de 2006, antes de decidir, el comité debe",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "escuchar a los padres de los estudiantes y tener en cuenta sus opiniones, porque son sus representantes.",
+     "j": "Es incorrecta. Escuchar a los padres es valioso, pero no reemplaza lo que exige la norma. El artículo 26 dice que los propios niños y adolescentes tendrán derecho a ser escuchados, y que sus opiniones deberán ser tenidas en cuenta."
+    },
+    {
+     "l": "B",
+     "t": "revisar de nuevo los registros técnicos, porque si son claros no hace falta escuchar a los estudiantes.",
+     "j": "Es incorrecta. La claridad de las pruebas no suprime una garantía del debido proceso. El artículo 26 reconoce el derecho a ser escuchado en toda actuación, cualquiera que sea la fuerza de la evidencia disponible."
+    },
+    {
+     "l": "C",
+     "t": "escuchar a los estudiantes y tener en cuenta sus opiniones, porque la ley les da ese derecho en toda actuación.",
+     "j": "Es correcta. El artículo 26 dice que, en toda actuación administrativa, judicial o de cualquier otra naturaleza en que estén involucrados, los niños y adolescentes tendrán derecho a ser escuchados y sus opiniones deberán ser tenidas en cuenta."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las opciones A y C proponen escuchar a alguien antes de decidir; la diferencia está en a quién. El artículo 26 de la Ley 1098 reconoce el derecho al debido proceso y agrega que, en toda actuación administrativa, judicial o de cualquier otra naturaleza en que estén involucrados, los niños, las niñas y los adolescentes tendrán derecho a ser escuchados y sus opiniones deberán ser tenidas en cuenta. La expresión «de cualquier otra naturaleza» incluye una actuación del comité escolar. Informar a los padres no sustituye la voz del estudiante. En la CNSC, toda opción que decida sobre un estudiante sin oírlo es contraria al debido proceso.",
+   "fuente": "Ley 1098 de 2006, art. 26",
+   "consejo": "Debido proceso: el estudiante tiene derecho a ser escuchado en toda actuación; oír a los padres no lo reemplaza.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En toda actuación administrativa, judicial o de cualquier otra naturaleza en que estén involucrados, los niños, las niñas y los adolescentes, tendrán derecho a ser escuchados y sus opiniones deberán ser tenidas en cuenta.",
+     "ubicacion": "Ley 1098 de 2006, art. 26"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q528",
+   "caso": "C402",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 2,
+   "competencia": "Derechos de los padres frente al sistema institucional de evaluación",
+   "enunciado": "Según el artículo 2.3.3.3.3.14 del Decreto 1075 de 2015, la respuesta de la docente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "desconoce el derecho de los padres a conocer el sistema de evaluación desde el inicio del año escolar.",
+     "j": "Es correcta. El numeral 1 del artículo 2.3.3.3.3.14 dice que los padres tienen derecho a conocer el sistema institucional de evaluación: criterios, procedimientos e instrumentos de evaluación y promoción, desde el inicio de año escolar."
+    },
+    {
+     "l": "B",
+     "t": "es válida, porque los padres tienen derecho a recibir informes periódicos, no a conocer criterios por anticipado.",
+     "j": "Es incorrecta. Es una verdad a medias: recibir los informes periódicos sí es un derecho de los padres, pero no es el único. El mismo artículo reconoce, en primer lugar, el derecho a conocer los criterios desde el inicio del año escolar."
+    },
+    {
+     "l": "C",
+     "t": "es válida si el consejo académico la avala, porque es la instancia que orienta la evaluación del área.",
+     "j": "Es incorrecta. Ninguna instancia institucional puede avalar que se aplace un derecho que la norma fija en un momento preciso. Los padres deben conocer el sistema de evaluación desde el inicio del año escolar, no al cierre del periodo."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 2.3.3.3.3.14 del Decreto 1075 de 2015, que recoge el artículo 14 del Decreto 1290 de 2009, enumera cuatro derechos de los padres en el proceso formativo: conocer el sistema institucional de evaluación (criterios, procedimientos e instrumentos de evaluación y promoción) desde el inicio de año escolar, acompañar el proceso evaluativo, recibir los informes periódicos y recibir oportunamente respuestas a sus inquietudes. La clave está en el momento: «desde el inicio de año escolar». Aplazar los criterios hasta el informe del periodo desconoce ese derecho. En la CNSC, la evaluación transparente se anuncia antes de evaluar, no después.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.14, num. 1 (Decreto 1290 de 2009, art. 14)",
+   "consejo": "Padres: conocen criterios, procedimientos e instrumentos de evaluación desde el inicio del año escolar.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Derechos de los padres de familia. En el proceso formativo de sus hijos, los padres de familia tienen los siguientes derechos",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.14"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Conocer el sistema institucional de evaluación de los estudiantes: criterios, procedimientos e instrumentos de evaluación y promoción desde el inicio de año escolar.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.14, num. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q529",
+   "caso": "C403",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 3,
+   "competencia": "Deberes de los padres en la definición de criterios de evaluación",
+   "enunciado": "De acuerdo con el artículo 2.3.3.3.3.15 del Decreto 1075 de 2015, la docente debe orientar al padre para que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "lleve su propuesta directamente al rector, que es quien aprueba los criterios de evaluación del área.",
+     "j": "Es incorrecta. Acudir al rector parece un conducto razonable, pero no es lo que dice la norma. El decreto pide a los padres participar en la definición de los criterios a través de las instancias del gobierno escolar, no por gestión individual ante el rector."
+    },
+    {
+     "l": "B",
+     "t": "participe, a través de las instancias del gobierno escolar, en la definición de los criterios de evaluación.",
+     "j": "Es correcta. El numeral 1 del artículo 2.3.3.3.3.15 dice que los padres deben participar, a través de las instancias del gobierno escolar, en la definición de criterios y procedimientos de la evaluación del aprendizaje y la promoción escolar."
+    },
+    {
+     "l": "C",
+     "t": "acuerde con ella un criterio diferente para su hijo, ya que los padres deben acompañar el proceso evaluativo.",
+     "j": "Es incorrecta. Acompañar el proceso evaluativo es un derecho de los padres, pero no autoriza a pactar criterios individuales con un docente. Los criterios se definen de manera institucional y la participación de los padres se canaliza por el gobierno escolar."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La petición del padre mezcla dos cosas: su inconformidad con un criterio, que es legítima, y la forma de resolverla, que no lo es. El artículo 2.3.3.3.3.15 del Decreto 1075 (artículo 15 del Decreto 1290) dice que los padres deben participar, a través de las instancias del gobierno escolar, en la definición de criterios y procedimientos de la evaluación del aprendizaje de los estudiantes y la promoción escolar. Como la institución está revisando su sistema de evaluación, el padre tiene un canal formal para su propuesta. Ni un pacto individual con la docente ni una gestión directa ante el rector sustituyen ese canal. En la CNSC, la participación de los padres pasa por el gobierno escolar.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.15, num. 1 (Decreto 1290 de 2009, art. 15)",
+   "consejo": "Padres: participan en los criterios de evaluación a través de las instancias del gobierno escolar.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Participar, a través de las instancias del gobierno escolar, en la definición de criterios procedimientos de la evaluación del aprendizaje de los estudiantes y promoción escolar.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.15, num. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q530",
+   "caso": "C404",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 3,
+   "competencia": "Constancias de desempeño y traslado entre establecimientos",
+   "enunciado": "Según el artículo 2.3.3.3.3.17 del Decreto 1075 de 2015, la institución debe",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "matricularla en 7.°, porque la evaluación diagnóstica mostró que no tiene las bases que exige el grado 8.°.",
+     "j": "Es incorrecta. El decreto no permite que la evaluación diagnóstica deshaga la promoción. Dice que el estudiante será matriculado en el grado al que fue promovido según la constancia, y que el diagnóstico sirve para definir apoyos."
+    },
+    {
+     "l": "B",
+     "t": "matricularla en 8.° sin más acciones, porque la constancia de desempeño obliga a respetar su promoción.",
+     "j": "Es incorrecta. Acierta en el grado, pero se queda corta. El mismo artículo dice que, si la evaluación diagnóstica muestra que el estudiante necesita procesos de apoyo, el establecimiento receptor debe implementarlos."
+    },
+    {
+     "l": "C",
+     "t": "matricularla en 8.° e implementar procesos de apoyo, porque el diagnóstico mostró que los necesita.",
+     "j": "Es correcta. El artículo 2.3.3.3.3.17 dice que el estudiante será matriculado en el grado al que fue promovido y que, si la evaluación diagnóstica muestra que necesita apoyo para estar acorde con el nuevo curso, el establecimiento debe implementar esos procesos."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Este caso tiene dos condiciones y cada una lleva a una parte de la respuesta. Primera: la constancia de desempeño reporta que la estudiante fue promovida, así que será matriculada en el grado al que fue promovida según el reporte. Segunda: la evaluación diagnóstica del colegio receptor encontró vacíos; en ese caso, el establecimiento debe implementar procesos de apoyo para que esté acorde con las exigencias académicas del nuevo curso. La opción B cumple solo la primera condición y la A desconoce la promoción. En la CNSC, un traslado no es motivo para devolver de grado a un estudiante: se respeta la promoción y se dan apoyos.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.17 (Decreto 1290 de 2009, art. 17)",
+   "consejo": "Traslado: se matricula en el grado al que fue promovido; si el diagnóstico muestra vacíos, se implementan apoyos.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "será matriculado en el grado al que fue promovido según el reporte",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.17"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "considera que el estudiante necesita procesos de apoyo para estar acorde con las exigencias académicas del nuevo curso, debe implementarlos",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.17"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q531",
+   "caso": "C405",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 1,
+   "competencia": "Deberes del estudiante en el proceso evaluativo",
+   "enunciado": "Según el artículo 2.3.3.3.3.13 del Decreto 1075 de 2015, entre los deberes del estudiante está",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cumplir con las recomendaciones y compromisos adquiridos para la superación de sus debilidades.",
+     "j": "Es correcta. El numeral 2 del artículo 2.3.3.3.3.13 dice que el estudiante debe cumplir con las recomendaciones y compromisos adquiridos para la superación de sus debilidades. El plan de mejoramiento firmado es uno de esos compromisos."
+    },
+    {
+     "l": "B",
+     "t": "pedir a sus padres que asuman el seguimiento de las actividades pendientes de su plan de mejora.",
+     "j": "Es incorrecta. El seguimiento permanente al proceso evaluativo es un deber de los padres según el artículo siguiente, pero no reemplaza el deber propio del estudiante. Él mismo debe cumplir los compromisos que adquirió para superar sus debilidades."
+    },
+    {
+     "l": "C",
+     "t": "recibir oportunamente respuestas a las inquietudes presentadas sobre su proceso de evaluación.",
+     "j": "Es incorrecta. Recibir oportunamente respuestas sobre el proceso de evaluación aparece en el decreto como un derecho de los padres de familia, no como un deber del estudiante. Además, no responde a lo que pide el enunciado."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 2.3.3.3.3.13 del Decreto 1075 (artículo 13 del Decreto 1290 de 2009) fija dos deberes del estudiante para el mejor desarrollo de su proceso formativo: cumplir con los compromisos académicos y de convivencia definidos por el establecimiento, y cumplir con las recomendaciones y compromisos adquiridos para la superación de sus debilidades. El estudiante del caso firmó un plan de mejoramiento y no lo cumple: incumple el segundo deber. La docente tiene sus propias responsabilidades, pero la norma reparte las obligaciones entre todos los actores. En la CNSC, recuerde que el sistema de evaluación asigna deberes al estudiante, a los padres y a la institución.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.13, num. 2 (Decreto 1290 de 2009, art. 13)",
+   "consejo": "Estudiante: cumple las recomendaciones y compromisos adquiridos para superar sus debilidades.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Cumplir con las recomendaciones y compromisos adquiridos para la superación de sus debilidades.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.13, num. 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q532",
+   "caso": "C406",
+   "familia": "PED-INCL",
+   "dificultad": 2,
+   "competencia": "Alcance de la regulación para capacidades o talentos excepcionales",
+   "enunciado": "Según el artículo 10 del Decreto 1421 de 2017, las disposiciones de la Sección 1 de ese capítulo",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "quedaron derogadas, porque desde 2017 toda la atención educativa inclusiva se rige por la Sección 2.",
+     "j": "Es incorrecta. El artículo 10 dice lo contrario: las disposiciones de la Sección 1 continúan vigentes. Lo que cambió es su alcance, que quedó limitado a la población con capacidades o talentos excepcionales."
+    },
+    {
+     "l": "B",
+     "t": "continúan vigentes y rigen únicamente para la población con capacidades o talentos excepcionales.",
+     "j": "Es correcta. El artículo 10 dice que las disposiciones de la Sección 1, Capítulo 5, Título 3, Parte 3, Libro 2 del Decreto 1075 continúan vigentes y regirán únicamente para la población con capacidades o talentos excepcionales."
+    },
+    {
+     "l": "C",
+     "t": "continúan vigentes y rigen tanto para la población con discapacidad como para la de talentos.",
+     "j": "Es incorrecta. Acierta en la vigencia, pero no en el alcance. El artículo 10 dice que la Sección 1 rige únicamente para la población con talentos excepcionales; lo relativo a la discapacidad quedó principalmente en la Sección 2."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El Decreto 1421 de 2017 reorganizó las normas de atención educativa dentro del Decreto 1075 de 2015. Su artículo 10 aclara que, a partir de su expedición, las disposiciones de la Sección 1, Capítulo 5, Título 3, Parte 3, Libro 2 continúan vigentes y regirán únicamente para la población con capacidades o talentos excepcionales; y que las disposiciones sobre la población con discapacidad se encuentran principalmente en la Sección 2. Para los dos estudiantes con talentos en programación, la referencia es la Sección 1, que no fue derogada. En la CNSC, no confunda la atención a talentos excepcionales con la atención a estudiantes con discapacidad: están en secciones distintas.",
+   "fuente": "Decreto 1421 de 2017, art. 10",
+   "consejo": "Sección 1 (talentos excepcionales) sigue vigente; Sección 2 = población con discapacidad.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "continúan vigentes y regirán únicamente para la población con capacidades o talentos excepcionales",
+     "ubicacion": "Decreto 1421 de 2017, art. 10"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q533",
+   "caso": "C407",
+   "familia": "PED-INCL",
+   "dificultad": 2,
+   "competencia": "Ubicación normativa de la atención a la población con discapacidad",
+   "enunciado": "De acuerdo con el artículo 10 del Decreto 1421 de 2017, las disposiciones sobre la población con discapacidad se encuentran",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "principalmente en la Sección 1, que se mantuvo vigente para toda la población de la educación inclusiva.",
+     "j": "Es incorrecta. La Sección 1 sí se mantuvo vigente, pero el artículo 10 dice que rige únicamente para la población con capacidades o talentos excepcionales. Por eso no es la sección indicada para el PIAR de un estudiante con discapacidad."
+    },
+    {
+     "l": "B",
+     "t": "únicamente en el texto del Decreto 1421, porque sus normas no se incorporaron al Decreto 1075 de 2015.",
+     "j": "Es incorrecta. El Decreto 1421 de 2017 modificó y adicionó el Decreto 1075 de 2015, y el artículo 10 remite precisamente a una sección de ese decreto para las disposiciones relacionadas con la población con discapacidad."
+    },
+    {
+     "l": "C",
+     "t": "principalmente en la Sección 2 del Capítulo 5, Título 3, Parte 3, Libro 2 del Decreto 1075 de 2015.",
+     "j": "Es correcta. El segundo inciso del artículo 10 dice que las disposiciones que tengan que ver con la población con discapacidad se encontrarán establecidas, principalmente, en la Sección 2 de ese capítulo, título, parte y libro del Decreto 1075."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 10 del Decreto 1421 de 2017 tiene dos incisos que funcionan juntos. El primero dice que la Sección 1 del Capítulo 5, Título 3, Parte 3, Libro 2 del Decreto 1075 de 2015 continúa vigente, pero solo para la población con capacidades o talentos excepcionales. El segundo dice que las disposiciones que tengan que ver con la población con discapacidad se encontrarán establecidas, principalmente, en la Sección 2. Allí están, entre otras, las reglas sobre el PIAR y los ajustes razonables. El colega confunde «inclusión» con una sola sección. En la CNSC, recuerde la división: Sección 1 para talentos, Sección 2 para discapacidad.",
+   "fuente": "Decreto 1421 de 2017, art. 10, inc. 2",
+   "consejo": "Población con discapacidad → principalmente Sección 2 del Cap. 5, Tít. 3, Parte 3, Libro 2 del Decreto 1075.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "las disposiciones que tengan que ver con la población con discapacidad, se encontrarán establecidas principalmente, en la Sección 2",
+     "ubicacion": "Decreto 1421 de 2017, art. 10"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q534",
+   "caso": "C408",
+   "familia": "PED-INCL",
+   "dificultad": 2,
+   "competencia": "Inclusión de la población con discapacidad en la educación superior",
+   "enunciado": "Según esos parágrafos, las instituciones de educación superior remitirán al Ministerio",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el listado de los estudiantes con discapacidad que estén matriculados y el plan de apoyos de cada uno.",
+     "j": "Es incorrecta. Los parágrafos no piden listados de estudiantes ni planes individuales. Piden información sobre cómo la institución formalizará las políticas de inclusión en las condiciones de calidad, es decir, información institucional."
+    },
+    {
+     "l": "B",
+     "t": "la información que permita verificar cómo formalizarán las políticas de inclusión en cada condición de calidad.",
+     "j": "Es correcta. Los parágrafos dicen que las instituciones de educación superior remitirán la información necesaria y suficiente que permita verificar al Ministerio la manera en que se formalizarán en cada una de las condiciones de calidad las políticas de inclusión."
+    },
+    {
+     "l": "C",
+     "t": "la certificación de accesibilidad física de sus sedes expedida por la secretaría de educación del municipio.",
+     "j": "Es incorrecta. Los parágrafos no mencionan certificaciones de accesibilidad ni a las secretarías de educación. La información que se remite se refiere a la formalización de las políticas de inclusión en las condiciones de calidad."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Los artículos 8 y 9 del Decreto 1421 de 2017 adicionaron el mismo parágrafo a dos artículos del Decreto 1075 de 2015 sobre condiciones de calidad en la educación superior. El texto dice que las instituciones de educación superior remitirán la información necesaria y suficiente que permita verificar al Ministerio de Educación Nacional la manera en que se formalizarán en cada una de las condiciones de calidad las políticas de inclusión para la población con discapacidad, cuando ello resulte procedente. Es una exigencia institucional, no un reporte de estudiantes ni una certificación local. En la CNSC, recuerde que la educación inclusiva del Decreto 1421 alcanza también la educación superior.",
+   "fuente": "Decreto 1421 de 2017, arts. 8 y 9",
+   "consejo": "Educación superior: remitir información que permita verificar cómo se formalizan las políticas de inclusión en las condiciones de calidad.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Las instituciones de educación superior remitirán la información necesaria y suficiente que permita verificar al Ministerio de Educación Nacional la manera en que se formalizarán en cada una de las condiciones de calidad previstas en este artículo las políticas de inclusión para la población con discapacidad",
+     "ubicacion": "Decreto 1421 de 2017, art. 8"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q535",
+   "caso": "C409",
+   "familia": "PED-INCL",
+   "dificultad": 1,
+   "competencia": "Vigencia y derogatoria del Decreto 1421 de 2017",
+   "enunciado": "Según el artículo 11 del Decreto 1421 de 2017, el decreto",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "rige desde el año escolar siguiente a su expedición y no deroga ninguna disposición del Decreto 1075.",
+     "j": "Es incorrecta. El artículo 11 no difiere la vigencia al año escolar siguiente: dice que el decreto rige a partir de la fecha de su publicación. Además, sí deroga una disposición: el artículo 2.3.3.4.3.6 del Decreto 1075 de 2015."
+    },
+    {
+     "l": "B",
+     "t": "rige desde su publicación y deroga el artículo 2.3.3.4.3.6 del Decreto 1075 de 2015.",
+     "j": "Es correcta. El artículo 11 dice que el presente decreto rige a partir de la fecha de su publicación y deroga el artículo 2.3.3.4.3.6 del Decreto número 1075 de 2015. Así lo recuerda la capacitadora al asistente."
+    },
+    {
+     "l": "C",
+     "t": "rige un año después de su publicación y deroga toda la Sección 1 del Capítulo 5 del Decreto 1075.",
+     "j": "Es incorrecta. Falla en la vigencia y en la derogatoria. El decreto rige desde su publicación, y el artículo 10 dice expresamente que las disposiciones de la Sección 1 continúan vigentes para la población con talentos excepcionales."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 11 del Decreto 1421 de 2017, titulado «Vigencia y derogatoria», es breve: el presente decreto rige a partir de la fecha de su publicación y deroga el artículo 2.3.3.4.3.6 del Decreto número 1075 de 2015. El asistente se equivoca en las dos cosas. La opción C añade un error frecuente: creer que el decreto derogó la Sección 1, cuando el artículo 10 dice que esa sección continúa vigente para la población con capacidades o talentos excepcionales. En la CNSC, las preguntas de vigencia se responden con el último artículo de la norma; no suponga plazos de transición que el texto no menciona para su entrada en vigor.",
+   "fuente": "Decreto 1421 de 2017, art. 11",
+   "consejo": "Decreto 1421: rige desde su publicación; deroga el art. 2.3.3.4.3.6 del Decreto 1075.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "El presente decreto rige a partir de la fecha de su publicación y deroga el artículo 2.3.3.4.3.6 del Decreto número 1075 de 2015",
+     "ubicacion": "Decreto 1421 de 2017, art. 11"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q536",
+   "caso": "C410",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Intervención del Sistema de Responsabilidad Penal para Adolescentes",
+   "enunciado": "Según el artículo 27 de la Ley 1620 de 2013, en un caso como este, una vez remitido, corresponde intervenir a",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "las autoridades del Sistema de Responsabilidad Penal para Adolescentes, por ser una conducta punible.",
+     "j": "Es correcta. El artículo 27 dice que al coordinador y a las autoridades del Sistema de Responsabilidad Penal para Adolescentes les corresponde intervenir en los casos de violencia escolar que trasciendan el ámbito escolar y revistan las características de una conducta punible."
+    },
+    {
+     "l": "B",
+     "t": "el comité escolar de convivencia, porque el caso se presentó entre estudiantes del mismo establecimiento.",
+     "j": "Es incorrecta. Que los estudiantes sean del mismo colegio no mantiene el caso en la instancia escolar. Cuando la violencia trasciende el ámbito escolar y reviste las características de una conducta punible, la ley asigna la intervención a otro sistema."
+    },
+    {
+     "l": "C",
+     "t": "el personero municipal, porque atiende los casos que el comité escolar de convivencia no logró resolver.",
+     "j": "Es incorrecta. Es la autoridad equivocada para este tipo de caso. El personero atiende los casos que no resolvió el comité, pero aquí hay una conducta punible que la Comisaría ya remitió, y la ley la asigna al Sistema de Responsabilidad Penal para Adolescentes."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 27 de la Ley 1620 de 2013 dice que corresponde al coordinador del Sistema de Responsabilidad Penal para Adolescentes, a las autoridades judiciales especializadas y a los demás entes de ese Sistema intervenir en aquellos casos de violencia escolar que trasciendan el ámbito escolar y revistan las características de la comisión de una conducta punible, y que les sean remitidos por el ICBF, las Comisarías de Familia o la Personería. El caso cumple las dos condiciones: amenaza con arma y despojo del celular, fuera del colegio, y remisión de la Comisaría. En la CNSC, cuando hay una posible conducta punible, la respuesta sale del ámbito escolar.",
+   "fuente": "Ley 1620 de 2013, art. 27",
+   "consejo": "Violencia escolar que trasciende el ámbito escolar y es conducta punible → Sistema de Responsabilidad Penal para Adolescentes.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "intervenir en aquellos casos de violencia escolar que trasciendan el ámbito escolar y revistan las características de la comisión de una conducta punible",
+     "ubicacion": "Ley 1620 de 2013, art. 27"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q537",
+   "caso": "C411",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "competencia": "Enlace de la policía con los establecimientos en la Ruta de Atención Integral",
+   "enunciado": "Según el artículo 27 de la Ley 1620 de 2013, en la Ruta de Atención Integral el enlace con los rectores es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el cuadrante de la Policía Nacional más cercano a la sede del establecimiento educativo.",
+     "j": "Es incorrecta. La ley no designa como enlace al cuadrante del barrio ni deja el contacto a cada director de grupo. El artículo 27 nombra una dependencia especializada como enlace con los rectores o directores."
+    },
+    {
+     "l": "B",
+     "t": "el comisario de familia, que actúa una vez agotada la instancia del comité escolar.",
+     "j": "Es incorrecta. El comisario de familia tiene funciones en la ruta, como adoptar medidas de prevención o protección una vez agotada la instancia del comité, pero la ley no lo designa como enlace policial con los rectores."
+    },
+    {
+     "l": "C",
+     "t": "la Policía de Infancia y Adolescencia, que la ley designa como enlace con los rectores.",
+     "j": "Es correcta. El artículo 27 dice que, en la Ruta de Atención Integral, la Policía de Infancia y Adolescencia es el enlace con los rectores o directores de los establecimientos educativos. Es la autoridad con la que el rector debe articularse."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El segundo inciso del artículo 27 de la Ley 1620 de 2013 es corto y muy preguntado: en la Ruta de Atención Integral, la Policía de Infancia y Adolescencia es el enlace con los rectores o directores de los establecimientos educativos. Eso tiene dos consecuencias para el caso. La primera, que la autoridad es una dependencia especializada, no cualquier cuadrante. La segunda, que el enlace es con el rector o director, no con cada docente por su cuenta. El comisario de familia cumple otras funciones dentro de la ruta. En la CNSC, cuando una opción ponga a la policía en la ruta escolar, verifique que sea la de Infancia y Adolescencia y que el contacto pase por el rector.",
+   "fuente": "Ley 1620 de 2013, art. 27, inc. 2",
+   "consejo": "Ruta de Atención Integral: la Policía de Infancia y Adolescencia es el enlace con los rectores.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "En la Ruta de Atención Integral, la Policía de Infancia y Adolescencia es el enlace con los rectores o directores de los establecimientos educativos.",
+     "ubicacion": "Ley 1620 de 2013, art. 27"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q538",
+   "caso": "C412",
+   "familia": "DIS-CTS",
+   "dificultad": 3,
+   "competencia": "Reflexión ética sobre las TIC",
+   "enunciado": "Con base en la Guía 30, la respuesta más adecuada de la docente es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el estudiante tiene razón, pues la guía ubica la controversia ética sobre todo en la energía nuclear y la biomedicina.",
+     "j": "Es incorrecta. Es una verdad a medias: la Guía 30 sí menciona la energía nuclear y las manipulaciones biomédicas como ejemplos de mayor controversia, pero a continuación dice que las TIC también son fuente de discusiones éticas."
+    },
+    {
+     "l": "B",
+     "t": "las TIC también son fuente de discusiones éticas, por ejemplo sobre privacidad, propiedad de programas y equidad.",
+     "j": "Es correcta. La Guía 30 dice que las TIC también son fuente de discusiones éticas relacionadas con su uso, y da ejemplos: la privacidad y la confidencialidad, los derechos de propiedad de los programas y el acceso en condiciones de equidad."
+    },
+    {
+     "l": "C",
+     "t": "las TIC plantean sobre todo problemas técnicos de seguridad, que se resuelven con antivirus y claves seguras.",
+     "j": "Es incorrecta. Reduce el asunto a lo técnico. Las medidas de seguridad informática son útiles, pero la Guía 30 habla de discusiones éticas sobre las TIC, como la privacidad, la propiedad de los programas y las relaciones con el poder social."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 30 explica que el cuestionamiento ético sobre la tecnología surge porque algunos desarrollos aportan beneficios y, a la vez, plantean dilemas, y menciona la energía nuclear y las manipulaciones biomédicas. Pero inmediatamente agrega que las TIC también son fuente de discusiones éticas relacionadas con su uso y con las situaciones de amenaza que se derivan de ellas, con ejemplos como la privacidad y la confidencialidad, los derechos de propiedad de los programas, la responsabilidad por su mal funcionamiento y el acceso en condiciones de equidad. La informática no es neutral. En la CNSC, el componente tecnología y sociedad pide reflexionar éticamente también sobre las herramientas digitales cotidianas.",
+   "fuente": "Guía 30 MEN (2008), cap. 1, ética y tecnología",
+   "consejo": "Las TIC también generan dilemas éticos: privacidad, propiedad de los programas, responsabilidad, equidad en el acceso.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Las Tecnologías de la Información y la Comunicación (TIC), también son fuente de discusiones éticas relacionadas con su uso y con las situaciones de amenaza que se derivan de ellas.",
+     "ubicacion": "Guía 30 MEN (2008), p. 10"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "que ver con la privacidad y la confidencialidad, con los derechos de propiedad de los programas",
+     "ubicacion": "Guía 30 MEN (2008), p. 10"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "el acceso a dichas tecnologías en condiciones de equidad",
+     "ubicacion": "Guía 30 MEN (2008), p. 10"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K097",
+   "ficha": "F49",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "competencia": "Finalidad del Sistema de Información Unificado de Convivencia Escolar",
+   "enunciado": "Según el artículo 28 de la Ley 1620 de 2013, el Sistema de Información Unificado de Convivencia Escolar se crea para",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la identificación, registro y sanción de los estudiantes que cometan acoso o violencia en el colegio.",
+     "j": "Es incorrecta. El sistema identifica y registra, pero no sanciona. La ley habla de identificación, registro y seguimiento de los casos, y las medidas frente a cada situación se toman en otras instancias de la ruta."
+    },
+    {
+     "l": "B",
+     "t": "el registro público de los casos de acoso, con acceso abierto a los datos de las personas involucradas.",
+     "j": "Es incorrecta. Contradice la ley de forma directa. El artículo 28 dice que el sistema garantizará el derecho a la intimidad y la confidencialidad de las personas involucradas, de modo que sus datos no son de acceso abierto."
+    },
+    {
+     "l": "C",
+     "t": "la identificación, registro y seguimiento de casos de acoso, violencia escolar y vulneración de derechos.",
+     "j": "Es correcta. El artículo 28 crea el sistema para la identificación, registro y seguimiento de los casos de acoso, violencia escolar y de vulneración de derechos sexuales y reproductivos que afecten a los niños, niñas y adolescentes."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 28 de la Ley 1620 crea el Sistema de Información Unificado de Convivencia Escolar para la identificación, registro y seguimiento de los casos de acoso, violencia escolar y de vulneración de derechos sexuales y reproductivos que afecten a los niños, niñas y adolescentes de los establecimientos educativos. En la misma frase siguiente dice que el sistema garantizará el derecho a la intimidad y la confidencialidad de las personas involucradas. Por eso las opciones que hablan de sancionar o de acceso abierto fallan: cambian el verbo de la ley o contradicen su garantía. En la CNSC, recuerde los tres verbos del sistema: identificar, registrar y hacer seguimiento.",
+   "fuente": "Ley 1620 de 2013, art. 28",
+   "consejo": "Sistema de Información Unificado: identifica, registra y hace seguimiento; garantiza intimidad y confidencialidad.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "para la identificación, registro y seguimiento de los casos de acoso, violencia escolar y de vulneración de derechos sexuales y reproductivos",
+     "ubicacion": "Ley 1620 de 2013, art. 28"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K098",
+   "ficha": "F49",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Uso de la información del Sistema para la toma de decisiones",
+   "enunciado": "Según el artículo 28 de la Ley 1620 de 2013, las estadísticas e informes que reporte el Sistema de Información",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "servirán, junto con datos de encuestas e investigaciones, de base para decidir y reorientar estrategias.",
+     "j": "Es correcta. El artículo 28 dice que las estadísticas e informes del sistema, junto con los datos de encuestas e investigaciones de otras fuentes, servirán de base para la toma de decisiones y para la reorientación de estrategias y programas."
+    },
+    {
+     "l": "B",
+     "t": "servirán de base para orientar las políticas, pero solo con los datos que produzca el propio sistema.",
+     "j": "Es incorrecta. Acierta en el uso, pero falla en un detalle de la norma. La ley no limita las decisiones a los datos del sistema: dice que sus estadísticas se usan junto con los datos de encuestas e investigaciones de otras fuentes."
+    },
+    {
+     "l": "C",
+     "t": "servirán como prueba en los procesos disciplinarios que adelanten los colegios contra los estudiantes.",
+     "j": "Es incorrecta. La ley no destina la información del sistema a procesos disciplinarios individuales. Su función es orientar decisiones, estrategias y programas que fomenten la convivencia y la formación para el ejercicio de los derechos."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las opciones A y B coinciden en que la información sirve para orientar decisiones; la diferencia está en las fuentes. El artículo 28 dice que las estadísticas e informes que reporte el Sistema de Información, junto con los datos de encuestas e investigaciones de otras fuentes, servirán de base para la toma de decisiones y para la reorientación de estrategias y programas que fomenten la convivencia escolar y la formación para el ejercicio de los derechos humanos, sexuales y reproductivos. La B agrega una restricción («solo») que el texto no tiene. En la CNSC, en las preguntas de dificultad alta, revise si una opción añade palabras como «solo» o «únicamente» que la norma no dice.",
+   "fuente": "Ley 1620 de 2013, art. 28, inc. 2",
+   "consejo": "Estadísticas del sistema + encuestas e investigaciones de otras fuentes → base para decisiones y estrategias.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Las estadísticas e informes que reporte el Sistema de Información junto con los datos de encuestas e investigaciones de otras fuentes servirán de base para la toma de decisiones",
+     "ubicacion": "Ley 1620 de 2013, art. 28"
+    }
+   ]
+  }
+ ]
+}
