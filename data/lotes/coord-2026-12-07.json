@@ -1,0 +1,619 @@
+{
+ "id": "coord-2026-12-07",
+ "fecha": "2026-12-07",
+ "cargo": "coordinador",
+ "nota": "Lectura K021 (Guía 34, características institucionales: ambientes de aprendizaje, recursos, evaluación, tiempo y convivencia) con seis ítems. Rota GAC-SIEE, GAC-SEGUIM, PED-EVAL, GAC-ACOMP, GDI-GOB, GAF-TALENTO, GDI-AUTON, GDI-COMPET, GDI-MEJORA, GAF-FONDOS, GCO-CONV y PSI-COMRI. Formatos ingreso 2022 y ascenso 2024 (la correcta es la de nivel avanzado).",
+ "casos": [
+  {
+   "id": "CK100",
+   "titulo": "Nadie sabe cómo se evalúa",
+   "texto": "En la reunión de entrega de informes del primer periodo, varias familias de séptimo dicen que no saben en qué momentos se hacen las evaluaciones ni qué diferencia un desempeño básico de uno bajo. Cada docente lo explica de una manera distinta. El sistema de evaluación institucional existe y está articulado al plan de estudios, pero solo lo conocen los integrantes del consejo directivo y del consejo académico."
+  },
+  {
+   "id": "CK101",
+   "titulo": "Los resultados de noveno",
+   "texto": "Llegan los resultados de las pruebas Saber de noveno: la institución bajó en matemáticas y la mayor dificultad está en la resolución de problemas. Al cruzarlos con las evaluaciones internas, usted nota que en el colegio casi todas las pruebas de matemáticas son ejercicios de procedimiento y que más de la mitad de los estudiantes aprobó el área con desempeño alto. El rector le pide liderar la respuesta."
+  },
+  {
+   "id": "CK102",
+   "titulo": "Un solo examen para ser justos",
+   "texto": "A sexto grado llegaron cinco estudiantes de una comunidad indígena de la región que comprenden bien el castellano hablado, pero todavía leen y escriben con dificultad en esa lengua. El docente de ciencias naturales evalúa el periodo con un único examen escrito, igual para todo el grupo, «para ser justos con todos». Los cinco estudiantes obtienen desempeño bajo, aunque en clase explican oralmente los fenómenos con claridad."
+  },
+  {
+   "id": "CK103",
+   "titulo": "Tabletas en las cajas",
+   "texto": "La institución recibió cuarenta tabletas con software educativo, suficientes para trabajar con un grupo completo, y están en buen estado. Seis meses después siguen guardadas en la coordinación: solo se prestan cuando algún docente las pide, casi siempre para que los estudiantes de undécimo hagan simulacros. Ningún plan de área las incluye y varios docentes dicen que no saben qué hacer con ellas en clase."
+  },
+  {
+   "id": "CK104",
+   "titulo": "Peleas en el recreo",
+   "texto": "En el último mes aumentaron los empujones y los insultos durante el recreo, sobre todo en la cancha. En la reunión de docentes se propone que la coordinación redacte esta semana una lista de nuevas prohibiciones para el recreo y la agregue al manual de convivencia. El consejo de estudiantes y el personero no han sido consultados, y varios estudiantes dicen que no conocen las reglas del manual vigente."
+  },
+  {
+   "id": "CK105",
+   "titulo": "Las horas que se pierden",
+   "texto": "Al revisar el registro de clases del primer semestre, usted encuentra que la sede perdió muchas horas de clase: ensayos de actos que se organizan el mismo día, reuniones de docentes citadas en horario de clase y salidas tempranas que no estaban programadas. Ninguna de esas actividades figuraba en el cronograma institucional. Los docentes dicen que no alcanzarán a desarrollar los planes de área."
+  },
+  {
+   "id": "CK106",
+   "titulo": "La escuela de la vereda",
+   "texto": "Una escuela oficial de una vereda de Yopal ofrece preescolar y básica primaria, de primero a quinto, y no está asociada a ninguna otra. Los padres quieren que en el letrero diga «Institución Educativa» y preguntan qué pasará con sus hijos cuando terminen quinto, porque el colegio con secundaria más cercano queda a una hora."
+  },
+  {
+   "id": "CK107",
+   "titulo": "Dos evidencias que se parecen",
+   "texto": "Usted prepara el portafolio de su evaluación de desempeño. Tiene dos evidencias: 1) diseñó con el equipo directivo los canales y boletines con los que la institución informa a las familias y a las entidades del municipio sobre sus programas; 2) recibió a una docente que llegó molesta, la escuchó con empatía y acordaron una salida con un trato cordial y respetuoso. Un colega le dice que ambas evidencias son de la misma competencia, porque las dos tratan de comunicación."
+  },
+  {
+   "id": "CK108",
+   "titulo": "«No hay tiempo para medir»",
+   "texto": "Es julio y el plan de mejoramiento tiene metas e indicadores para cada objetivo, con fichas que señalan la periodicidad y los responsables. Sin embargo, nadie ha recogido información desde febrero. En la reunión del equipo de gestión, dos integrantes dicen que «no hay tiempo para medir» y proponen revisar todo el plan en la autoevaluación de noviembre. El rector le pide a usted organizar el seguimiento."
+  },
+  {
+   "id": "CK109",
+   "titulo": "La pintura con la plata que viene",
+   "texto": "En marzo, la secretaría de educación informó a la institución el valor y la fecha de la transferencia de este año, prevista para septiembre. Es junio y el rector quiere firmar ya un contrato para pintar los salones, por una cuantía inferior a veinte salarios mínimos, pagadero con esa transferencia, porque «la plata ya está asegurada». En el equipo directivo le piden a usted su concepto."
+  },
+  {
+   "id": "CK110",
+   "titulo": "El grupo de WhatsApp de octavo",
+   "texto": "Un director de grupo de octavo le cuenta que, desde hace tres semanas, en un grupo de WhatsApp del curso circulan memes y mensajes humillantes contra una estudiante, casi siempre en las noches y los fines de semana. La estudiante ya no quiere salir al recreo. El docente dice que no lo ha reportado porque «eso pasa fuera del colegio y les corresponde a las familias»."
+  },
+  {
+   "id": "CK111",
+   "titulo": "El nuevo horario de la sede rural",
+   "texto": "Por un cambio en la ruta de transporte escolar que definió la alcaldía, la jornada de la sede rural empezará media hora más tarde y terminará media hora después. Usted debe explicarlo en una reunión con las familias, muchas de las cuales trabajan en fincas, tienen poco tiempo y llegan molestas porque se enteraron del cambio por un rumor."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "id": "CO132",
+   "tipo": "caso",
+   "caso": "CK100",
+   "familia": "GAC-SIEE",
+   "dificultad": 2,
+   "enunciado": "De acuerdo con la Guía 34, lo que corresponde hacer como coordinador es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "pedir a cada docente que, al iniciar el periodo, explique a su grupo los criterios que él mismo usará para valorar los trabajos.",
+     "j": "Es incorrecta. Parece una solución de comunicación, pero mantiene el problema de fondo: cada docente seguiría usando criterios propios. La Guía 34 pide una estrategia de evaluación institucional articulada al PEI y al plan de estudios."
+    },
+    {
+     "l": "B",
+     "t": "difundir la estrategia institucional de evaluación, para que todos sepan qué y cuándo se evalúa y con qué criterios se valora.",
+     "j": "Es correcta. La estrategia ya existe y está articulada al plan de estudios; lo que falta es que la comunidad la conozca. La Guía 34 pide difundirla para que todos sepan qué y cuándo se evaluará y cuáles son los criterios."
+    },
+    {
+     "l": "C",
+     "t": "publicar cada semana las calificaciones en la plataforma, para que las familias puedan seguir de cerca el rendimiento de sus hijos.",
+     "j": "Es incorrecta. Informar las notas con frecuencia es útil, pero responde a otra necesidad: las familias conocerían los resultados y seguirían sin saber cuándo se evalúa ni qué criterio separa un desempeño básico de uno bajo."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La lectura K021 describe un establecimiento que «tiene mecanismos de evaluación claros y conocidos por todos»: cuenta con una estrategia de evaluación articulada al PEI y al plan de estudios, con formas, procedimientos y momentos para evaluar, y la difunde para que todos sepan qué y cuándo se evaluará y cuáles son los criterios para determinar si un resultado es bueno o deficiente. En el caso, la estrategia existe, pero no es conocida. Por eso no se trata de que cada docente fije sus criterios ni de publicar más notas, sino de difundir lo que la institución ya definió. Palabra clave del enunciado: las familias no saben cómo ni cuándo se evalúa.",
+   "fuente": "Guía 34 MEN (2008), Características institucionales: tiene mecanismos de evaluación claros y conocidos por todos.",
+   "consejo": "Evaluación clara: estrategia institucional articulada al PEI y difundida (qué, cuándo y con qué criterios).",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Cuenta con una estrategia de evaluación articulada al PEI y al plan de estudios en la que se establecen las formas, los procedimientos y los momentos para evaluar.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Difunde la estrategia de evaluación para que todos sepan qué y cuándo se evaluará, así como cuáles son los criterios para determinar si un resultado es bueno o deficiente.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    }
+   ],
+   "competencia": "Difusión de la estrategia de evaluación",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO133",
+   "tipo": "caso",
+   "caso": "CK101",
+   "familia": "GAC-SEGUIM",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "presentar los resultados en la reunión general de docentes y pedir al área de matemáticas que prepare mejor a los estudiantes para la próxima prueba.",
+     "j": "Es incorrecta (nivel mínimo). Comunica los resultados, pero los convierte en una exigencia de preparación para la prueba; no los usa para revisar el plan de estudios, las didácticas ni los propios mecanismos de evaluación de la institución."
+    },
+    {
+     "l": "B",
+     "t": "analizar con el área los resultados para ajustar el plan de estudios, diseñar acciones de recuperación y formar a los docentes del área en la resolución de problemas.",
+     "j": "Es incorrecta (nivel satisfactorio). Usa bien los resultados en tres frentes, pero omite lo que el caso revela: la evaluación interna mide procedimientos y da desempeños altos que no coinciden con la prueba externa, así que también hay que revisarla."
+    },
+    {
+     "l": "C",
+     "t": "analizar con el área los resultados externos e internos para ajustar el plan y las didácticas, recuperar, formar a los docentes y revisar la evaluación propia.",
+     "j": "Es correcta (nivel avanzado). Usa los resultados como lo describe la Guía 34: ajusta el plan de estudios y las actividades didácticas, diseña recuperación, complementa la formación de los docentes y revisa sus propios mecanismos de evaluación."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Según la lectura K021, la institución que mejora usa los resultados de las evaluaciones internas y externas para identificar fortalezas y debilidades y, a partir de ellas, hace cuatro cosas: ajusta el plan de estudios y las actividades didácticas, diseña acciones de recuperación, complementa la formación de los docentes y revisa sus propios mecanismos de evaluación. El caso tiene una segunda condición: las pruebas internas no coinciden con la externa. Por eso el nivel avanzado incluye revisar la evaluación propia, que el nivel satisfactorio omite. Pedir preparación para la prueba es mínimo. En la CNSC, la respuesta avanzada suele ser la que atiende todas las condiciones del caso.",
+   "fuente": "Guía 34 MEN (2008), Características institucionales: utiliza los resultados de la evaluación para mejorar; Resolución 3842 de 2022, 1.3.1, función 11.",
+   "consejo": "Resultados Saber → ajustar plan y didáctica, recuperar, formar docentes y revisar la propia evaluación.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Usa los resultados de las evaluaciones internas y externas (pruebas SABER y examen de Estado) para identificar sus fortalezas y debilidades. A partir de ellas ajusta el plan de estudios y las actividades didácticas, diseña acciones de recuperación, complementa la formación de los docentes y revisa sus propios mecanismos de evaluación.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    }
+   ],
+   "competencia": "Uso de resultados internos y externos",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO134",
+   "tipo": "caso",
+   "caso": "CK102",
+   "familia": "PED-EVAL",
+   "dificultad": 2,
+   "enunciado": "Según la Guía 34, la orientación que usted da al docente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "mantener el examen escrito igual para todos, porque aplicar el mismo instrumento es la manera de garantizar la equidad entre todos en el grupo.",
+     "j": "Es incorrecta. Confunde igualdad de instrumento con equidad: el examen escrito mide sobre todo la lectura y la escritura en castellano y oculta lo que los estudiantes sí saben. La Guía 34 pide prácticas de evaluación flexibles."
+    },
+    {
+     "l": "B",
+     "t": "eximir a los cinco estudiantes de la evaluación del periodo, hasta que mejoren su lectura y escritura en castellano con un refuerzo.",
+     "j": "Es incorrecta. Parece una medida de cuidado, pero deja a los estudiantes sin evaluación y sin información sobre sus avances; la Guía 34 reconoce que la evaluación permite conocer avances y dificultades y definir cómo superarlas."
+    },
+    {
+     "l": "C",
+     "t": "usar también formas orales y prácticas de evaluar los mismos aprendizajes, para conocer sus avances y dificultades reales en el área.",
+     "j": "Es correcta. Mantiene los aprendizajes esperados y ajusta la forma de evaluar a las características de los estudiantes, como pide la Guía 34, para que la evaluación muestre avances y dificultades y oriente las estrategias de mejora."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La lectura K021 dice que las prácticas de evaluación son flexibles y responden a las diferentes características y condiciones de los estudiantes, y que la evaluación permite conocer sus avances y dificultades e identificar estrategias para superarlas. En el caso, el examen único mide la lectura en castellano más que el aprendizaje de ciencias, porque los estudiantes explican bien los fenómenos de forma oral. La salida no es eximirlos, porque se perdería la información, ni mantener el mismo instrumento por una idea equivocada de justicia. Lo que se flexibiliza es la forma de evaluar; los aprendizajes esperados se mantienen. Recuerde: evaluar con equidad no es evaluar a todos con el mismo instrumento.",
+   "fuente": "Guía 34 MEN (2008), Características institucionales: tiene mecanismos de evaluación claros y utiliza los resultados para mejorar.",
+   "consejo": "Evaluación flexible: cambia la forma, no el aprendizaje esperado; ni examen único ni eximir.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Las prácticas de evaluación son flexibles y responden a las diferentes características y condiciones de los estudiantes.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Reconoce que la evaluación permite conocer sus avances y dificultades, además de los elementos que contribuyen a identificar las estrategias para superar estas últimas.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    }
+   ],
+   "competencia": "Evaluación flexible",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO135",
+   "tipo": "caso",
+   "caso": "CK103",
+   "familia": "GAC-ACOMP",
+   "dificultad": 2,
+   "enunciado": "Según la Guía 34, la acción del coordinador que mejor responde a la situación es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "organizar un horario de préstamo por grados y acompañar a las áreas para incluir las tabletas en sus planeaciones según el PEI.",
+     "j": "Es correcta. Busca que el recurso esté disponible para todos los estudiantes y articulado a las estrategias pedagógicas del PEI, y acompaña a los docentes en su uso, que es la dificultad que el caso describe."
+    },
+    {
+     "l": "B",
+     "t": "reservar las tabletas para undécimo durante el año, porque esos estudiantes tienen el examen de Estado más cercano en el tiempo.",
+     "j": "Es incorrecta. Responde a una urgencia real, pero deja el recurso para un solo grado y con un único uso; la Guía 34 pide que los materiales sean accesibles y suficientes para que todos los estudiantes realicen las actividades."
+    },
+    {
+     "l": "C",
+     "t": "entregar las tabletas a los directores de grupo para que cada uno decida libremente cuándo usarlas en las clases con su grupo.",
+     "j": "Es incorrecta. Mejora el acceso, pero no resuelve que los docentes no saben usarlas ni las articula al plan de área; sin orientación pedagógica, el uso dependería de cada docente y no de las estrategias del PEI."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La lectura K021 dice que el establecimiento hace un uso apropiado y articulado de los recursos: gestiona su disponibilidad oportuna, entre ellos software educativo, y busca que los materiales sean accesibles y suficientes para que todos los estudiantes realicen las actividades, en concordancia con las estrategias pedagógicas del PEI. El caso tiene dos problemas: el acceso, limitado a undécimo, y el uso pedagógico, porque ningún plan de área incluye las tabletas. La Resolución 3842 asigna al coordinador orientar y acompañar la implementación del modelo pedagógico y didáctico del PEI. Por eso la respuesta combina acceso para todos y acompañamiento a las áreas. Recuerde: un recurso guardado no mejora el aprendizaje.",
+   "fuente": "Guía 34 MEN (2008), Características institucionales: hace un uso apropiado y articulado de los recursos; Resolución 3842 de 2022, 1.3.1, función 8.",
+   "consejo": "Recursos: disponibles, accesibles y suficientes para todos, y articulados a las estrategias pedagógicas del PEI.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Gestiona la disponibilidad oportuna de diferentes recursos pedagógicos: libros de texto, bibliotecas, laboratorios, materiales audiovisuales, aulas de informática, software educativo, materiales artísticos y deportivos, entre otros.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Busca que estos materiales sean accesibles y suficientes para que todos los estudiantes realicen las actividades, en concordancia con las estrategias pedagógicas definidas en el PEI.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Orientar y acompañar la implementación del modelo pedagógico, didáctico y curricular definido en el Proyecto Educativo Institucional",
+     "ubicacion": "Resolución 3842, 1.3.1, función 8"
+    }
+   ],
+   "competencia": "Uso articulado de los recursos para el aprendizaje",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO136",
+   "tipo": "caso",
+   "caso": "CK104",
+   "familia": "GDI-GOB",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "redactar las nuevas reglas del recreo desde la coordinación y presentarlas al consejo de estudiantes antes de publicarlas en el manual.",
+     "j": "Es incorrecta (nivel satisfactorio). Informa a los estudiantes, lo cual es mejor que no hacerlo, pero los deja como receptores de reglas ya escritas; la Guía 34 pide aprovechar el gobierno escolar para que la participación sea real."
+    },
+    {
+     "l": "B",
+     "t": "aumentar los turnos de vigilancia docente en la cancha y aplicar con rigor las sanciones del manual vigente a quienes provoquen las peleas.",
+     "j": "Es incorrecta (nivel mínimo). Controla el problema en el corto plazo, pero no fortalece las relaciones ni hace conocidas las reglas; además, actúa sobre un manual que los estudiantes dicen no conocer."
+    },
+    {
+     "l": "C",
+     "t": "construir con el consejo de estudiantes y el personero reglas claras para el recreo y acciones que mejoren las relaciones en ese espacio.",
+     "j": "Es correcta (nivel avanzado). Usa las instancias del gobierno escolar para que los estudiantes participen, trabaja las relaciones en el recreo y busca reglas de interacción claras, como describe la Guía 34 para un ambiente favorable a la convivencia."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La lectura K021 describe un establecimiento que ofrece un ambiente favorable para la convivencia: fortalece las buenas relaciones en los diferentes espacios, incluidos los sitios de recreo, aprovecha las instancias del gobierno escolar para materializar diversas formas de participación y tiene un manual con reglas básicas de interacción claramente presentadas. El caso tiene dos condiciones: el gobierno escolar no ha sido consultado y los estudiantes no conocen las reglas. El nivel avanzado atiende ambas al construir las reglas con el consejo de estudiantes y el personero. Presentar reglas ya escritas es satisfactorio; vigilar y sancionar es mínimo. En la CNSC, desconfíe de la opción que solo agrega prohibiciones.",
+   "fuente": "Guía 34 MEN (2008), Características institucionales: ofrece un ambiente favorable para la convivencia.",
+   "consejo": "Convivencia: participación real por medio del gobierno escolar y reglas claras; no solo más prohibiciones.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Posibilita el establecimiento o el fortalecimiento de buenas relaciones entre sus integrantes en los diferentes espacios: aulas, sitios de recreo, actividades culturales y deportivas, salón de profesores, entre otros.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Aprovecha las instancias del gobierno escolar para materializar diversas formas de participación.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Tiene un manual de convivencia en el que están claramente presentadas las reglas básicas de interacción, los derechos y deberes de cada integrante de la comunidad educativa, así como los mecanismos para lograr su cumplimiento.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    }
+   ],
+   "competencia": "Gobierno escolar y ambiente de convivencia",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO137",
+   "tipo": "caso",
+   "caso": "CK105",
+   "familia": "GAF-TALENTO",
+   "dificultad": 2,
+   "enunciado": "Según la Guía 34, la medida que corresponde para el segundo semestre es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "programar en el cronograma todas las actividades del semestre, prever el tiempo de cada jornada y hacer seguimiento a que se respete.",
+     "j": "Es correcta. Ataca la causa que muestra el caso, la falta de programación, y aplica lo que dice la Guía 34: una rigurosa programación de las actividades del año y la previsión del uso del tiempo en cada jornada, con seguimiento."
+    },
+    {
+     "l": "B",
+     "t": "reponer los sábados las horas de clase que se perdieron, para que los docentes alcancen a desarrollar completos los planes de cada área.",
+     "j": "Es incorrecta. Intenta recuperar lo perdido, pero no cambia lo que lo causó: si las actividades siguen sin programarse, las horas se seguirán perdiendo. Reponer tiempo no sustituye la programación rigurosa que pide la Guía 34."
+    },
+    {
+     "l": "C",
+     "t": "suspender los actos y las reuniones de docentes durante el semestre, para que no se pierda ninguna hora de clase en la sede.",
+     "j": "Es incorrecta. Protege las horas de clase, pero elimina actividades que también hacen parte del PEI; la Guía 34 no pide suprimirlas, sino programarlas de antemano para que el tiempo se aproveche en función de todos los objetivos."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La lectura K021 dice que el establecimiento usa el tiempo adecuadamente: hace una rigurosa programación de todas las actividades del año lectivo, porque el tiempo debe aprovecharse para lograr todos los objetivos del PEI, y prevé el uso del tiempo en cada jornada y se encarga de que se respete. En el caso, la pérdida de horas tiene una causa clara: actividades que no estaban en el cronograma. La Resolución 3842 asigna al coordinador el seguimiento al cumplimiento de las asignaciones y actividades académicas de los docentes. Reponer horas o suspender actividades no corrige la causa. En la prueba, busque la opción que resuelve el origen del problema y no solo su efecto.",
+   "fuente": "Guía 34 MEN (2008), Características institucionales: usa el tiempo adecuadamente; Resolución 3842 de 2022, 1.3.1, función 14.",
+   "consejo": "Tiempo escolar: programar todo con anticipación, prever cada jornada y vigilar que se respete.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Hace una rigurosa programación de todas las actividades que realizará durante el año lectivo, pues sabe que el tiempo debe ser aprovechado de la mejor manera posible para lograr todos los objetivos previstos en el PEI.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Prevé el uso del tiempo en cada jornada y se encarga de que éste sea respetado.",
+     "ubicacion": "Guía 34, Características institucionales: tiene ambientes de aprendizaje apropiados"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Coordinar la implementación del proceso de seguimiento al cumplimiento de las asignaciones y actividades académicas de los docentes",
+     "ubicacion": "Resolución 3842, 1.3.1, función 14"
+    }
+   ],
+   "competencia": "Uso adecuado del tiempo escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO138",
+   "tipo": "caso",
+   "caso": "CK106",
+   "familia": "GDI-AUTON",
+   "dificultad": 1,
+   "enunciado": "Según la Ley 715 de 2001, la escuela de la vereda",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "es una institución educativa, porque ofrece el preescolar y la básica primaria completa con un rector propio.",
+     "j": "Es incorrecta. Ofrecer preescolar y primaria no basta: la Ley 715 define la institución educativa por prestar como mínimo un año de preescolar, nueve grados de básica y la media. Además, el caso no dice que tenga rector propio."
+    },
+    {
+     "l": "B",
+     "t": "es un centro educativo y debe asociarse con otras instituciones para ofrecer la básica completa.",
+     "j": "Es correcta. La Ley 715 llama centros educativos a los que no ofrecen la totalidad de los grados y les exige asociarse con otras instituciones para ofrecer el ciclo de educación básica completa a los estudiantes."
+    },
+    {
+     "l": "C",
+     "t": "es un centro educativo y debe ampliar por sí sola su oferta hasta la media para conservar su licencia.",
+     "j": "Es incorrecta. Acierta en la denominación, pero inventa la consecuencia: la ley no le exige ampliar por sí sola la oferta, sino asociarse con otras instituciones para que los estudiantes completen el ciclo de educación básica."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 9 de la Ley 715 define la institución educativa como un conjunto de personas y bienes cuya finalidad es prestar un año de educación preescolar y nueve grados de educación básica como mínimo, y la media. Las que no ofrecen todos esos grados se denominan centros educativos y deben asociarse con otras instituciones para ofrecer el ciclo de educación básica completa. La escuela del caso ofrece solo hasta quinto, así que es un centro educativo, y la respuesta a la pregunta de los padres está en la asociación, no en el letrero. En la prueba, fíjese en las dos partes de la regla: la denominación y la obligación de asociarse.",
+   "fuente": "Ley 715 de 2001, art. 9.",
+   "consejo": "Institución educativa: preescolar + 9 grados de básica + media. Si no, centro educativo que se asocia.",
+   "citas": [
+    {
+     "doc": "ley_715_2001",
+     "texto": "prestar un año de educación preescolar y nueve grados de educación básica como mínimo, y la media.",
+     "ubicacion": "Ley 715, art. 9"
+    },
+    {
+     "doc": "ley_715_2001",
+     "texto": "Las que no ofrecen la totalidad de dichos grados se denominarán centros educativos y deberán asociarse con otras instituciones",
+     "ubicacion": "Ley 715, art. 9"
+    }
+   ],
+   "competencia": "Institución y centro educativo",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO139",
+   "tipo": "caso",
+   "caso": "CK107",
+   "familia": "GDI-COMPET",
+   "dificultad": 2,
+   "enunciado": "Según la Resolución 3842, lo correcto es ubicar",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "las dos evidencias en la competencia comportamental de comunicación y relaciones interpersonales, porque en ambas usted comunica algo.",
+     "j": "Es incorrecta. Es la idea del colega: une las dos evidencias por la palabra «comunicación». La Resolución 3842 distingue la comunicación institucional, que es funcional, de la competencia comportamental de comunicación y relaciones interpersonales."
+    },
+    {
+     "l": "B",
+     "t": "la primera en la competencia comportamental de comunicación, y la segunda en la competencia funcional de interacción con la comunidad.",
+     "j": "Es incorrecta. Invierte la clasificación: los canales y boletines institucionales son una competencia funcional de la gestión comunitaria, y la conversación empática con la docente demuestra una actitud, propia de una competencia comportamental."
+    },
+    {
+     "l": "C",
+     "t": "la primera en la funcional de comunicación institucional, y la segunda en la comportamental de comunicación y relaciones interpersonales.",
+     "j": "Es correcta. La comunicación institucional es una de las dos competencias de la gestión comunitaria; la comunicación y relaciones interpersonales es comportamental, porque se refiere a actitudes y valores que se demuestran en el trato con otros."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La Resolución 3842 separa dos tipos de competencias. Las funcionales del directivo se demuestran en cuatro áreas de gestión, y la gestión comunitaria comprende dos: comunicación institucional e interacción con la comunidad y el entorno. Las comportamentales se refieren a actitudes, valores, intereses y motivaciones, y entre ellas está la comunicación y relaciones interpersonales. La primera evidencia es un proceso institucional de información a la comunidad; la segunda muestra una actitud en el trato con una persona. Que ambas usen la palabra «comunicación» no las vuelve la misma competencia. En la CNSC, pregúntese si la evidencia es una gestión del área o una actitud personal.",
+   "fuente": "Resolución 3842 de 2022, 1.1.2 (Gestión Comunitaria) y 1.1.3 (Competencias comportamentales).",
+   "consejo": "Comunicación institucional = funcional (gestión comunitaria). Comunicación y relaciones interpersonales = comportamental.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Esta área de gestión comprende dos (2) competencias, a saber: a) Comunicación Institucional, b) Interacción con la Comunidad y el Entorno.",
+     "ubicacion": "Resolución 3842, 1.1.2, Gestión Comunitaria"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "las competencias comportamentales se refieren a las actitudes, los valores, los intereses y las motivaciones que demuestran los docentes en el cumplimiento de sus funciones.",
+     "ubicacion": "Resolución 3842, 1.1.3"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales;",
+     "ubicacion": "Resolución 3842, 1.1.3"
+    }
+   ],
+   "competencia": "Competencias funcionales y comportamentales",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO140",
+   "tipo": "caso",
+   "caso": "CK108",
+   "familia": "GDI-MEJORA",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "diseñar con el equipo formatos sencillos desde los indicadores del plan, recoger la información en las mismas actividades y analizarla cada periodo.",
+     "j": "Es correcta (nivel avanzado). Monta el sistema de seguimiento que describe la Guía 34: parte de los indicadores ya definidos, recoge la información de manera periódica y sin actividades adicionales, y permite al equipo analizar avances y tomar decisiones."
+    },
+    {
+     "l": "B",
+     "t": "pedir a cada responsable un informe escrito sobre el avance de su objetivo para la reunión del equipo de gestión del mes de septiembre.",
+     "j": "Es incorrecta (nivel satisfactorio). Reactiva el seguimiento, lo cual está bien, pero de forma aislada y sin formatos comunes construidos desde los indicadores; la Guía 34 pide un sistema que entregue la información periódicamente."
+    },
+    {
+     "l": "C",
+     "t": "aceptar la propuesta y dejar la revisión completa del plan para la autoevaluación de noviembre, cuando ya se tendrán los resultados del año completo.",
+     "j": "Es incorrecta (nivel mínimo). Asume como cierta la idea de que no hay tiempo para medir, que la Guía 34 califica como falsa, y renuncia a detectar a tiempo avances, estancamientos y retrocesos en la ejecución del plan."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "En la tercera etapa de la ruta, la Guía 34 dice que el seguimiento y la evaluación del plan se facilitan si existe un sistema que entregue periódicamente la información para que el rector y el equipo de gestión analicen avances y dificultades y tomen decisiones. Los formatos deben partir de los indicadores definidos en el plan. Además, la Guía desmiente la idea de que «no hay tiempo para medir»: muchas mediciones se hacen en el momento mismo de los procesos. El caso ya tiene indicadores y fichas; falta el sistema. Por eso el nivel avanzado lo monta. Un informe aislado es satisfactorio; esperar a noviembre es mínimo. Recuerde: el seguimiento es periódico.",
+   "fuente": "Guía 34 MEN (2008), Tercera etapa: seguimiento y evaluación, paso 1.",
+   "consejo": "Seguimiento al plan: sistema periódico desde los indicadores; medir es posible en las mismas actividades.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "El seguimiento y la evaluación del plan de mejoramiento se facilitan si existe un sistema, a través del cual se obtenga periódicamente la información necesaria, para que el rector o director y su equipo de gestión analicen los avances y dificultades, y tomen decisiones pertinentes.",
+     "ubicacion": "Guía 34, Tercera etapa, paso 1"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "El diseño de estos instrumentos o formatos debe partir del conjunto de indicadores definidos durante la formulación del plan de mejoramiento",
+     "ubicacion": "Guía 34, Tercera etapa, paso 1"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "No hay tiempo para medir” o “las mediciones son difíciles, dispendiosas y requieren capacidades especiales”. Falso. Muchas pueden realizarse en el momento mismo en el que se efectúan los procesos y, por lo tanto, no necesitan actividades adicionales.",
+     "ubicacion": "Guía 34, Tercera etapa"
+    }
+   ],
+   "competencia": "Sistema de seguimiento al plan de mejoramiento",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO141",
+   "tipo": "caso",
+   "caso": "CK109",
+   "familia": "GAF-FONDOS",
+   "dificultad": 3,
+   "enunciado": "Según el Decreto 1075, el concepto correcto es que el contrato",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "puede firmarse ya, porque la cuantía es inferior a veinte salarios mínimos y el contrato no requiere ningún procedimiento especial.",
+     "j": "Es incorrecta. Falla en las dos reglas: la transferencia no puede comprometerse antes de recibirse, y los contratos de menor cuantía sí tienen procedimiento, el que fija el reglamento expedido por el consejo directivo."
+    },
+    {
+     "l": "B",
+     "t": "debe esperar a que la transferencia llegue a las cuentas del Fondo y celebrarse según el reglamento expedido por el consejo directivo.",
+     "j": "Es correcta. El rector no puede comprometer las transferencias hasta que se reciban en las cuentas del Fondo, y por ser inferior a veinte salarios mínimos el contrato sigue el reglamento expedido por el consejo directivo."
+    },
+    {
+     "l": "C",
+     "t": "puede firmarse ya, porque la entidad informó el valor y la fecha, siempre que se aplique el estatuto contractual de la administración pública.",
+     "j": "Es incorrecta. Confunde información con recursos disponibles: que la entidad informe el valor y la fecha no autoriza a comprometerlos antes de recibirlos. Además, el estatuto contractual se exige cuando la cuantía supera veinte salarios mínimos."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso exige aplicar dos artículos del Decreto 1075. El 2.3.1.6.3.10, parágrafo 1, dice que las transferencias de las entidades territoriales no pueden ser comprometidas por el rector hasta que se reciban en las cuentas del Fondo; que la entidad informe el valor y las fechas es una obligación de ella, no un permiso para gastar. El 2.3.1.6.3.17 dice que, si la cuantía es inferior a veinte salarios mínimos, se siguen los procedimientos del reglamento expedido por el consejo directivo. Por eso el contrato debe esperar y seguir ese reglamento. En la CNSC, ante un gasto del Fondo, verifique primero si el recurso ya está en las cuentas.",
+   "fuente": "Decreto 1075 de 2015, arts. 2.3.1.6.3.10, parágrafo 1, y 2.3.1.6.3.17.",
+   "consejo": "Fondo: no se compromete lo que no ha llegado; menos de 20 SMLMV → reglamento del consejo directivo.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Las transferencias o giros que las entidades territoriales efectúen al Fondo de Servicios Educativos no pueden ser comprometidos por el rector o director rural hasta tanto se reciban los recursos en las cuentas del respectivo Fondo.",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.10, parágrafo 1"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Si la cuantía es inferior a los veinte (20) salarios mínimos legales mensuales vigentes se deben seguir los procedimientos establecidos en el reglamento expedido por el consejo directivo",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.17"
+    }
+   ],
+   "competencia": "Ejecución del presupuesto y contratación del Fondo",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO142",
+   "tipo": "caso",
+   "caso": "CK110",
+   "familia": "GCO-CONV",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "citar a las familias de los estudiantes del grupo de WhatsApp para pedirles que controlen el uso que sus hijos hacen del celular en la casa.",
+     "j": "Es incorrecta (nivel satisfactorio). Involucra a las familias, lo cual ayuda, pero deja el caso por fuera de la ruta: la Ley 1620 exige que el docente reporte al comité de convivencia la intimidación por medios electrónicos para activar el protocolo."
+    },
+    {
+     "l": "B",
+     "t": "orientar al docente para que reporte el caso al comité de convivencia y se active el protocolo, y hacer con él seguimiento a la estudiante.",
+     "j": "Es correcta (nivel avanzado). Corrige la idea equivocada del docente con la norma: la intimidación por medios electrónicos también se reporta al comité de convivencia para activar el protocolo, y el docente debe hacer seguimiento al caso."
+    },
+    {
+     "l": "C",
+     "t": "aceptar que el asunto ocurre fuera de la jornada y recomendar a la estudiante que salga del grupo y bloquee a quienes le envían los mensajes.",
+     "j": "Es incorrecta (nivel inferior). Acepta el argumento del docente y traslada la carga a la estudiante afectada; la Ley 1620 no excluye la intimidación por medios electrónicos y obliga a identificar, reportar y hacer seguimiento."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Ley 1620 (art. 19, num. 1) dice que los docentes deben identificar, reportar y realizar el seguimiento a los casos de acoso escolar y violencia escolar que afecten a estudiantes del establecimiento, y agrega que, si la intimidación de la que tienen conocimiento se hace por medios electrónicos, igualmente deben reportarla al comité de convivencia para activar el protocolo respectivo. El caso afecta a una estudiante del colegio aunque los mensajes se envíen de noche. Por eso el nivel avanzado orienta el reporte y el seguimiento. Llamar a las familias es satisfactorio; pedirle a la víctima que se retire es inferior. Palabra clave: «igualmente deberá reportar».",
+   "fuente": "Ley 1620 de 2013, art. 19, num. 1.",
+   "consejo": "Intimidación por medios electrónicos: también se reporta al comité de convivencia para activar el protocolo.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Identificar, reportar y realizar el seguimiento a los casos de acoso escolar, violencia escolar y vulneración de derechos sexuales y reproductivos que afecten a estudiantes del establecimiento educativo",
+     "ubicacion": "Ley 1620, art. 19, num. 1"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Si la situación de intimidación de la que tienen conocimiento se hace a través de medios electrónicos, igualmente deberá reportar al comité de convivencia para activar el protocolo respectivo.",
+     "ubicacion": "Ley 1620, art. 19, num. 1"
+    }
+   ],
+   "competencia": "Reporte de intimidación por medios electrónicos",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO143",
+   "tipo": "caso",
+   "caso": "CK111",
+   "familia": "PSI-COMRI",
+   "dificultad": 2,
+   "enunciado": "La actuación que mejor demuestra la competencia de comunicación y relaciones interpersonales es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "leer la circular oficial de la alcaldía al iniciar la reunión y abrir un espacio de preguntas al final, para no alargar la sesión.",
+     "j": "Es incorrecta. Informa con exactitud y respeta el tiempo de las familias, pero usa un solo recurso formal y deja la escucha para el final; no se adapta a un auditorio que llega molesto y con información incompleta."
+    },
+    {
+     "l": "B",
+     "t": "escuchar primero sus inquietudes, explicar el cambio y sus razones con palabras sencillas y acordar cómo se les informará en adelante.",
+     "j": "Es correcta. Se adapta al contexto y a los participantes: empieza por escuchar, explica con claridad y en lenguaje cercano, y acuerda canales para el futuro, lo que reconstruye la confianza que el rumor había dañado."
+    },
+    {
+     "l": "C",
+     "t": "pedir al docente de la sede, que conoce mejor a las familias, que les explique el cambio, para evitar una discusión con la coordinación.",
+     "j": "Es incorrecta. Aprovechar la cercanía del docente puede ayudar, pero aquí sirve para evitar la conversación; el directivo renuncia a intercambiar ideas con las familias y a construir con ellas una relación basada en la confianza."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La guía de orientación de la CNSC describe la comunicación y relaciones interpersonales como la habilidad para intercambiar con efectividad y empatía conceptos, criterios e ideas, a través de diferentes estrategias y recursos, según las características del contexto y los participantes, favoreciendo relaciones cordiales, asertivas y basadas en la confianza. La Resolución 3842 la incluye entre las competencias comportamentales. En el caso, las familias llegan molestas, con poco tiempo y con información de un rumor. Leer la circular no se adapta a ellas y delegar evita el diálogo. La respuesta que demuestra la competencia escucha primero, explica con claridad y acuerda canales. Palabras clave: «empatía» y «confianza».",
+   "fuente": "Guía de orientación al aspirante CNSC 2022, competencia Comunicación y relaciones interpersonales; Resolución 3842 de 2022, 1.1.3.",
+   "consejo": "Comunicar bien: escuchar, explicar según el contexto y los participantes, y construir confianza.",
+   "citas": [
+    {
+     "doc": "guia_orientacion_cnsc_2022",
+     "texto": "Habilidad para intercambiar con efectividad y empatía conceptos, criterios e ideas, a través de diferentes estrategias y recursos, según las características del contexto y los participantes del proceso comunicativo, favoreciendo las relaciones interpersonales cordiales, asertivas y basadas en la confianza",
+     "ubicacion": "Guía de orientación CNSC 2022, competencia Comunicación y relaciones interpersonales"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales;",
+     "ubicacion": "Resolución 3842, 1.1.3 Competencias comportamentales"
+    }
+   ],
+   "competencia": "Comunicación y relaciones interpersonales",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  }
+ ]
+}
