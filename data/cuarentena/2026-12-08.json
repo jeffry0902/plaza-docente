@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-08",
+ "fecha": "2026-12-08",
+ "casos": [
+  {
+   "id": "C447",
+   "titulo": "La biblioteca demasiado alta",
+   "texto": "Los estudiantes de 5.° de una sede de Yopal diseñan y construyen con cartón reciclado una biblioteca para el salón de transición. Cuando la instalan, descubren que los niños de 5 años no alcanzan los dos estantes superiores y que, para sacar un cuento, tienen que subirse a una silla. La docente quiere aprovechar el error del primer prototipo para trabajar un desempeño concreto de la Guía 30 antes de construir el segundo."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q573",
+   "caso": "C447",
+   "familia": "DIS-DISENO",
+   "dificultad": 2,
+   "competencia": "Relacionar las dimensiones de los artefactos con las de sus usuarios",
+   "enunciado": "De los siguientes desempeños de la Guía 30 para 4.° y 5.°, el que mejor responde al error del primer prototipo es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "«Establezco relaciones de proporción entre las dimensiones de los artefactos y de los usuarios».",
+     "j": "Es correcta. El error del prototipo es de proporción: la altura de la biblioteca no corresponde a la estatura de los niños que la van a usar. El desempeño de la Guía 30 para 4.° y 5.° trabaja precisamente la relación entre las dimensiones del artefacto y las de sus usuarios."
+    },
+    {
+     "l": "B",
+     "t": "«Describo con esquemas, dibujos y textos, instrucciones de ensamble de artefactos».",
+     "j": "Es incorrecta. Describir instrucciones de ensamble es un desempeño real del mismo grupo de grados, útil para documentar la construcción. Pero el problema no está en cómo se ensambló la biblioteca, sino en que sus medidas no corresponden a los usuarios."
+    },
+    {
+     "l": "C",
+     "t": "«Identifico fallas sencillas en un artefacto o proceso y actúo en forma segura frente a ellas».",
+     "j": "Es incorrecta. Es el distractor más atractivo, porque el prototipo «falla». Pero no hay un mal funcionamiento que detectar: la biblioteca está bien construida y cumple su función mecánica; el error es de diseño, porque no se tuvieron en cuenta las dimensiones de los usuarios."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La Guía 30 incluye, para 4.° y 5.° en Solución de problemas con tecnología, el desempeño «Establezco relaciones de proporción entre las dimensiones de los artefactos y de los usuarios». El primer prototipo está bien construido, pero se diseñó sin tener en cuenta la estatura de los niños de transición, que son sus usuarios. Por eso, antes del segundo prototipo, lo pertinente es que los estudiantes midan a los usuarios y relacionen esas medidas con la altura de los estantes. Las otras dos opciones son desempeños reales del mismo grupo de grados, pero responden a otro problema. En la CNSC, identifique primero cuál es el error del caso y luego busque el desempeño que lo trabaja.",
+   "fuente": "Guía 30 MEN (2008), 4.° y 5.°, p. 19",
+   "consejo": "Diseño (4.°-5.°): relacionar las dimensiones del artefacto con las de sus usuarios.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Establezco relaciones de proporción entre las dimensiones de los artefactos y de los usuarios.",
+     "ubicacion": "Guía 30 MEN (2008), 4.° y 5.°, p. 19"
+    }
+   ],
+   "motivo_cuarentena": "Verificación ciega: el distractor C (detectar fallas y actuar con seguridad) también resulta defendible."
+  }
+ ]
+}
