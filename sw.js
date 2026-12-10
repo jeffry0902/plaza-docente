@@ -1,5 +1,5 @@
 // Service worker: la app abre sin conexión; el banco de preguntas se actualiza cuando hay red.
-const CACHE = "plaza-docente-v52";
+const CACHE = "plaza-docente-v53";
 const ESTATICOS = ["./", "index.html", "css/app.css?v=19", "js/config.js?v=19", "js/extra.js?v=19", "js/app.js?v=19", "manifest.webmanifest",
   "icons/icon-192.png", "icons/apple-touch-icon.png", "simulacro.ics"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ESTATICOS)).then(() => self.skipWaiting())); });
