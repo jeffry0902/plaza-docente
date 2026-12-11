@@ -1,0 +1,599 @@
+{
+ "id": "coord-2026-12-11",
+ "fecha": "2026-12-11",
+ "cargo": "coordinador",
+ "nota": "Lectura K025 (Decreto 1965, arts. 10 a 13: actas y datos del Comité Nacional, acciones a partir del sistema de información, impedimentos y comités territoriales) con cuatro ítems NOR-SIST. Rota GDI-AREAS, GDI-COMPET, GAC-SIEE, GAF-FONDOS, GCO-INCL, GAC-ACOMP, GCO-COMUN y PSI-LOGRO. Formatos ingreso 2022 y ascenso 2024 (la correcta es la de nivel avanzado).",
+ "casos": [
+  {
+   "id": "CK124",
+   "titulo": "Una sesión de estudio sobre el sistema nacional",
+   "texto": "Usted prepara para el comité escolar de convivencia una sesión de estudio sobre cómo funciona el Sistema Nacional de Convivencia Escolar, para que sus integrantes entiendan de dónde vienen los lineamientos que reciben. Durante la sesión, dos docentes hacen preguntas sobre el Comité Nacional de Convivencia Escolar: cómo se documentan sus sesiones y qué reglas sigue con los datos personales que maneja."
+  },
+  {
+   "id": "CK125",
+   "titulo": "Preguntas al final de la sesión",
+   "texto": "Al final de la sesión de estudio sobre el Sistema Nacional de Convivencia Escolar, el representante de los docentes en el comité escolar plantea dos preguntas: qué normas debe seguir el Comité Nacional para proteger los datos personales que se tratan en sus actuaciones, y si son ciertas dos afirmaciones que leyó en un resumen que circula entre los docentes del municipio."
+  },
+  {
+   "id": "CK126",
+   "titulo": "Transporte, restaurante y recién llegados",
+   "texto": "En la autoevaluación institucional, el equipo de gestión registra dos hallazgos. Hallazgo 1: la ruta de transporte escolar y el restaurante funcionan con horarios que no coinciden con la jornada, y varios estudiantes llegan tarde o se quedan sin almorzar. Hallazgo 2: los estudiantes de una comunidad indígena que llegaron este año no reciben una atención pertinente a sus necesidades y expectativas, ni acompañamiento a sus proyectos de vida."
+  },
+  {
+   "id": "CK127",
+   "titulo": "¿Dónde va el currículo flexible?",
+   "texto": "Para su evaluación anual de desempeño, usted presenta como evidencia que lideró con los docentes el rediseño del plan de estudios de la básica secundaria para que atienda la diversidad de los estudiantes con una perspectiva de inclusión. Un compañero coordinador le sugiere ubicar esa evidencia en gestión comunitaria, porque en la Guía 34 la inclusión es un proceso del área de la comunidad."
+  },
+  {
+   "id": "CK128",
+   "titulo": "Un SIEE casi completo",
+   "texto": "En el consejo académico se revisa el borrador del nuevo SIEE. Incluye los criterios de evaluación y promoción, la escala de valoración con su equivalencia nacional, las estrategias de valoración integral y las acciones de seguimiento, pero no dice nada sobre la autoevaluación de los estudiantes. En la misma sesión, un docente propone que a la prueba Saber de noveno, que el ICFES aplica de manera censal, solo se presenten los estudiantes con mejores notas, para subir el promedio institucional."
+  },
+  {
+   "id": "CK129",
+   "titulo": "El préstamo y el giro para la biblioteca",
+   "texto": "El rector quiere dotar el laboratorio de ciencias el próximo año y le pide a usted apoyar la preparación del proyecto de presupuesto del Fondo de Servicios Educativos. Su idea es incluir como ingreso operacional un préstamo que ofrece una cooperativa. Además, la alcaldía giró al Fondo recursos con destinación específica para la dotación de la biblioteca, y el rector piensa usar una parte en el laboratorio porque «la biblioteca ya tiene libros»."
+  },
+  {
+   "id": "CK130",
+   "titulo": "Después de las burlas",
+   "texto": "Samuel, estudiante de séptimo con discapacidad motriz, fue objeto de burlas por su forma de caminar. La situación ya se atendió con el protocolo del manual y el comité escolar de convivencia hizo seguimiento. Sin embargo, en la reunión de área dos docentes dicen que no saben cómo incluirlo en las actividades, y en la entrega de informes varias familias preguntan por qué él está en el mismo salón que sus hijos."
+  },
+  {
+   "id": "CK131",
+   "titulo": "Los que terminan primero",
+   "texto": "En la clase de matemáticas de sexto, un grupo de estudiantes termina las guías en diez minutos y se pone a conversar, mientras otros no logran avanzar. El docente le explica a usted que solo evalúa con el taller del final de cada tema y que organiza refuerzos para quienes lo pierden. Le pide orientación porque los más rápidos se aburren y distraen al grupo."
+  },
+  {
+   "id": "CK132",
+   "titulo": "Tres minutos por familia",
+   "texto": "La entrega de informes del primer periodo se organizó como una fila: cada familia recibió el boletín en tres minutos y se fue. En las encuestas, muchas familias dicen que no entienden las valoraciones, que no saben qué apoyos recibirán sus hijos y que nadie les pidió nada. El rector le encarga a usted rediseñar la entrega del segundo periodo."
+  },
+  {
+   "id": "CK133",
+   "titulo": "La meta de lectura",
+   "texto": "El consejo académico le encarga a usted proponer la meta institucional de comprensión lectora para el próximo año. En la prueba interna del año pasado, el 38 % de los estudiantes de quinto quedó en el nivel insuficiente, y la meta anterior, «mejorar la lectura», se dio por cumplida sin que nadie supiera cuánto se había avanzado."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "id": "CO156",
+   "tipo": "caso",
+   "caso": "CK124",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "enunciado": "Una docente sostiene que las actas del Comité Nacional solo registran las decisiones aprobadas. Según el artículo 10 del Decreto 1965, usted aclara que el acta debe contener, además de los datos de la sesión y de los asistentes,",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la síntesis de temas, acciones, recomendaciones y sentido de las votaciones, con firma del presidente y del secretario técnico.",
+     "j": "Es correcta. El artículo 10 exige, además de lugar, asistentes, quórum y medios de citación, la síntesis de temas, acciones, recomendaciones y sentido de las votaciones, y la firma del presidente y del secretario técnico tras su aprobación."
+    },
+    {
+     "l": "B",
+     "t": "las decisiones adoptadas y la lista de los asistentes, con la firma de todos los integrantes presentes al levantar la sesión.",
+     "j": "Es incorrecta. Se queda corta en el contenido, porque omite la síntesis de los temas y el sentido de las votaciones, y cambia quién firma: no son todos los integrantes, sino el presidente y el secretario técnico."
+    },
+    {
+     "l": "C",
+     "t": "la síntesis de los temas y las decisiones, firmada solo por el secretario técnico antes de someterla a aprobación de los asistentes.",
+     "j": "Es incorrecta. Acierta en la síntesis, pero la norma pide también la firma del presidente del comité, y ambas firmas se ponen una vez el acta haya sido aprobada por los asistentes, no antes."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 10 del Decreto 1965 fija el contenido mínimo de las actas del Comité Nacional de Convivencia Escolar: lugar, fecha y hora; registro de asistentes con la entidad o sector que representan y verificación del quórum; medios usados para citar; síntesis de los temas tratados, de las acciones, medidas, recomendaciones, conceptos adoptados y sentido de las votaciones, y firma del presidente y del secretario técnico una vez aprobada por los asistentes. Un acta que solo registra decisiones no cumple ese mínimo. Los distractores cambian quién firma o en qué momento se firma.",
+   "fuente": "Decreto 1965 de 2013, art. 10, numerales 4 y 5.",
+   "consejo": "Acta del Comité Nacional: temas, acciones, recomendaciones y sentido de las votaciones; firman presidente y secretario técnico, después de aprobada.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Síntesis de los temas tratados en la reunión, así como de las acciones, medidas recomendaciones, conceptos adoptados y sentido de las votaciones.",
+     "ubicacion": "Decreto 1965, art. 10, num. 4"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Firma del Presidente del Comité y del Secretario Técnico, una vez haya sido aprobada por los asistentes.",
+     "ubicacion": "Decreto 1965, art. 10, num. 5"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO157",
+   "tipo": "caso",
+   "caso": "CK124",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "enunciado": "Otro docente cree que el Comité Nacional revisa los casos que los comités escolares no logran resolver. Según el artículo 11 del Decreto 1965, usted le explica que ese comité",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "armoniza políticas y emite lineamientos de convivencia a partir de las estadísticas e indicadores del sistema de información.",
+     "j": "Es correcta. El artículo 11 dice que el Comité Nacional armoniza y articula políticas, estrategias y programas y emite lineamientos, a partir de las estadísticas e indicadores del Sistema de Información Unificado de Convivencia Escolar."
+    },
+    {
+     "l": "B",
+     "t": "recibe en segunda instancia los casos que no resuelven los comités escolares y emite recomendaciones a cada establecimiento educativo.",
+     "j": "Es incorrecta. El Comité Nacional no es una instancia de apelación de casos particulares: trabaja en el nivel de políticas y lineamientos. Los casos que superan al comité escolar siguen la ruta hacia las entidades competentes."
+    },
+    {
+     "l": "C",
+     "t": "aprueba los manuales de convivencia de los establecimientos y verifica que incluyan los protocolos de la ruta de atención integral.",
+     "j": "Es incorrecta. Ninguna instancia del sistema nacional aprueba los manuales de convivencia: en cada establecimiento los adopta el consejo directivo. El Comité Nacional emite lineamientos generales, no revisa manuales uno a uno."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 11 del Decreto 1965 define qué hace el Comité Nacional de Convivencia Escolar: armoniza y articula las políticas, estrategias y programas, y emite los lineamientos sobre formación para la ciudadanía, ejercicio de los derechos humanos, sexuales y reproductivos, y prevención y mitigación de la violencia escolar y del embarazo en la adolescencia. Lo hace a partir de las estadísticas e indicadores del Sistema de Información Unificado de Convivencia Escolar. Es una instancia de política pública, no de atención de casos. Por eso importa que el comité escolar registre bien sus casos: esos datos alimentan los lineamientos nacionales.",
+   "fuente": "Decreto 1965 de 2013, art. 11.",
+   "consejo": "Comité Nacional = políticas y lineamientos con base en los datos del sistema de información; no atiende casos ni aprueba manuales.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "El Comité Nacional de Convivencia Escolar armonizará y articulará las políticas, estrategias y programas y emitirá los lineamientos",
+     "ubicacion": "Decreto 1965, art. 11"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "a partir de las estadísticas e indicadores que arroje el Sistema de Información Unificado de Convivencia Escolar",
+     "ubicacion": "Decreto 1965, art. 11"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO158",
+   "tipo": "caso",
+   "caso": "CK125",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "enunciado": "Sobre la protección de los datos personales que trata el Comité Nacional, el parágrafo del artículo 10 del Decreto 1965 remite a",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la Ley 1437 de 2011, porque regula las actuaciones de los servidores públicos que integran el comité y el manejo de sus expedientes.",
+     "j": "Es incorrecta. La Ley 1437 de 2011 aparece en el artículo 12 del mismo decreto, pero para tramitar conflictos de interés, impedimentos y recusaciones; no es la norma que el parágrafo cita para la confidencialidad de los datos."
+    },
+    {
+     "l": "B",
+     "t": "la Ley 1620 de 2013 y al manual de convivencia de cada establecimiento, porque allí se definen las reglas de manejo de la información.",
+     "j": "Es incorrecta. El manual de convivencia rige dentro de cada establecimiento y no orienta las actuaciones del Comité Nacional. El parágrafo enumera otro marco: Constitución, tratados internacionales y leyes específicas de protección de datos."
+    },
+    {
+     "l": "C",
+     "t": "la Constitución, los tratados internacionales, la Ley 1098 de 2006, la Ley Estatutaria 1581 de 2012 y el Decreto 1377 de 2013.",
+     "j": "Es correcta. El parágrafo del artículo 10 obliga al Comité Nacional a garantizar la intimidad y la confidencialidad de los datos personales conforme a la Constitución, los tratados, la Ley 1098, la Ley 1581 y el Decreto 1377."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El parágrafo del artículo 10 del Decreto 1965 ordena al Comité Nacional de Convivencia Escolar garantizar el derecho a la intimidad y a la confidencialidad de los datos personales que trate en sus actuaciones, conforme a la Constitución Política, los tratados internacionales, la Ley 1098 de 2006 (Código de la Infancia y la Adolescencia), la Ley Estatutaria 1581 de 2012 y el Decreto 1377 de 2013. El distractor más fuerte es la Ley 1437, que el mismo capítulo menciona, pero para otro asunto: los conflictos de interés y las causales de impedimento de los integrantes que son servidores públicos.",
+   "fuente": "Decreto 1965 de 2013, art. 10, parágrafo.",
+   "consejo": "Datos personales: Constitución, tratados, Ley 1098, Ley 1581 y Decreto 1377. Ley 1437 = impedimentos y recusaciones.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "deberá garantizar el derecho a la intimidad y a la confidencialidad de los datos personales que sean tratados en el marco de las actuaciones que éste adelante",
+     "ubicacion": "Decreto 1965, art. 10, parágrafo"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "en la Ley 1098 de 2006, en la Ley Estatutaria 1581 de 2012, en el Decreto 1377 de 2013 y demás normas aplicables a la materia.",
+     "ubicacion": "Decreto 1965, art. 10, parágrafo"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO159",
+   "tipo": "caso",
+   "caso": "CK125",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "enunciado": "El resumen afirma: (1) los comités municipales de convivencia escolar los constituyen los consejos territoriales de política social; (2) los impedimentos de un integrante del Comité Nacional que sea servidor público se tramitan según la Ley 1437 de 2011. Usted concluye que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "solo la primera es correcta, porque los impedimentos de los integrantes del Comité Nacional se resuelven por votación del propio comité.",
+     "j": "Es incorrecta. La primera afirmación sí es correcta, pero la segunda también: el artículo 12 no deja los impedimentos a una votación del comité, sino que remite expresamente a los artículos 11 y 12 de la Ley 1437 de 2011."
+    },
+    {
+     "l": "B",
+     "t": "ambas son correctas: el artículo 13 asigna esa tarea a los consejos territoriales y el artículo 12 remite a la Ley 1437 de 2011.",
+     "j": "Es correcta. El artículo 13 hace responsables a los consejos territoriales de política social de constituir los comités territoriales, y el artículo 12 ordena tramitar los conflictos de interés según los artículos 11 y 12 de la Ley 1437."
+    },
+    {
+     "l": "C",
+     "t": "solo la segunda es correcta, porque los comités municipales los constituye la secretaría de educación de la entidad territorial certificada.",
+     "j": "Es incorrecta. Acierta con la Ley 1437, pero se equivoca en la primera: la constitución de los comités municipales, distritales y departamentales es responsabilidad de los consejos territoriales de política social, no de la secretaría de educación."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El ítem exige verificar dos afirmaciones en artículos distintos. El artículo 13 del Decreto 1965 dice que es responsabilidad de los consejos territoriales de política social, creados por el Decreto 1137 de 1999, constituir los comités municipales, distritales y departamentales de convivencia escolar. El artículo 12 establece que los conflictos de interés y las causales de impedimento o recusación de los integrantes que sean servidores públicos se tramitan conforme a los artículos 11 y 12 de la Ley 1437 de 2011. La trampa típica es atribuir la conformación a la secretaría de educación, que integra esos comités pero no los constituye.",
+   "fuente": "Decreto 1965 de 2013, arts. 12 y 13.",
+   "consejo": "Comités territoriales: los constituyen los consejos territoriales de política social. Impedimentos: Ley 1437, arts. 11 y 12.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Será responsabilidad de los consejos territoriales de Política Social, creados mediante el Decreto 1137 de 1999",
+     "ubicacion": "Decreto 1965, art. 13"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "respecto de los integrantes que ostenten la calidad de servidores públicos, los mismos se tramitarán conforme a lo establecido en el artículo 11 y 12 de la Ley 1437 de 2011.",
+     "ubicacion": "Decreto 1965, art. 12"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO160",
+   "tipo": "caso",
+   "caso": "CK126",
+   "familia": "GDI-AREAS",
+   "dificultad": 3,
+   "enunciado": "Según el Cuadro No. 3 de la Guía 34, los hallazgos 1 y 2 se ubican, respectivamente, en los procesos de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "proyección a la comunidad (gestión de la comunidad) y de inclusión (gestión de la comunidad).",
+     "j": "Es incorrecta. Acierta con el hallazgo 2, pero proyección a la comunidad agrupa la escuela de padres, la oferta de servicios a la comunidad y el servicio social; el transporte y el restaurante son servicios complementarios de la gestión administrativa."
+    },
+    {
+     "l": "B",
+     "t": "administración de servicios complementarios (gestión administrativa) y de diseño pedagógico (gestión académica).",
+     "j": "Es incorrecta. Acierta con el hallazgo 1, pero la atención pertinente a grupos étnicos y a sus proyectos de vida no es un asunto del diseño curricular: la Guía 34 la ubica en el proceso de inclusión de la gestión de la comunidad."
+    },
+    {
+     "l": "C",
+     "t": "administración de servicios complementarios (gestión administrativa) y de inclusión (gestión de la comunidad).",
+     "j": "Es correcta. El Cuadro No. 3 pone transporte, restaurante, cafetería y salud en servicios complementarios de la gestión administrativa, y la atención a grupos étnicos, sus expectativas y proyectos de vida en inclusión, de la comunidad."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Para clasificar un hallazgo, busque en el Cuadro No. 3 de la Guía 34 el componente que lo nombra. Los servicios de transporte, restaurante, cafetería y salud son componentes del proceso de administración de servicios complementarios, en la gestión administrativa y financiera. La atención educativa a personas de grupos étnicos, las necesidades y expectativas de los estudiantes y los proyectos de vida son componentes del proceso de inclusión, en la gestión de la comunidad. Los distractores usan procesos cercanos: proyección a la comunidad suena a servicios, y diseño pedagógico suena a atención pertinente.",
+   "fuente": "Guía 34 MEN (2008), Cuadro No. 3.",
+   "consejo": "Transporte y restaurante → servicios complementarios (administrativa). Grupos étnicos y proyectos de vida → inclusión (comunidad).",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Servicios de transporte, restaurante, cafetería y salud",
+     "ubicacion": "Guía 34, Cuadro No. 3, Administración de servicios complementarios"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Atención educativa a grupos poblacionales con necesidades especiales y a personas pertenecientes a grupos étnicos, necesidades y expectativas de los estudiantes, proyectos de vida.",
+     "ubicacion": "Guía 34, Cuadro No. 3, Inclusión"
+    }
+   ],
+   "competencia": "Áreas de gestión de la Guía 34",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO161",
+   "tipo": "caso",
+   "caso": "CK127",
+   "familia": "GDI-COMPET",
+   "dificultad": 3,
+   "enunciado": "Según la Resolución 3842, esa evidencia corresponde al área de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "gestión comunitaria, porque busca que todos los estudiantes, sin importar su situación, reciban una atención pertinente.",
+     "j": "Es incorrecta. Mezcla dos documentos: esa idea viene del proceso de inclusión de la Guía 34. En la Resolución 3842, la gestión comunitaria se refiere al clima institucional, la colaboración y las relaciones con el entorno."
+    },
+    {
+     "l": "B",
+     "t": "gestión académica, porque implica diseñar, planear, implementar y evaluar un currículo que atienda la diversidad.",
+     "j": "Es correcta. La Resolución 3842 define la gestión académica como la capacidad para diseñar, planear, implementar y evaluar un currículo que promueva el aprendizaje y atienda la diversidad con una perspectiva de inclusión."
+    },
+    {
+     "l": "C",
+     "t": "gestión directiva, porque orienta el establecimiento según el PEI y guía a la comunidad hacia las metas institucionales.",
+     "j": "Es incorrecta. Todo cambio curricular se enmarca en el PEI, pero la Resolución 3842 reserva para la gestión directiva la orientación general del establecimiento; diseñar un currículo inclusivo está nombrado en la gestión académica."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La pregunta dice «según la Resolución 3842», y esa norma define cada área de gestión del directivo docente. La gestión académica comprende competencias para organizar procesos de enseñanza-aprendizaje e implica la capacidad para diseñar, planear, implementar y evaluar un currículo que promueva el aprendizaje en las aulas y atienda la diversidad con una perspectiva de inclusión. La gestión comunitaria, en cambio, se refiere al clima institucional, la colaboración y las relaciones con el entorno. La trampa es trasladar la clasificación de procesos de la Guía 34, donde inclusión es de la comunidad, a las competencias de la Resolución 3842.",
+   "fuente": "Resolución 3842 de 2022, 1.1.2 Competencias funcionales.",
+   "consejo": "Resolución 3842: currículo que atiende la diversidad con perspectiva de inclusión = gestión académica.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Implica la capacidad para diseñar, planear, implementar y evaluar un currículo que promueva el aprendizaje en las aulas y que atienda la diversidad con una perspectiva de inclusión.",
+     "ubicacion": "Resolución 3842, 1.1.2, Gestión Académica"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Comprende competencias para generar un clima institucional adecuado, fomentar relaciones de colaboración y compromiso colectivo",
+     "ubicacion": "Resolución 3842, 1.1.2, Gestión Comunitaria"
+    }
+   ],
+   "competencia": "Competencias del directivo docente",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO162",
+   "tipo": "caso",
+   "caso": "CK128",
+   "familia": "GAC-SIEE",
+   "dificultad": 3,
+   "enunciado": "De acuerdo con el Decreto 1075, lo que usted orienta como coordinador es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "aprobar el SIEE como está, porque ya tiene criterios y escala, y presentar a la prueba a todos los matriculados en noveno.",
+     "j": "Es incorrecta. Acierta con la prueba, pero el SIEE no está completo: el Decreto 1075 exige que contenga, entre otros, los procesos de autoevaluación de los estudiantes, y el borrador los omite."
+    },
+    {
+     "l": "B",
+     "t": "completar el SIEE con los procesos de autoevaluación de los estudiantes e inscribir en la prueba solo a quienes estén preparados.",
+     "j": "Es incorrecta. Acierta con el SIEE, pero la norma obliga al establecimiento a presentar a las pruebas censales a la totalidad de los matriculados en los grados evaluados; seleccionar a los mejores la incumple."
+    },
+    {
+     "l": "C",
+     "t": "completar el SIEE con los procesos de autoevaluación de los estudiantes y presentar a la prueba a todos los matriculados en noveno.",
+     "j": "Es correcta. Atiende las dos normas: el SIEE debe contener los procesos de autoevaluación de los estudiantes, y el establecimiento debe presentar a las pruebas censales del ICFES a todos los matriculados en los grados evaluados."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El ítem combina dos artículos del Decreto 1075. El 2.3.3.3.3.4 enumera lo que debe contener el SIEE: criterios de evaluación y promoción; escala con su equivalencia nacional; estrategias de valoración integral; acciones de seguimiento, y procesos de autoevaluación de los estudiantes. Al borrador le falta el último. El 2.3.3.3.3.11, numeral 9, obliga al establecimiento a presentar a las pruebas censales del ICFES a la totalidad de los estudiantes matriculados en los grados evaluados. Cada distractor acierta en una mitad: así construye la CNSC los ítems de dos condiciones.",
+   "fuente": "Decreto 1075 de 2015, arts. 2.3.3.3.3.4 y 2.3.3.3.3.11, numeral 9.",
+   "consejo": "SIEE: cinco contenidos mínimos, incluida la autoevaluación de los estudiantes. Pruebas censales: todos los matriculados del grado.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "5. Los procesos de autoevaluación de los estudiantes.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.4"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Presentar a las pruebas censales del ICFES la totalidad de los estudiantes que se encuentren matriculados en los grados evaluados",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.11, num. 9"
+    }
+   ],
+   "competencia": "Sistema institucional de evaluación",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO163",
+   "tipo": "caso",
+   "caso": "CK129",
+   "familia": "GAF-FONDOS",
+   "dificultad": 3,
+   "enunciado": "Según el Decreto 1075, lo que usted le advierte al rector es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el préstamo puede presupuestarse si lo aprueba el consejo directivo, y los recursos girados pueden trasladarse con su acuerdo.",
+     "j": "Es incorrecta. El consejo directivo aprueba el presupuesto y sus traslados, pero no puede autorizar lo que la norma prohíbe: los ingresos operacionales no incluyen préstamos, y la destinación específica no se cambia por acuerdo."
+    },
+    {
+     "l": "B",
+     "t": "el préstamo no puede presupuestarse como ingreso operacional, y los recursos girados solo pueden usarse para la biblioteca.",
+     "j": "Es correcta. El Decreto 1075 prohíbe presupuestar créditos o préstamos como ingresos operacionales del Fondo y ordena usar los ingresos con destinación específica únicamente para lo que aprobó quien asignó el recurso."
+    },
+    {
+     "l": "C",
+     "t": "el préstamo no puede presupuestarse como ingreso operacional, pero los recursos girados pueden trasladarse con aval del consejo.",
+     "j": "Es incorrecta. Acierta con el préstamo, pero el traslado presupuestal que aprueba el consejo directivo no sirve para los ingresos con destinación específica: estos solo pueden usarse para lo que aprobó la alcaldía, que asignó el recurso."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Dos reglas del Decreto 1075 resuelven el caso. Por el parágrafo 1 del artículo 2.3.1.6.3.8, los ingresos operacionales del Fondo de Servicios Educativos no pueden presupuestar recursos por concepto de créditos o préstamos. Por el parágrafo 2 del artículo 2.3.1.6.3.10, los ingresos obtenidos con destinación específica deben utilizarse únicamente para lo que fueron aprobados por quien asignó el recurso. El distractor más atractivo es el aval del consejo directivo: el consejo aprueba adiciones y traslados, pero no puede cambiar la destinación que fijó quien giró la plata.",
+   "fuente": "Decreto 1075 de 2015, arts. 2.3.1.6.3.8, parágrafo 1, y 2.3.1.6.3.10, parágrafo 2.",
+   "consejo": "Fondo: nada de préstamos como ingreso operacional; la destinación específica no la cambia el consejo directivo.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Los ingresos operacionales del Fondo de Servicios Educativos no pueden presupuestar recursos por concepto de créditos o préstamos.",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.8, parágrafo 1"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Los ingresos obtenidos con destinación específica deben utilizarse únicamente para lo que fueron aprobados por quien asignó el recurso.",
+     "ubicacion": "Decreto 1075, art. 2.3.1.6.3.10, parágrafo 2"
+    }
+   ],
+   "competencia": "Fondo de Servicios Educativos",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO164",
+   "tipo": "caso",
+   "caso": "CK130",
+   "familia": "GCO-INCL",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "proponer formación docente interna en educación inclusiva y pedir a la orientadora una charla sobre el respeto para el grupo de séptimo.",
+     "j": "Es incorrecta (nivel satisfactorio). Responde bien a los docentes con formación interna, pero se limita al grupo afectado: no ajusta el manual para prevenir la discriminación ni trabaja con las familias que cuestionan la inclusión."
+    },
+    {
+     "l": "B",
+     "t": "proponer formación docente interna en educación inclusiva, ajustar el manual con estrategias de prevención y concientizar a las familias.",
+     "j": "Es correcta (nivel avanzado). Actúa en los tres frentes del caso, como pide el Decreto 1421: formación docente con enfoque inclusivo, manual con estrategias de promoción y prevención, y jornadas de concientización con las familias."
+    },
+    {
+     "l": "C",
+     "t": "pedir a la familia de Samuel un diagnóstico actualizado y solicitar a la secretaría un docente de apoyo que lo atienda por aparte.",
+     "j": "Es incorrecta (nivel inferior). Traslada la responsabilidad a la familia y a un apoyo externo, y atenderlo por aparte va en contra de la educación inclusiva; deja intactas la práctica de los docentes y la actitud de las familias."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 2.3.3.5.2.3.1 del Decreto 1075 (Decreto 1421) enumera responsabilidades del establecimiento que responden a este caso: adelantar procesos de formación docente internos con enfoque de educación inclusiva; ajustar el manual de convivencia e incorporar estrategias de promoción y prevención para prevenir la exclusión o discriminación por discapacidad, y adelantar con las familias, en la escuela de familias, jornadas de concientización sobre el derecho a la educación de las personas con discapacidad. El nivel avanzado actúa institucionalmente en los tres frentes; el satisfactorio atiende solo una parte; el inferior individualiza el problema y segrega.",
+   "fuente": "Decreto 1421 de 2017 (Decreto 1075, art. 2.3.3.5.2.3.1, literal c, numerales 10, 12 y 13).",
+   "consejo": "Inclusión institucional: formación docente interna + manual que previene la discriminación + concientización en la escuela de familias.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Adelantar procesos de formación docente internos con enfoque de educación inclusiva.",
+     "ubicacion": "Decreto 1421, art. 2.3.3.5.2.3.1, lit. c, num. 12"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "con miras a fomentar la convivencia y prevenir cualquier caso de exclusión o discriminación en razón a la discapacidad de los estudiantes.",
+     "ubicacion": "Decreto 1421, art. 2.3.3.5.2.3.1, lit. c, num. 10"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "en el marco de la escuela de familias, jornadas de concientización sobre el derecho a la educación de las personas con discapacidad",
+     "ubicacion": "Decreto 1421, art. 2.3.3.5.2.3.1, lit. c, num. 13"
+    }
+   ],
+   "competencia": "Educación inclusiva",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO165",
+   "tipo": "caso",
+   "caso": "CK131",
+   "familia": "GAC-ACOMP",
+   "dificultad": 2,
+   "enunciado": "La orientación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acordar con el docente refuerzos para quienes pierden el taller y revisar con él en un mes si mejoraron sus resultados.",
+     "j": "Es incorrecta (nivel satisfactorio). Hace acuerdos y seguimiento, pero sigue mirando solo a quienes pierden; deja sin respuesta a los estudiantes con desempeños superiores, que son justamente la consulta del docente."
+    },
+    {
+     "l": "B",
+     "t": "revisar con el docente evidencias de los ritmos de aprendizaje y acordar apoyos para quienes avanzan y quienes no, con seguimiento.",
+     "j": "Es correcta (nivel avanzado). Usa la evaluación para identificar ritmos y estilos, y acuerda estrategias tanto para quienes presentan debilidades como para quienes tienen desempeños superiores, con seguimiento, como pide el Decreto 1075."
+    },
+    {
+     "l": "C",
+     "t": "sugerir al docente que proponga la promoción anticipada de quienes terminan primero, para que no se aburran en sexto.",
+     "j": "Es incorrecta (nivel mínimo). Busca una salida administrativa a un asunto de aula: terminar rápido una guía no prueba un desempeño superior en todo el grado, y no se revisa cómo el docente evalúa ni cómo diferencia."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 2.3.3.3.3.3 del Decreto 1075 fija los propósitos de la evaluación institucional. Entre ellos están identificar las características personales, intereses, ritmos de desarrollo y estilos de aprendizaje del estudiante para valorar sus avances, y suministrar información para implementar estrategias pedagógicas que apoyen a los estudiantes que presenten debilidades y desempeños superiores. Un taller final solo para calificar no cumple esos propósitos. El acompañamiento avanzado revisa evidencias con el docente, diferencia los apoyos para ambos grupos y hace seguimiento; el satisfactorio olvida a los de desempeño superior.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.3, numerales 1 y 3; Resolución 3842 de 2022, 1.3.1.",
+   "consejo": "Evaluar también sirve para apoyar a quienes van adelante, no solo a quienes pierden.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "1. Identificar las características personales, intereses, ritmos de desarrollo y estilos de aprendizaje del estudiante para valorar sus avances.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.3"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "implementar estrategias pedagógicas para apoyar a los estudiantes que presenten debilidades y desempeños superiores en su proceso formativo.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.3"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Orientar y acompañar la implementación del modelo pedagógico, didáctico y curricular definido en el Proyecto Educativo Institucional",
+     "ubicacion": "Resolución 3842, 1.3.1"
+    }
+   ],
+   "competencia": "Acompañamiento pedagógico",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO166",
+   "tipo": "caso",
+   "caso": "CK132",
+   "familia": "GCO-COMUN",
+   "dificultad": 2,
+   "enunciado": "La propuesta del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "enviar el boletín por WhatsApp con un video que explique la escala y abrir un correo para que las familias envíen sus dudas.",
+     "j": "Es incorrecta (nivel mínimo). Mejora la información, pero la comunicación es de una sola vía: no presenta a cada familia el plan de apoyo de su hijo ni construye compromisos con ella, que es lo que reclaman las encuestas."
+    },
+    {
+     "l": "B",
+     "t": "organizar encuentros por grupo con los docentes para explicar la escala de valoración y presentar los resultados generales del curso.",
+     "j": "Es incorrecta (nivel satisfactorio). Abre un espacio de encuentro y resuelve la duda sobre la escala, pero se queda en lo general: no presenta el plan de apoyo de cada estudiante ni acuerda compromisos con su familia."
+    },
+    {
+     "l": "C",
+     "t": "organizar encuentros por grupo con los docentes para presentar los informes, explicar el plan de apoyo y acordar compromisos con cada familia.",
+     "j": "Es correcta (nivel avanzado). Convierte la entrega en interlocución: presenta los informes periódicos, explica el plan de actividades de apoyo y acuerda compromisos con todos los involucrados, como manda el Decreto 1075."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 2.3.3.3.3.11 del Decreto 1075, numeral 4, obliga al establecimiento a promover y mantener la interlocución con los padres de familia y el estudiante para presentar los informes periódicos de evaluación, el plan de actividades de apoyo para superar las debilidades y acordar compromisos por parte de todos los involucrados. A su vez, los padres tienen el deber de analizar esos informes. Por eso la entrega no puede ser una fila: el nivel avanzado responde a las tres quejas del caso (entender, conocer los apoyos, comprometerse); el satisfactorio solo a la primera, y el mínimo informa en una sola vía.",
+   "fuente": "Decreto 1075 de 2015, arts. 2.3.3.3.3.11, numeral 4, y 2.3.3.3.3.15.",
+   "consejo": "Entrega de informes = interlocución: informe + plan de apoyo + compromisos de todos.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Promover y mantener la interlocución con los padres de familia y el estudiante, con el fin de presentar los informes periódicos de evaluación,",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.11, num. 4"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "el plan de actividades de apoyo para la superación de las debilidades, y acordar los compromisos por parte de todos los involucrados.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.11, num. 4"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "3. Analizar los informes periódicos de evaluación.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.15"
+    }
+   ],
+   "competencia": "Relación con las familias",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO167",
+   "tipo": "caso",
+   "caso": "CK133",
+   "familia": "PSI-LOGRO",
+   "dificultad": 2,
+   "enunciado": "La propuesta que mejor demuestra la competencia de orientación al logro es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "fijar como meta que ningún estudiante quede en insuficiente, porque una meta máxima compromete a todos con la excelencia.",
+     "j": "Es incorrecta. Parte de la línea base y es exigente, pero no es alcanzable en un año ni fija plazos o revisiones; una meta imposible desmotiva al equipo y vuelve a impedir saber cuánto se avanzó."
+    },
+    {
+     "l": "B",
+     "t": "mantener la meta de «mejorar la lectura», porque deja a cada docente libre de definir cómo y cuánto avanzar con su grupo.",
+     "j": "Es incorrecta. Respeta la autonomía de los docentes, pero repite el error del caso: una meta sin indicador ni línea base no permite verificar el logro ni ajustar las estrategias a tiempo."
+    },
+    {
+     "l": "C",
+     "t": "fijar una meta medible a partir de la línea base, con plazos, responsables y revisiones periódicas con los docentes.",
+     "j": "Es correcta. Muestra orientación al logro: parte de un dato real, define un resultado verificable y alcanzable, asigna responsables y prevé revisiones periódicas para corregir el rumbo con el equipo docente."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La orientación al logro es una de las siete competencias comportamentales que la Resolución 3842 exige al directivo docente. En una prueba de juicio situacional se reconoce en la conducta que convierte una intención en un resultado verificable: parte de una línea base, fija una meta medible y alcanzable, define plazos y responsables y revisa el avance para ajustar. El caso muestra el problema de una meta vaga: nadie supo si se cumplió. Las opciones incorrectas son tentadoras porque suenan a exigencia o a autonomía, pero ninguna permite medir el avance ni corregir a tiempo.",
+   "fuente": "Resolución 3842 de 2022, 1.1.3 Competencias comportamentales.",
+   "consejo": "Orientación al logro: línea base → meta medible y alcanzable → plazos y responsables → revisión periódica.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales; trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; y orientación al logro.",
+     "ubicacion": "Resolución 3842, 1.1.3"
+    }
+   ],
+   "competencia": "Psicotécnica directiva",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  }
+ ]
+}
