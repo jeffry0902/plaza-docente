@@ -1,0 +1,923 @@
+{
+ "id": "2026-12-11",
+ "fecha": "2026-12-11",
+ "casos": [
+  {
+   "id": "C485",
+   "titulo": "¿Qué especialidad ofrecer?",
+   "texto": "Una institución oficial de una zona rural de Yopal va a abrir la media técnica. En el consejo directivo hay dos propuestas: el rector quiere la especialidad de turismo, porque un docente de la institución tiene experiencia en guianza; los representantes de los padres presentan un estudio que muestra que la región demanda técnicos agropecuarios para la ganadería y los cultivos de arroz. El consejo pregunta qué criterio fija la Ley 115 para escoger la especialidad."
+  },
+  {
+   "id": "C486",
+   "titulo": "La media técnica en informática",
+   "texto": "Una institución oficial de Yopal quiere incorporar la media técnica con especialidad en informática. Ya tiene un estudio que demuestra que la región necesita técnicos en sistemas y cuenta con una ingeniera de sistemas de planta para la especialidad. Sin embargo, la sala tiene cinco computadores con más de diez años y no existe ningún acuerdo con el SENA ni con empresas del sector. La coordinadora afirma: «Con la necesidad regional y la docente especializada ya podemos ofrecer el programa»."
+  },
+  {
+   "id": "C487",
+   "titulo": "«Eso es solo para trabajar»",
+   "texto": "En la reunión de padres de 9.° de una institución de Yopal se presenta la media técnica en informática. Un padre de familia se opone a que su hija la curse: «La media técnica es solo para salir a trabajar; si mi hija quiere entrar a la universidad, debe hacer la media académica». La docente de Tecnología debe responderle con base en la Ley 115."
+  },
+  {
+   "id": "C488",
+   "titulo": "El curso de los sábados",
+   "texto": "La docente de Tecnología de una institución de Yopal organiza con la junta de acción comunal un curso de hoja de cálculo para padres de familia que trabajan en el comercio. El curso dura ocho sábados, busca actualizar sus conocimientos para el trabajo y no corresponde a ningún grado ni nivel escolar. En la sala de profesores, un colega dice que es educación informal; otro, que hace parte de la media técnica de la institución."
+  },
+  {
+   "id": "C489",
+   "titulo": "El técnico de los videos",
+   "texto": "Un estudiante de 10.° de una institución de Yopal aprendió a reparar celulares viendo videos en internet y observando a su tío, que tiene un local de reparaciones. Nunca ha tomado un curso. En la clase de Tecnología pregunta: «Lo que aprendí así, ¿qué tipo de educación es según la Ley General de Educación?»."
+  },
+  {
+   "id": "C490",
+   "titulo": "¿El instituto puede validar?",
+   "texto": "Una madre de familia de Yopal que no terminó el bachillerato encuentra un instituto de educación no formal que ofrece un programa laboral de mantenimiento de computadores y, además, materias para validar grados de la básica y la media. Antes de matricularse le pregunta a la docente de Tecnología de su hijo si un instituto de ese tipo puede ofrecer materias para validar grados."
+  },
+  {
+   "id": "C491",
+   "titulo": "Una línea de tiempo de la radio educativa",
+   "texto": "Un grupo de 11.° de una institución de Yopal prepara, en la clase de Tecnología, una línea de tiempo sobre la educación por radio y televisión en Colombia. Al llegar a 1994 encuentran que la Ley 115 creó el Sistema Nacional de Educación Masiva y deben escribir en la ficha para qué fue creado."
+  },
+  {
+   "id": "C492",
+   "titulo": "¿Que el Gobierno apruebe los noticieros?",
+   "texto": "En una clase de Tecnología y sociedad de 11.° en Yopal se discute el papel educativo de los medios de comunicación. Un estudiante lee el artículo 44 de la Ley 115 y propone: «Como la ley dice que los medios deben participar en la educación, el Gobierno debería revisar y aprobar antes los contenidos de los noticieros, para que solo transmitan lo que educa». La docente pide al grupo evaluar la propuesta con base en la ley."
+  },
+  {
+   "id": "C493",
+   "titulo": "El teólogo y la convocatoria",
+   "texto": "Un profesional en Teología que vive en Yopal revisa la Resolución 3842 de 2022 para decidir a qué cargo docente inscribirse. Un amigo le dice: «Con teología solo puedes ir a filosofía; en ética y valores la teología aparece únicamente como licenciatura, y tú no eres licenciado». Él quiere comprobarlo leyendo las listas de títulos profesionales de los numerales 2.1.4.17 y 2.1.4.19."
+  },
+  {
+   "id": "C494",
+   "titulo": "Medios audiovisuales y música",
+   "texto": "Una profesional en Medios audiovisuales de Yopal, que produce los programas de la emisora comunitaria, quiere inscribirse al cargo de docente de educación artística – música. Una compañera le advierte: «Para ese cargo solo sirven los títulos en música; el tuyo es de comunicación». Ella decide revisar la lista de títulos profesionales del numeral 2.1.4.15 de la Resolución 3842 de 2022."
+  },
+  {
+   "id": "C495",
+   "titulo": "La lista de educación física",
+   "texto": "En un taller de preparación para el concurso en Yopal, el tutor entrega a los aspirantes la lista de títulos profesionales del cargo de docente en educación física, recreación y deporte (numeral 2.1.4.16 de la Resolución 3842 de 2022). Luego les presenta tres títulos y les pide identificar cuál aparece literalmente en esa lista."
+  },
+  {
+   "id": "C496",
+   "titulo": "El paréntesis de la administración",
+   "texto": "Un administrador público de Yopal quiere concursar al cargo de docente de ciencias económicas y políticas. En la lista de títulos profesionales del numeral 2.1.4.18 de la Resolución 3842 de 2022 encuentra la línea «Administración (de negocios, pública o financiera) (solo, con otra opción o con énfasis)». Un conocido le dice: «Esa línea se refiere a administración de negocios; lo demás son ejemplos de énfasis que tendrías que acreditar»."
+  },
+  {
+   "id": "C497",
+   "titulo": "La planta diésel de la sede",
+   "texto": "Una sede rural de Yopal se abastece de electricidad con una planta diésel. La docente de Tecnología de 9.° pide a los estudiantes investigar qué efectos tiene en el ambiente esa fuente de energía (ruido, humo, derrames de combustible) y compararla con ejemplos de otras fuentes que conocen en la región, como los paneles solares o la red eléctrica. Al final, cada grupo debe proponer una alternativa para la sede y sustentarla con los ejemplos."
+  },
+  {
+   "id": "C498",
+   "titulo": "El debate de las semillas",
+   "texto": "En Casanare se cultiva mucho arroz. El docente de Tecnología de 11.° de una institución de Yopal organiza un debate sobre el uso de semillas obtenidas con biotecnología en los cultivos de la región: los estudiantes investigan argumentos a favor y en contra, entrevistan a un agrónomo y a un pequeño productor, y discuten los efectos que estos desarrollos tienen en la agricultura local."
+  },
+  {
+   "id": "C499",
+   "titulo": "El flotador del tanque",
+   "texto": "En una institución de Yopal, la docente de Tecnología de 11.° lleva a clase el flotador de un tanque elevado. Pide a los estudiantes analizar cómo, al subir el nivel del agua, el flotador cierra la válvula de entrada y, al bajar, la abre; luego deben explicar por escrito el funcionamiento de ese control y su efecto sobre el llenado del tanque. En su planeación, la docente debe registrar el desempeño de la Guía 30 que corresponde a ese grado."
+  },
+  {
+   "id": "C500",
+   "titulo": "Los biodigestores abandonados",
+   "texto": "Hace unos años, un programa instaló biodigestores diseñados en otra región en varias fincas de Casanare. En algunas veredas siguen funcionando y producen gas para cocinar; en otras se abandonaron porque nadie supo mantenerlos o porque no había suficiente estiércol. El docente de Tecnología de 10.° pide a los estudiantes visitar ambos tipos de fincas y analizar por qué la misma tecnología funcionó en unas comunidades y en otras no."
+  },
+  {
+   "id": "C501",
+   "titulo": "La sala vacía en las tardes",
+   "texto": "La docente de Tecnología de una institución oficial de Yopal nota dos cosas: la sala de informática queda sin uso todas las tardes, y en las reuniones muchos padres de familia dicen que no saben usar el correo ni hacer trámites en línea. Nadie le ha asignado esa tarea y la secretaría de educación no ha anunciado ningún programa de alfabetización digital para adultos."
+  },
+  {
+   "id": "C502",
+   "titulo": "La tableta de agradecimiento",
+   "texto": "Un estudiante de 10.° de una institución oficial de Yopal tiene pendiente la actividad de recuperación de Tecnología, que la docente evaluará la próxima semana. El padre del estudiante, que tiene un almacén de tecnología, llega a la institución con una tableta nueva y le dice a la docente: «Es un regalo para usted, por toda la ayuda que le ha dado a mi hijo»."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F54",
+   "familia": "NOR-ESTATUTO",
+   "titulo": "Alcance y evaluación de desempeño (Decreto 1278, arts. 30 a 32)",
+   "lectura": "El artículo 30 del Decreto 1278 de 2002 fija el alcance de la evaluación: comprenderá al menos la preparación profesional, el compromiso y competencias y la aplicación al trabajo, y medirá de manera objetiva la responsabilidad profesional y funcional, la formación alcanzada, la calidad de desempeño, la capacidad para alcanzar los logros o resultados de los estudiantes y los méritos excepcionales. El artículo 31 regula la evaluación del período de prueba (al menos cuatro meses en el cargo durante el año; 60 % o más es satisfactorio). El artículo 32 define la evaluación de desempeño como la ponderación del grado de cumplimiento de las funciones y responsabilidades del cargo y del logro de los resultados. Se realiza al terminar cada año escolar a quienes hayan servido en el establecimiento por un término superior a tres meses durante el año. El responsable es el rector o director, y el superior jerárquico en el caso de los rectores o directores.",
+   "puntos": [
+    "Alcance: preparación profesional, compromiso y competencias, aplicación al trabajo, resultados de los estudiantes y méritos excepcionales.",
+    "Período de prueba: mínimo cuatro meses en el cargo durante el año; 60 % o más es satisfactorio.",
+    "Desempeño: al terminar cada año escolar, a quien haya servido más de tres meses en el establecimiento.",
+    "Responsable: el rector o director; para los rectores o directores, su superior jerárquico."
+   ],
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Entiéndese por evaluación de desempeño la ponderación del grado de cumplimiento de las funciones y responsabilidades inherentes al cargo que desempeña el docente o directivo y al logro de los resultados.",
+     "ubicacion": "Decreto 1278 de 2002, art. 32"
+    },
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Será realizada al terminar cada año escolar a los docentes o directivos que hayan servido en el establecimiento por un término superior a tres (3) meses durante el respectivo año académico. El responsable es el rector o director de la institución y el superior jerárquico para el caso de los rectores o directores.",
+     "ubicacion": "Decreto 1278 de 2002, art. 32"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q611",
+   "caso": "C485",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Criterio legal para definir la especialidad de la media técnica",
+   "enunciado": "Según el artículo 32 de la Ley 115 de 1994, el criterio para escoger la especialidad es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el perfil de los docentes de planta, porque la ley exige contar con personal docente especializado en la oferta.",
+     "j": "Es incorrecta. Es una verdad a medias: el parágrafo del artículo 32 exige personal docente especializado para crear la media técnica u ofrecer programas, pero eso es una condición para la oferta, no el criterio con el que se escoge la especialidad."
+    },
+    {
+     "l": "B",
+     "t": "las necesidades regionales, porque la ley dice que las especialidades ofrecidas deben corresponder a ellas.",
+     "j": "Es correcta. El artículo 32 dice que las especialidades que ofrezcan los distintos establecimientos educativos deben corresponder a las necesidades regionales. El estudio de los padres sobre la demanda de técnicos agropecuarios responde a ese criterio."
+    },
+    {
+     "l": "C",
+     "t": "la vocación de los estudiantes de 9.°, porque la ley ordena consultarla antes de definir la oferta de media técnica.",
+     "j": "Es incorrecta. Consultar a los estudiantes puede ser una buena práctica institucional, pero el artículo 32 no la menciona como criterio. La regla que fija la ley es que las especialidades correspondan a las necesidades regionales."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 32 de la Ley 115 de 1994 dice que la educación media técnica prepara para el desempeño laboral en uno de los sectores de la producción y de los servicios, y que las especialidades que ofrezcan los establecimientos deben corresponder a las necesidades regionales. En el caso, el estudio de los padres muestra la demanda de técnicos agropecuarios en la región, y eso es lo que la ley toma como criterio. La experiencia de un docente o el gusto del rector no deciden la especialidad. El parágrafo exige además infraestructura, docentes especializados y coordinación con el SENA, pero esas son condiciones para ofrecerla. En la CNSC, distinga el criterio de una decisión de los requisitos para ejecutarla.",
+   "fuente": "Ley 115 de 1994, art. 32",
+   "consejo": "Media técnica: la especialidad debe corresponder a las necesidades regionales.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Las especialidades que ofrezcan los distintos establecimientos educativos, deben corresponder a las necesidades regionales.",
+     "ubicacion": "Ley 115 de 1994, art. 32"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación media técnica prepara a los estudiantes para el desempeño laboral en uno de los sectores de la producción y de los servicios, y para la continuación en la educación superior.",
+     "ubicacion": "Ley 115 de 1994, art. 32"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q612",
+   "caso": "C486",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Condiciones legales para ofrecer programas de media técnica",
+   "enunciado": "Según el artículo 32 de la Ley 115 de 1994, la afirmación de la coordinadora es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acertada, porque la especialidad responde a las necesidades regionales y se cuenta con personal docente especializado.",
+     "j": "Es incorrecta. Es la posición de la coordinadora. Cumple dos elementos, pero el parágrafo del artículo 32 también exige infraestructura adecuada y coordinación con el SENA u otras instituciones de capacitación laboral o del sector productivo."
+    },
+    {
+     "l": "B",
+     "t": "errada, porque además se requiere la autorización previa del Ministerio y un convenio firmado con una universidad.",
+     "j": "Es incorrecta. Acierta en que la afirmación es errada, pero inventa los requisitos. El parágrafo del artículo 32 no pide un convenio con una universidad; pide infraestructura adecuada, personal especializado y coordinación con el SENA u otras instituciones."
+    },
+    {
+     "l": "C",
+     "t": "errada, porque además se requiere infraestructura adecuada y coordinación con el SENA u otras instituciones.",
+     "j": "Es correcta. El parágrafo del artículo 32 dice que para la incorporación de instituciones y la oferta de programas se deberá tener una infraestructura adecuada, el personal docente especializado y establecer una coordinación con el SENA u otras instituciones de capacitación laboral o del sector productivo."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El parágrafo del artículo 32 de la Ley 115 de 1994 dice que para la creación de instituciones de educación media técnica, para la incorporación de otras y para la oferta de programas se deberá tener una infraestructura adecuada, el personal docente especializado y establecer una coordinación con el SENA u otras instituciones de capacitación laboral o del sector productivo. El caso tiene dos condiciones cumplidas, la necesidad regional y la docente especializada, y dos que faltan: la sala con equipos obsoletos no es una infraestructura adecuada y no hay coordinación con el SENA ni con empresas. La opción B también dice que la coordinadora se equivoca, pero con requisitos que la ley no menciona. En la CNSC, revise cada elemento de la lista contra los datos del caso.",
+   "fuente": "Ley 115 de 1994, art. 32",
+   "consejo": "Ofrecer media técnica exige infraestructura adecuada, docentes especializados y coordinación con el SENA u otras instituciones.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Para la creación de instituciones de educación media técnica o para la incorporación de otras y para la oferta de programas, se deberá tener una infraestructura adecuada, el personal docente especializado y establecer una coordinación con el Servicio Nacional de Aprendizaje, SENA u otras instituciones de capacitación laboral o del sector productivo.",
+     "ubicacion": "Ley 115 de 1994, art. 32"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q613",
+   "caso": "C487",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Objetivos de la educación media técnica",
+   "enunciado": "Según los artículos 32 y 33 de la Ley 115 de 1994, la docente debe responder que el padre",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acierta, porque la media técnica tiene como objetivos la capacitación inicial para el trabajo y la vinculación productiva.",
+     "j": "Es incorrecta. Menciona dos objetivos reales del artículo 33, pero omite el tercero. El literal c) incluye una formación que permita al educando el ingreso a la educación superior, y el artículo 32 menciona la continuación en la educación superior."
+    },
+    {
+     "l": "B",
+     "t": "acierta en parte, porque el ingreso a la educación superior queda abierto solo para quien cursa la media académica.",
+     "j": "Es incorrecta. La ley no cierra la educación superior a quienes cursan la media técnica. El artículo 32 dice que esta prepara para el desempeño laboral y para la continuación en la educación superior, y el artículo 33 lo repite en su literal c)."
+    },
+    {
+     "l": "C",
+     "t": "se equivoca, porque entre sus objetivos está una formación que permita al educando el ingreso a la educación superior.",
+     "j": "Es correcta. El literal c) del artículo 33 incluye entre los objetivos de la media técnica la formación adecuada a los objetivos de la media académica, que permita al educando el ingreso a la educación superior. El artículo 32 también lo dice en su definición."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 32 de la Ley 115 de 1994 dice que la educación media técnica prepara a los estudiantes para el desempeño laboral en uno de los sectores de la producción y de los servicios, y para la continuación en la educación superior. El artículo 33 enumera sus objetivos específicos: la capacitación básica inicial para el trabajo, la preparación para vincularse al sector productivo y la formación adecuada a los objetivos de la media académica, que permita al educando el ingreso a la educación superior. El padre solo conoce los dos primeros. La opción A es atractiva porque nombra objetivos reales, pero deja por fuera el que decide el caso. En la CNSC, cuando una opción cita una lista incompleta, busque el elemento que falta.",
+   "fuente": "Ley 115 de 1994, art. 33",
+   "consejo": "Media técnica: prepara para el trabajo y también para continuar en la educación superior.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "c) La formación adecuada a los objetivos de educación media académica, que permita al educando el ingreso a la educación superior.",
+     "ubicacion": "Ley 115 de 1994, art. 33"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación media técnica prepara a los estudiantes para el desempeño laboral en uno de los sectores de la producción y de los servicios, y para la continuación en la educación superior.",
+     "ubicacion": "Ley 115 de 1994, art. 32"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q614",
+   "caso": "C488",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Distinguir la educación no formal de la informal y de la media técnica",
+   "enunciado": "Según la Ley 115 de 1994, el curso de los sábados corresponde a la",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "educación informal, porque los padres adquieren conocimientos por fuera de los niveles y grados de la educación formal.",
+     "j": "Es incorrecta. Estar por fuera de los niveles y grados no basta para que sea informal. La educación informal es el conocimiento libre y espontáneamente adquirido; el curso, en cambio, se ofrece de manera organizada con el objeto de actualizar conocimientos laborales."
+    },
+    {
+     "l": "B",
+     "t": "educación media técnica, porque prepara a los padres para el desempeño laboral en el sector del comercio y los servicios.",
+     "j": "Es incorrecta. La media técnica es un nivel de la educación formal que prepara a los estudiantes para el trabajo y la educación superior. El curso no corresponde a ningún grado ni nivel y está dirigido a padres de familia, no a estudiantes de media."
+    },
+    {
+     "l": "C",
+     "t": "educación no formal, porque se ofrece para actualizar conocimientos laborales sin sujeción al sistema de niveles y grados.",
+     "j": "Es correcta. El artículo 36 define la educación no formal como la que se ofrece con el objeto de complementar, actualizar, suplir conocimientos y formar en aspectos académicos o laborales sin sujeción al sistema de niveles y grados del artículo 11."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 36 de la Ley 115 de 1994 define la educación no formal como la que se ofrece con el objeto de complementar, actualizar, suplir conocimientos y formar en aspectos académicos o laborales sin sujeción al sistema de niveles y grados. El curso cumple las dos condiciones: se ofrece de manera organizada para actualizar conocimientos laborales y no corresponde a ningún grado ni nivel. No es informal, porque la ley reserva ese nombre al conocimiento libre y espontáneamente adquirido. Tampoco es media técnica, que es un nivel de la educación formal para estudiantes. En la CNSC, distinga los tres tipos así: formal, con niveles y grados; no formal, organizada pero sin grados; informal, espontánea y no estructurada.",
+   "fuente": "Ley 115 de 1994, art. 36",
+   "consejo": "No formal: se ofrece para complementar o actualizar conocimientos, sin sujeción a niveles y grados.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación no formal es la que se ofrece con el objeto de complementar, actualizar, suplir conocimientos y formar en aspectos académicos o laborales sin sujeción al sistema de niveles y grados establecidos en el artículo 11 de esta Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 36"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación media técnica prepara a los estudiantes para el desempeño laboral en uno de los sectores de la producción y de los servicios, y para la continuación en la educación superior.",
+     "ubicacion": "Ley 115 de 1994, art. 32"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q615",
+   "caso": "C489",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Reconocer la educación informal",
+   "enunciado": "Según la Ley 115 de 1994, lo que aprendió el estudiante corresponde a la",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "educación no formal, porque complementa sus conocimientos laborales sin sujeción al sistema de niveles y grados.",
+     "j": "Es incorrecta. Comparte con la educación no formal el no tener grados, pero la no formal es la que se ofrece con un objeto definido, por ejemplo en un curso o programa. El estudiante aprendió de forma libre, sin que nadie le ofreciera un programa."
+    },
+    {
+     "l": "B",
+     "t": "educación informal, porque es conocimiento libre y espontáneamente adquirido de personas y medios no estructurados.",
+     "j": "Es correcta. El artículo 43 considera educación informal todo conocimiento libre y espontáneamente adquirido, proveniente de personas, medios masivos de comunicación, tradiciones, comportamientos sociales y otros no estructurados, como los videos y la observación del tío."
+    },
+    {
+     "l": "C",
+     "t": "educación formal, porque se relaciona con los contenidos de Tecnología e Informática que el estudiante cursa en 10.°.",
+     "j": "Es incorrecta. Que el tema se relacione con un área del plan de estudios no convierte el aprendizaje en educación formal. La educación formal se imparte en establecimientos aprobados, con niveles y grados; el estudiante aprendió por fuera de ella."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 43 de la Ley 115 de 1994 dice que se considera educación informal todo conocimiento libre y espontáneamente adquirido, proveniente de personas, entidades, medios masivos de comunicación, medios impresos, tradiciones, costumbres, comportamientos sociales y otros no estructurados. El estudiante aprendió de videos y de observar a su tío, sin curso ni programa: es un aprendizaje libre y espontáneo. La educación no formal, en cambio, se ofrece con el objeto de complementar o actualizar conocimientos, aunque no tenga grados. En el aula, la docente puede valorar ese saber previo y conectarlo con el área. En la CNSC, la palabra que decide si es informal es «espontáneamente»: nadie organizó ni ofreció ese aprendizaje.",
+   "fuente": "Ley 115 de 1994, art. 43",
+   "consejo": "Informal: conocimiento libre y espontáneamente adquirido de personas, medios y otras fuentes no estructuradas.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Se considera educación informal todo conocimiento libre y espontáneamente adquirido, proveniente de personas, entidades, medios masivos de comunicación, medios impresos, tradiciones, costumbres, comportamientos sociales y otros no estructurados.",
+     "ubicacion": "Ley 115 de 1994, art. 43"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación no formal es la que se ofrece con el objeto de complementar, actualizar, suplir conocimientos y formar en aspectos académicos o laborales sin sujeción al sistema de niveles y grados establecidos en el artículo 11 de esta Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 36"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q616",
+   "caso": "C490",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Oferta de las instituciones de educación no formal",
+   "enunciado": "Según el artículo 38 de la Ley 115 de 1994, la docente debe responder que el instituto",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "sí puede, porque la ley permite a estas instituciones ofrecer materias conducentes a la validación de niveles y grados.",
+     "j": "Es correcta. El artículo 38 dice que en las instituciones de educación no formal se podrán ofrecer programas de formación laboral en artes y oficios, de formación académica y en materias conducentes a la validación de niveles y grados propios de la educación formal."
+    },
+    {
+     "l": "B",
+     "t": "no puede, porque la validación de niveles y grados solo la ofrecen los establecimientos de la educación formal.",
+     "j": "Es incorrecta. Supone que la validación es exclusiva de la educación formal, pero el artículo 38 dice expresamente que las instituciones de educación no formal pueden ofrecer materias conducentes a la validación de niveles y grados de la educación formal."
+    },
+    {
+     "l": "C",
+     "t": "no puede, porque las instituciones de educación no formal solo ofrecen programas laborales en artes y oficios.",
+     "j": "Es incorrecta. Es una verdad a medias. El artículo 38 sí menciona la formación laboral en artes y oficios, pero también la formación académica y las materias conducentes a la validación de niveles y grados de la educación formal."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 38 de la Ley 115 de 1994 dice que en las instituciones de educación no formal se podrán ofrecer programas de formación laboral en artes y oficios, de formación académica y en materias conducentes a la validación de niveles y grados propios de la educación formal. Agrega que, para la validación, el Gobierno Nacional expedirá la reglamentación respectiva. Por eso el instituto puede ofrecer tanto el programa de mantenimiento de computadores como las materias de validación. La opción C es atractiva porque menciona un tipo de oferta real, pero deja por fuera los otros dos. En la CNSC, cuando la norma enumera varias posibilidades, desconfíe de las opciones con «solo».",
+   "fuente": "Ley 115 de 1994, art. 38",
+   "consejo": "No formal: formación laboral, formación académica y materias para validar niveles y grados de la formal.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "En las instituciones de educación no formal se podrán ofrecer programas de formación laboral en artes y oficios, de formación académica y en materias conducentes a la validación de niveles y grados propios de la educación formal, definidos en la presente Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 38"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q617",
+   "caso": "C491",
+   "familia": "NOR-SERV",
+   "dificultad": 1,
+   "competencia": "Fines del Sistema Nacional de Educación Masiva",
+   "enunciado": "Según el artículo 45 de la Ley 115 de 1994, el Sistema Nacional de Educación Masiva se creó para",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reemplazar la educación formal en las zonas rurales por medio de la radiodifusión, la televisión y la telemática.",
+     "j": "Es incorrecta. El artículo 45 sí menciona la radiodifusión, la televisión y la telemática como medios, pero no dice que el Sistema reemplace la educación formal; uno de sus fines es atender la validación para la educación formal."
+    },
+    {
+     "l": "B",
+     "t": "regular la libertad de prensa de los medios masivos que participan en los procesos de educación permanente.",
+     "j": "Es incorrecta. Mezcla el artículo 44, que fomenta la participación de los medios sin perjuicio de la libertad de prensa, con el 45. Ninguno de los dos crea un sistema para regular la libertad de prensa."
+    },
+    {
+     "l": "C",
+     "t": "satisfacer la demanda de educación continuada, de validación para la educación formal y de difusión artística y cultural.",
+     "j": "Es correcta. El artículo 45 crea el Sistema Nacional de Educación Masiva con el fin de satisfacer la demanda de educación continuada, de validación para la educación formal y de difusión artística y cultural, mediante medios electrónicos de comunicación."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 45 de la Ley 115 de 1994 crea el Sistema Nacional de Educación Masiva con el fin de satisfacer la demanda de educación continuada, de validación para la educación formal y de difusión artística y cultural. El programa se ejecuta con medios electrónicos de comunicación o transmisión de datos, como la radiodifusión, la televisión y la telemática. Los medios son el instrumento; los fines son los tres que nombra la ley. El Sistema no reemplaza la educación formal ni regula la libertad de prensa. Para el área de Tecnología, este artículo es un buen ejemplo de cómo la ley vincula los medios electrónicos con la educación. En la CNSC, separe los fines de una norma de los medios con que se cumplen.",
+   "fuente": "Ley 115 de 1994, art. 45",
+   "consejo": "Educación Masiva: educación continuada, validación para la educación formal y difusión artística y cultural.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Créase el Sistema Nacional de Educación Masiva con el fin de satisfacer la demanda de educación continuada, de validación para la educación formal y de difusión artística y cultural.",
+     "ubicacion": "Ley 115 de 1994, art. 45"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q618",
+   "caso": "C492",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Alcance del fomento estatal a la participación educativa de los medios",
+   "enunciado": "Según el artículo 44 de la Ley 115 de 1994, la propuesta del estudiante es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acertada, porque la ley ordena al Estado ejercer un permanente control para que se ofrezcan programas de calidad.",
+     "j": "Es incorrecta. Traslada al artículo 44 el control del artículo 41, que se refiere a la educación no formal. Para los medios de comunicación, el artículo 44 habla de fomentar su participación, sin perjuicio de la libertad de prensa y de expresión."
+    },
+    {
+     "l": "B",
+     "t": "errada, porque la ley ordena fomentar esa participación sin perjuicio de la libertad de prensa y de expresión.",
+     "j": "Es correcta. El artículo 44 dice que el Gobierno Nacional fomentará la participación de los medios en los procesos de educación permanente y de difusión de la cultura, sin perjuicio de la libertad de prensa y de la libertad de expresión e información."
+    },
+    {
+     "l": "C",
+     "t": "acertada, porque la ley obliga a los medios masivos a transmitir únicamente contenidos con fines educativos.",
+     "j": "Es incorrecta. El artículo 44 no impone esa obligación: habla de fomentar la participación de los medios y de adoptar mecanismos y estímulos para su adecuada utilización, siempre sin perjuicio de la libertad de prensa y de expresión."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 44 de la Ley 115 de 1994 dice que el Gobierno Nacional fomentará la participación de los medios de comunicación e información en los procesos de educación permanente y de difusión de la cultura, sin perjuicio de la libertad de prensa y de la libertad de expresión e información. Fomentar y estimular no es revisar ni aprobar los contenidos antes de su emisión. La opción A es atractiva porque la misma ley sí ordena un permanente control de calidad, pero en el artículo 41 y sobre los programas de educación no formal. En la CNSC, fíjese en el verbo que usa la norma (fomentar, controlar, obligar) y en el sujeto al que se dirige cada artículo.",
+   "fuente": "Ley 115 de 1994, art. 44",
+   "consejo": "Medios de comunicación: el Gobierno fomenta su participación educativa sin perjuicio de la libertad de prensa y de expresión.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "El Gobierno Nacional fomentará la participación de los medios de comunicación e información en los procesos de educación permanente y de difusión de la cultura, de acuerdo con los principios y fines de la educación definidos en la presente Ley, sin perjuicio de la libertad de prensa y de la libertad de expresión e información.",
+     "ubicacion": "Ley 115 de 1994, art. 44"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "El Estado apoyará y fomentará la educación no formal, brindará oportunidades para ingresar a ella y ejercerá un permanente control para que se ofrezcan programas de calidad.",
+     "ubicacion": "Ley 115 de 1994, art. 41"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K107",
+   "ficha": "F54",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 1,
+   "competencia": "Responsable de la evaluación de desempeño",
+   "enunciado": "Según el artículo 32 del Decreto 1278 de 2002, el responsable de la evaluación anual de desempeño de un docente de aula es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el rector o director de la institución en la que el docente ha prestado sus servicios durante el año.",
+     "j": "Es correcta. El artículo 32 dice que el responsable de la evaluación de desempeño es el rector o director de la institución, y el superior jerárquico para el caso de los rectores o directores. Para un docente de aula, evalúa su rector."
+    },
+    {
+     "l": "B",
+     "t": "el consejo directivo de la institución, con la participación de los padres de familia y los estudiantes.",
+     "j": "Es incorrecta. Confunde la responsabilidad con la participación. El artículo 29 dice que en la evaluación participan distintos actores, pero el artículo 32 asigna la responsabilidad al rector o director, no al consejo directivo."
+    },
+    {
+     "l": "C",
+     "t": "el superior jerárquico del rector en la secretaría de educación de la entidad territorial certificada.",
+     "j": "Es incorrecta. El artículo 32 menciona al superior jerárquico, pero como responsable de evaluar a los rectores o directores. Para los docentes de aula, el responsable es el rector o director de la institución."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 32 del Decreto 1278 de 2002 define la evaluación de desempeño como la ponderación del grado de cumplimiento de las funciones y responsabilidades del cargo y del logro de los resultados. Dice que se realiza al terminar cada año escolar y que el responsable es el rector o director de la institución, y el superior jerárquico para el caso de los rectores o directores. Por eso a un docente de aula lo evalúa su rector. La opción B confunde quién es responsable con quiénes participan, porque el principio de participación del artículo 29 suma otros actores. En la CNSC, identifique primero a quién se evalúa (docente o directivo) para saber quién es el responsable.",
+   "fuente": "Decreto 1278 de 2002, art. 32",
+   "consejo": "Evaluación de desempeño: responsable el rector o director; para los rectores, el superior jerárquico.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Será realizada al terminar cada año escolar a los docentes o directivos que hayan servido en el establecimiento por un término superior a tres (3) meses durante el respectivo año académico. El responsable es el rector o director de la institución y el superior jerárquico para el caso de los rectores o directores.",
+     "ubicacion": "Decreto 1278 de 2002, art. 32"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K108",
+   "ficha": "F54",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 2,
+   "competencia": "Término mínimo de servicio para la evaluación de desempeño",
+   "enunciado": "Una docente en propiedad llegó trasladada a una institución de Yopal y, al terminar el año escolar, lleva dos meses y medio sirviendo allí. Según el artículo 32 del Decreto 1278 de 2002, en ese establecimiento ella",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "sí es evaluada, porque el término mínimo de servicio solo se exige a los docentes que están en período de prueba.",
+     "j": "Es incorrecta. Confunde la evaluación de desempeño con la de período de prueba. Es cierto que el artículo 31 fija un término para el período de prueba, pero el artículo 32 también fija uno para la evaluación de desempeño: más de tres meses."
+    },
+    {
+     "l": "B",
+     "t": "no es evaluada, porque no ha servido en el establecimiento por un término superior a tres meses durante el año.",
+     "j": "Es correcta. El artículo 32 dice que la evaluación de desempeño se realiza al terminar cada año escolar a los docentes o directivos que hayan servido en el establecimiento por un término superior a tres meses durante el respectivo año académico."
+    },
+    {
+     "l": "C",
+     "t": "sí es evaluada, porque el término de tres meses de servicio solo se exige a los directivos docentes del establecimiento.",
+     "j": "Es incorrecta. El artículo 32 no distingue entre docentes y directivos para el término de servicio: la evaluación se aplica a los docentes o directivos que hayan servido en el establecimiento por un término superior a tres meses."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 32 del Decreto 1278 de 2002 dice que la evaluación de desempeño será realizada al terminar cada año escolar a los docentes o directivos que hayan servido en el establecimiento por un término superior a tres meses durante el respectivo año académico. La docente lleva dos meses y medio en la institución, así que no cumple ese término en ese establecimiento. No hay que confundir este término con el del período de prueba del artículo 31, que exige al menos cuatro meses en el cargo durante el año. En la CNSC, asocie cada evaluación con su término: período de prueba, no menos de cuatro meses; desempeño, más de tres meses en el establecimiento.",
+   "fuente": "Decreto 1278 de 2002, art. 32",
+   "consejo": "Evaluación de desempeño: se aplica a quien haya servido más de tres meses en el establecimiento durante el año.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Será realizada al terminar cada año escolar a los docentes o directivos que hayan servido en el establecimiento por un término superior a tres (3) meses durante el respectivo año académico. El responsable es el rector o director de la institución y el superior jerárquico para el caso de los rectores o directores.",
+     "ubicacion": "Decreto 1278 de 2002, art. 32"
+    },
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "siempre y cuando hayan estado sirviendo el cargo por un período no menor a los cuatro (4) meses durante el respectivo año",
+     "ubicacion": "Decreto 1278 de 2002, art. 31"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q619",
+   "caso": "C493",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 3,
+   "competencia": "Verificar un título profesional en las listas de requisitos de varios cargos",
+   "enunciado": "Según las listas de títulos profesionales de la Resolución 3842 de 2022, el profesional en Teología",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cumple solo para filosofía, porque en ética y valores la teología figura únicamente como licenciatura.",
+     "j": "Es incorrecta. Es la afirmación del amigo. En ética y valores la teología figura como licenciatura, pero también aparece en la lista de títulos profesionales del cargo, junto a Filosofía, Ciencias religiosas y Estudios religiosos."
+    },
+    {
+     "l": "B",
+     "t": "cumple para ética y valores y para filosofía, porque la teología figura entre los títulos profesionales de ambos.",
+     "j": "Es correcta. La lista de títulos profesionales del cargo de ética y valores humanos incluye Filosofía, Teología, Ciencias religiosas y Estudios religiosos, y la del cargo de filosofía incluye Filosofía, Teología y Estudios en Filosofía."
+    },
+    {
+     "l": "C",
+     "t": "cumple solo para ética y valores, porque en filosofía la teología figura únicamente como licenciatura.",
+     "j": "Es incorrecta. Invierte el error del amigo. En el cargo de filosofía la teología aparece como licenciatura, pero también en la lista de títulos profesionales, en el segundo lugar, después de Filosofía."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Resolución 3842 de 2022 fija para cada cargo docente una lista de licenciaturas y otra de títulos profesionales. En el cargo de educación ética y valores humanos, la lista de títulos profesionales es Filosofía, Teología, Ciencias religiosas y Estudios religiosos. En el cargo de filosofía, la lista es Filosofía, Teología y Estudios en Filosofía. En los dos cargos la teología aparece además como licenciatura, y eso es lo que confunde al amigo. Por eso el profesional en Teología cumple el requisito de título para ambos cargos. En la CNSC, cuando una opción dice que algo figura «únicamente» en una lista, revise la otra lista del mismo cargo antes de aceptarlo.",
+   "fuente": "Resolución 3842 de 2022, nums. 2.1.4.17 y 2.1.4.19",
+   "consejo": "Teología: figura como título profesional en ética y valores humanos y en filosofía.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Filosofía. Teología. Ciencias religiosas. Estudios religiosos.",
+     "ubicacion": "Resolución 3842 de 2022, num. 2.1.4.17"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "1. Filosofía (solo, con otra opción o con énfasis). 2. Teología. 3. Estudios en Filosofía.",
+     "ubicacion": "Resolución 3842 de 2022, num. 2.1.4.19"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q620",
+   "caso": "C494",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 2,
+   "competencia": "Requisito de título profesional para el cargo de educación artística – música",
+   "enunciado": "Según la lista de títulos profesionales del cargo de educación artística – música de la Resolución 3842 de 2022, ella",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "no cumple, porque la lista del cargo solo admite programas profesionales cuyo nombre incluye la música.",
+     "j": "Es incorrecta. Es la advertencia de la compañera. La lista de títulos profesionales del numeral 2.1.4.15 incluye programas como Bellas artes y Medios audiovisuales, cuyos nombres no incluyen la palabra música."
+    },
+    {
+     "l": "B",
+     "t": "cumple solo si también acredita una licenciatura en educación musical, porque su título es de comunicación.",
+     "j": "Es incorrecta. Inventa un requisito adicional. La resolución presenta las licenciaturas y los títulos profesionales como listas distintas; Medios audiovisuales figura en la de títulos profesionales, sin exigir además una licenciatura."
+    },
+    {
+     "l": "C",
+     "t": "cumple, porque Medios audiovisuales figura en la lista de títulos profesionales del cargo de artística – música.",
+     "j": "Es correcta. La lista de títulos profesionales del cargo de docente en educación artística – música incluye, entre otros, Interpretación musical, Dirección de banda, Música instrumental y Medios audiovisuales."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El numeral 2.1.4.15 de la Resolución 3842 de 2022 fija los títulos para el cargo de docente en educación artística – música. Además de las licenciaturas, incluye una lista de títulos profesionales: Música, Bellas artes, Artes musicales, Estudios musicales, Formación musical, Interpretación musical, Dirección de banda, Música instrumental, Medios audiovisuales y Maestro de música. Por eso la profesional en Medios audiovisuales cumple el requisito de título, aunque su programa no lleve la palabra música. La compañera razona por el nombre del área, no por la lista. En la CNSC, los requisitos de título se verifican contra la lista literal del manual de funciones, no contra lo que parece lógico por el nombre del cargo.",
+   "fuente": "Resolución 3842 de 2022, num. 2.1.4.15",
+   "consejo": "Educación artística – música: Medios audiovisuales figura entre los títulos profesionales admitidos.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Interpretación musical. Dirección de banda. Música instrumental. . Medios audiovisuales.",
+     "ubicacion": "Resolución 3842 de 2022, num. 2.1.4.15"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q621",
+   "caso": "C495",
+   "familia": "LC-LIT",
+   "dificultad": 1,
+   "competencia": "Localizar un dato literal en una lista de requisitos",
+   "enunciado": "De los tres títulos que presenta el tutor, el que aparece en la lista de títulos profesionales del cargo es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "Nutrición y dietética, que la resolución enumera entre los títulos profesionales del cargo de educación física.",
+     "j": "Es incorrecta. Aunque la nutrición se relaciona con la actividad física, el programa de Nutrición y dietética no aparece en la lista del numeral 2.1.4.16. Elegirlo es razonar por afinidad con el tema y no por lo que dice el texto."
+    },
+    {
+     "l": "B",
+     "t": "Fisioterapia, que la resolución enumera entre los títulos profesionales del cargo de educación física y deporte.",
+     "j": "Es incorrecta. La fisioterapia trabaja con el movimiento del cuerpo y por eso parece relacionada, pero no figura en la lista del numeral 2.1.4.16. Se trata de localizar un dato literal, no de deducirlo por cercanía con el área."
+    },
+    {
+     "l": "C",
+     "t": "Entrenamiento deportivo o administración deportiva, que la resolución enumera entre los títulos del cargo.",
+     "j": "Es correcta. La lista de títulos profesionales del cargo de educación física, recreación y deporte termina con «Entrenamiento deportivo o administración deportiva», después de Deportología y Educación Física."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La pregunta evalúa la lectura literal: localizar un dato explícito en el texto. La lista de títulos profesionales del numeral 2.1.4.16 de la Resolución 3842 de 2022 incluye Actividad física y deporte, Ciencias del deporte, Cultura física y deporte, Deporte, Deportología, Educación Física y Entrenamiento deportivo o administración deportiva. Ni Nutrición y dietética ni Fisioterapia aparecen en ella, aunque ambas se relacionen con la salud y el movimiento. Los distractores apelan a la afinidad con el tema, que es un error típico de lectura. En la CNSC, cuando la pregunta pide lo que «aparece» en un texto, responda solo con lo que está escrito, no con lo que parece razonable.",
+   "fuente": "Resolución 3842 de 2022, num. 2.1.4.16",
+   "consejo": "Lectura literal: responder con lo que el texto dice, no con lo que parece afín al tema.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "6. Educación Física. 7. Entrenamiento deportivo o administración deportiva.",
+     "ubicacion": "Resolución 3842 de 2022, num. 2.1.4.16"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q622",
+   "caso": "C496",
+   "familia": "LC-LIT",
+   "dificultad": 2,
+   "competencia": "Interpretar el sentido de un paréntesis en un texto normativo",
+   "enunciado": "De acuerdo con el sentido del primer paréntesis de esa línea, el administrador público",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cumple, porque el paréntesis enumera tres variantes del programa y una de ellas es la administración pública.",
+     "j": "Es correcta. El primer paréntesis especifica las variantes del programa de Administración que se admiten: de negocios, pública o financiera. La conjunción «o» indica que cualquiera de las tres sirve, así que la administración pública está incluida."
+    },
+    {
+     "l": "B",
+     "t": "no cumple, porque el paréntesis solo admite la administración de negocios y las otras son énfasis adicionales.",
+     "j": "Es incorrecta. Es la lectura del conocido. El paréntesis pone las tres variantes en el mismo nivel, unidas por «o»; no dice que la pública o la financiera sean énfasis que se deban sumar a la administración de negocios."
+    },
+    {
+     "l": "C",
+     "t": "cumple solo si acredita un énfasis en economía, porque el segundo paréntesis exige que el título tenga un énfasis.",
+     "j": "Es incorrecta. Lee mal el segundo paréntesis. «Solo, con otra opción o con énfasis» indica que el título sirve solo o combinado; no exige un énfasis, y menos uno en economía, que el texto no menciona."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La pregunta evalúa la comprensión literal de la estructura de un texto. En la línea «Administración (de negocios, pública o financiera) (solo, con otra opción o con énfasis)», el primer paréntesis enumera las variantes admitidas del programa, unidas por la conjunción «o»: de negocios, pública o financiera. El segundo paréntesis indica que el título sirve solo, con otra opción o con énfasis; no exige un énfasis. Por eso el administrador público cumple el requisito de título. El conocido lee las variantes como requisitos adicionales. En la CNSC, en las preguntas de lectura de listas normativas, fíjese en los conectores («o», «y», «y/o») y en qué palabra modifica cada paréntesis.",
+   "fuente": "Resolución 3842 de 2022, num. 2.1.4.18",
+   "consejo": "Lectura literal: «Administración (de negocios, pública o financiera)» admite cualquiera de las tres variantes.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Administración (de negocios, pública o financiera) (solo, con otra opción o con énfasis).",
+     "ubicacion": "Resolución 3842 de 2022, num. 2.1.4.18"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q623",
+   "caso": "C497",
+   "familia": "DIS-CTS",
+   "dificultad": 3,
+   "competencia": "Explicar el impacto ambiental de fuentes de energía y proponer alternativas",
+   "enunciado": "De los siguientes desempeños de la Guía 30 para 8.° y 9.°, el que corresponde mejor a la actividad es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "«Utilizo responsable y eficientemente fuentes de energía y recursos naturales».",
+     "j": "Es incorrecta. Es un desempeño real de 8.° y 9.°, del componente de Apropiación y uso, y se relaciona con la energía. Pero describe el uso que el estudiante hace de la energía, no explicar con ejemplos el impacto ambiental de varias fuentes y proponer una alternativa."
+    },
+    {
+     "l": "B",
+     "t": "«Explico con ejemplos, el impacto que producen en el medio ambiente algunos tipos y fuentes de energía y propongo alternativas».",
+     "j": "Es correcta. La actividad tiene dos partes: explicar con ejemplos los efectos ambientales de la planta diésel y de otras fuentes, y proponer una alternativa para la sede. El desempeño de Tecnología y sociedad para 8.° y 9.° contiene exactamente esas dos acciones."
+    },
+    {
+     "l": "C",
+     "t": "«Analizo el costo ambiental de la sobreexplotación de los recursos naturales (agotamiento de las fuentes de agua potable y problema de las basuras)».",
+     "j": "Es incorrecta. Es un desempeño real del mismo componente y grupo de grados, y también trata de impactos ambientales. Pero se refiere a la sobreexplotación de recursos como el agua potable y a las basuras, no a los tipos y fuentes de energía."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 30 incluye, para 8.° y 9.° en Tecnología y sociedad, el desempeño «Explico con ejemplos, el impacto que producen en el medio ambiente algunos tipos y fuentes de energía y propongo alternativas». La actividad cumple las dos condiciones: los estudiantes explican con ejemplos los efectos de la planta diésel y de otras fuentes, y proponen una alternativa para la sede. El desempeño sobre la sobreexplotación de los recursos naturales es del mismo componente, pero trata del agua y las basuras. El de usar responsablemente la energía pertenece a Apropiación y uso y describe una conducta, no un análisis. En la CNSC, identifique primero el objeto de la actividad (aquí, las fuentes de energía) y luego la acción que piden (explicar y proponer).",
+   "fuente": "Guía 30 MEN (2008), Octavo a Noveno, Tecnología y sociedad, p. 23",
+   "consejo": "Tecnología y sociedad (8.°-9.°): explicar con ejemplos el impacto ambiental de las fuentes de energía y proponer alternativas.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Explico con ejemplos, el impacto que producen en el medio ambiente algunos tipos y fuentes de energía y propongo alternativas.",
+     "ubicacion": "Guía 30 MEN (2008), Octavo a Noveno, Tecnología y sociedad, p. 23"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Analizo el costo ambiental de la sobreexplotación de los recursos naturales (agotamiento de las fuentes de agua potable y problema de las basuras).",
+     "ubicacion": "Guía 30 MEN (2008), Octavo a Noveno, Tecnología y sociedad, p. 23"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Utilizo responsable y eficientemente fuentes de energía y recursos naturales.",
+     "ubicacion": "Guía 30 MEN (2008), Octavo a Noveno, Apropiación y uso de la tecnología, p. 22"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q624",
+   "caso": "C498",
+   "familia": "DIS-CTS",
+   "dificultad": 2,
+   "competencia": "Discutir el impacto de los desarrollos tecnológicos, incluida la biotecnología",
+   "enunciado": "De los siguientes desempeños de la Guía 30 para 10.° y 11.° en Tecnología y sociedad, el que corresponde al debate es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "«Participo en discusiones relacionadas con las aplicaciones e innovaciones tecnológicas sobre la salud; tomo postura y argumento mis intervenciones».",
+     "j": "Es incorrecta. Es un desempeño real del mismo componente y grupo de grados, y también se desarrolla mediante discusiones. Pero su objeto son las aplicaciones tecnológicas sobre la salud, y el debate del caso trata de la biotecnología en la agricultura."
+    },
+    {
+     "l": "B",
+     "t": "«Evalúo los procesos productivos de diversos artefactos y sistemas tecnológicos, teniendo en cuenta sus efectos sobre el medio ambiente y las comunidades implicadas».",
+     "j": "Es incorrecta. Es un desempeño real del mismo componente y se acerca al caso por los efectos en las comunidades. Pero pide evaluar procesos productivos de artefactos y sistemas, mientras que el caso es un debate sobre el impacto de un desarrollo biotecnológico."
+    },
+    {
+     "l": "C",
+     "t": "«Discuto sobre el impacto de los desarrollos tecnológicos, incluida la biotecnología en la medicina, la agricultura y la industria».",
+     "j": "Es correcta. El caso es una discusión sobre el impacto de un desarrollo tecnológico, las semillas obtenidas con biotecnología, en la agricultura de la región. El desempeño nombra de manera expresa la biotecnología y la agricultura."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La Guía 30 incluye, para 10.° y 11.° en Tecnología y sociedad, el desempeño «Discuto sobre el impacto de los desarrollos tecnológicos, incluida la biotecnología en la medicina, la agricultura y la industria». El debate sobre semillas obtenidas con biotecnología en los cultivos de arroz de Casanare es exactamente eso: una discusión sobre el impacto de un desarrollo biotecnológico en la agricultura. El desempeño de participar en discusiones sobre la salud usa la misma forma de trabajo, pero con otro objeto. El de evaluar procesos productivos es cercano, pero no es un debate sobre el impacto de un desarrollo. En la CNSC, cuando dos desempeños comparten el verbo, decida por el objeto que nombra cada uno.",
+   "fuente": "Guía 30 MEN (2008), Décimo a Undécimo, Tecnología y sociedad, p. 25",
+   "consejo": "Tecnología y sociedad (10.°-11.°): discutir el impacto de los desarrollos tecnológicos, incluida la biotecnología en la agricultura.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Discuto sobre el impacto de los desarrollos tecnológicos, incluida la biotecnología en la medicina, la agricultura y la industria.",
+     "ubicacion": "Guía 30 MEN (2008), Décimo a Undécimo, Tecnología y sociedad, p. 25"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Participo en discusiones relacionadas con las aplicaciones e innovaciones tecnológicas sobre la salud; tomo postura y argumento mis intervenciones.",
+     "ubicacion": "Guía 30 MEN (2008), Décimo a Undécimo, Tecnología y sociedad, p. 25"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q625",
+   "caso": "C499",
+   "familia": "DIS-SIST",
+   "dificultad": 3,
+   "competencia": "Ubicar el desempeño sobre la realimentación según el grupo de grados",
+   "enunciado": "De los siguientes desempeños de la Guía 30, el que debe registrar la docente para 11.° es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el que pide describir el rol de la realimentación en el funcionamiento automático de algunos sistemas tecnológicos.",
+     "j": "Es incorrecta. Es un desempeño real sobre la realimentación, pero corresponde al grupo de 6.° y 7.°. Para 11.°, la Guía 30 plantea un nivel mayor: analizar los sistemas de control basados en la realimentación y explicar su funcionamiento y efecto."
+    },
+    {
+     "l": "B",
+     "t": "el que pide identificar, entre los artefactos del entorno, aquellos que contienen sistemas de control con realimentación.",
+     "j": "Es incorrecta. Es un desempeño real, pero corresponde al grupo de 8.° y 9.° y se limita a identificar artefactos que tienen control con realimentación. La actividad va más allá: analiza el control del flotador y explica su funcionamiento y su efecto."
+    },
+    {
+     "l": "C",
+     "t": "el que pide analizar los sistemas de control basados en la realimentación y explicar su funcionamiento y efecto.",
+     "j": "Es correcta. Es el desempeño de 10.° y 11.° en Naturaleza y evolución de la tecnología. La actividad pide analizar el control del flotador y explicar su funcionamiento y su efecto sobre el llenado, que son las acciones exactas del desempeño."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La Guía 30 trabaja la realimentación en tres grupos de grados, con complejidad creciente. En 6.° y 7.°, el estudiante describe el rol de la realimentación en el funcionamiento automático de algunos sistemas; en 8.° y 9.°, identifica artefactos que contienen sistemas de control con realimentación; en 10.° y 11.°, analiza los sistemas de control basados en la realimentación de artefactos y procesos, y explica su funcionamiento y efecto. El caso tiene dos condiciones: es un grupo de 11.° y la actividad pide analizar y explicar el funcionamiento y el efecto del flotador. Las tres opciones tratan el mismo concepto, así que decide el grado y el verbo. En la CNSC, ubique siempre el grupo de grados antes de elegir el desempeño.",
+   "fuente": "Guía 30 MEN (2008), Décimo a Undécimo, Naturaleza y evolución de la tecnología, p. 24",
+   "consejo": "Realimentación: describir (6.°-7.°), identificar artefactos (8.°-9.°), analizar y explicar funcionamiento y efecto (10.°-11.°).",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Analizo los sistemas de control basados en la realimentación de artefactos y procesos, y explico su funcionamiento y efecto.",
+     "ubicacion": "Guía 30 MEN (2008), Décimo a Undécimo, Naturaleza y evolución de la tecnología, p. 24"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Identifico artefactos que contienen sistemas de control con realimentación.",
+     "ubicacion": "Guía 30 MEN (2008), Octavo a Noveno, Naturaleza y evolución de la tecnología, p. 22"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Describo el rol de la realimentación en el funcionamiento automático de algunos sistemas.",
+     "ubicacion": "Guía 30 MEN (2008), Sexto a Séptimo, Naturaleza y evolución de la tecnología, p. 20"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q626",
+   "caso": "C500",
+   "familia": "DIS-COMP",
+   "dificultad": 3,
+   "competencia": "Ubicar en el componente y el desempeño el análisis de la transferencia tecnológica",
+   "enunciado": "De los siguientes desempeños de la Guía 30 para 10.° y 11.°, el que corresponde mejor a la actividad es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "«Identifico cuál es el problema o necesidad que originó el desarrollo de una tecnología, artefacto o sistema tecnológico».",
+     "j": "Es incorrecta. Es un desempeño real de 10.° y 11.°, en Solución de problemas con tecnología. Se refiere al origen de una tecnología, la necesidad que la hizo surgir; la actividad, en cambio, analiza por qué una tecnología traída de otra región funcionó en unas comunidades y en otras no."
+    },
+    {
+     "l": "B",
+     "t": "«Identifico y analizo ejemplos exitosos y no exitosos de la transferencia tecnológica en la solución de problemas y necesidades».",
+     "j": "Es correcta. Es el desempeño de 10.° y 11.° en Naturaleza y evolución de la tecnología. Los biodigestores diseñados en otra región y llevados a Casanare son un caso de transferencia tecnológica, y la actividad compara los ejemplos exitosos con los no exitosos."
+    },
+    {
+     "l": "C",
+     "t": "«Evalúo los procesos productivos de diversos artefactos y sistemas tecnológicos, teniendo en cuenta sus efectos sobre el medio ambiente y las comunidades implicadas».",
+     "j": "Es incorrecta. Es un desempeño real de 10.° y 11.°, en Tecnología y sociedad, y menciona a las comunidades. Pero pide evaluar procesos productivos y sus efectos; la actividad no evalúa cómo se producen los biodigestores, sino por qué su adopción tuvo éxito o fracasó."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 30 incluye, para 10.° y 11.° en Naturaleza y evolución de la tecnología, el desempeño «Identifico y analizo ejemplos exitosos y no exitosos de la transferencia tecnológica en la solución de problemas y necesidades». El caso tiene dos rasgos que lo activan: los biodigestores se diseñaron en otra región y se llevaron a Casanare, es decir, hubo transferencia tecnológica, y los estudiantes comparan las fincas donde funcionaron con aquellas donde fracasaron. Los otros desempeños existen en el mismo grupo de grados, pero tratan del origen de una tecnología o de la evaluación de procesos productivos. En la CNSC, cuando un caso compara éxitos y fracasos de una misma tecnología en distintos contextos, piense en la transferencia tecnológica.",
+   "fuente": "Guía 30 MEN (2008), Décimo a Undécimo, Naturaleza y evolución de la tecnología, p. 24",
+   "consejo": "Naturaleza y evolución (10.°-11.°): analizar ejemplos exitosos y no exitosos de la transferencia tecnológica.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Identifico y analizo ejemplos exitosos y no exitosos de la transferencia tecnológica en la solución de problemas y necesidades.",
+     "ubicacion": "Guía 30 MEN (2008), Décimo a Undécimo, Naturaleza y evolución de la tecnología, p. 24"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Identifico cuál es el problema o necesidad que originó el desarrollo de una tecnología, artefacto o sistema tecnológico.",
+     "ubicacion": "Guía 30 MEN (2008), Décimo a Undécimo, Solución de problemas con tecnología, p. 25"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q627",
+   "caso": "C501",
+   "familia": "PSI-INIC",
+   "dificultad": 3,
+   "competencia": "Iniciativa: anticiparse con propuestas dentro de los canales institucionales",
+   "enunciado": "La actuación de la docente que mejor demuestra la competencia de iniciativa es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "esperar a que la secretaría de educación anuncie un programa de alfabetización digital y ofrecerse para apoyarlo en la sala.",
+     "j": "Es incorrecta. Mostrar disposición para apoyar es positivo, pero esperar a que otro anuncie el programa es lo contrario de la iniciativa. Sería adecuada si el programa ya existiera; en el caso nadie lo ha propuesto y la necesidad ya está identificada."
+    },
+    {
+     "l": "B",
+     "t": "presentar al rector una propuesta para abrir la sala en las tardes a los padres, con horario, responsables y monitores de 10.°.",
+     "j": "Es correcta. La docente se anticipa a una necesidad que identificó, sin que se lo pidan, y la convierte en una propuesta concreta y organizada que presenta por el canal institucional. Además involucra a los estudiantes como monitores, lo que le da sentido pedagógico."
+    },
+    {
+     "l": "C",
+     "t": "abrir la sala la semana siguiente para los padres, invitándolos por el grupo de mensajería, sin consultar a las directivas.",
+     "j": "Es incorrecta. Tiene la parte proactiva de la iniciativa, pero la ejecuta por fuera de los procesos institucionales: usar la sala en otro horario y recibir a personas externas requiere la autorización del rector. La iniciativa no reemplaza el debido proceso."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Resolución 3842 de 2022 incluye la iniciativa entre las competencias comportamentales del docente, junto al liderazgo, la comunicación, el trabajo en equipo, la negociación, el compromiso social e institucional y la orientación al logro. Demostrar iniciativa es anticiparse: identificar una necesidad y proponer una acción sin esperar a que la asignen. En el caso, la necesidad existe (padres sin habilidades digitales) y el recurso también (la sala libre en las tardes). La opción A espera que otro actúe. La opción C es proactiva, pero se salta la autorización de las directivas. En la CNSC, la respuesta correcta en competencias comportamentales suele combinar la acción propia con el respeto por los canales institucionales.",
+   "fuente": "Res. 3842 de 2022 (competencia comportamental: iniciativa).",
+   "consejo": "Iniciativa: anticiparse con una propuesta concreta y presentarla por el canal institucional.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales; trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; y orientación al logro.",
+     "ubicacion": "Resolución 3842 de 2022, competencias comportamentales"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q628",
+   "caso": "C502",
+   "familia": "CB-ETICA",
+   "dificultad": 2,
+   "competencia": "Ética profesional: imparcialidad en la evaluación",
+   "enunciado": "La actuación de la docente más coherente con la ética profesional es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "aceptar la tableta y aclarar al padre que el regalo no influirá en la nota de la recuperación de su hijo.",
+     "j": "Es incorrecta. La aclaración no elimina el problema: aceptar un regalo de quien tiene una evaluación pendiente con ella compromete la imparcialidad, o al menos su apariencia, frente al estudiante, a sus compañeros y a la institución."
+    },
+    {
+     "l": "B",
+     "t": "aceptar la tableta para la sala de informática, de modo que el regalo beneficie a todos los estudiantes del grado.",
+     "j": "Es incorrecta. Destinarla a la sala parece un uso desinteresado, pero el regalo sigue llegando de un padre con una evaluación pendiente y dirigido a ella. Una donación a la institución tendría que hacerse por los canales formales y sin relación con una nota."
+    },
+    {
+     "l": "C",
+     "t": "agradecer y no recibir la tableta, explicando que la recuperación se evaluará con los mismos criterios para todos.",
+     "j": "Es correcta. La docente reconoce el gesto sin aceptar el regalo y protege la imparcialidad de la evaluación pendiente. Explicar que la recuperación se valorará con los mismos criterios para todos deja claro que la nota depende solo de los desempeños del estudiante."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La ética profesional del docente exige que la evaluación dependa solo de los desempeños de los estudiantes, con los mismos criterios para todos. Un regalo de un padre cuyo hijo tiene una evaluación pendiente crea un conflicto de interés, aunque la intención sea de agradecimiento y aunque la docente esté segura de que no cambiará la nota. Por eso lo correcto es agradecer el gesto, no recibir el regalo y explicar con respeto cómo se evaluará la recuperación. La opción B es atractiva porque parece desinteresada, pero el regalo sigue ligado a una nota pendiente. En la CNSC, las opciones éticas correctas protegen la transparencia del proceso y tratan con respeto a la familia.",
+   "fuente": "Anexo Técnico 2026, numeral 2.1 (competencias blandas: ética).",
+   "consejo": "Ética: no aceptar regalos ligados a una evaluación pendiente; los criterios son iguales para todos.",
+   "citas": []
+  }
+ ]
+}
