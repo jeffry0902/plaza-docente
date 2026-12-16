@@ -1,0 +1,939 @@
+{
+ "id": "2026-12-16",
+ "fecha": "2026-12-16",
+ "casos": [
+  {
+   "id": "C575",
+   "titulo": "Dormido en la clase de las siete",
+   "texto": "Kevin, de 12 años, cursa 6.° en una institución oficial de Yopal. Desde hace un mes llega con las manos manchadas de grasa y se duerme en la clase de Tecnología de las siete de la mañana. Le cuenta a la docente que trabaja todas las noches, hasta la madrugada, lavando piezas en un taller de motos para ayudar con los gastos de la casa."
+  },
+  {
+   "id": "C576",
+   "titulo": "El cartel del computador roto",
+   "texto": "En la revisión del manual de convivencia de una institución oficial de Yopal, un docente propone esta medida: el estudiante que dañe un computador de la sala de informática deberá permanecer durante el descanso en el patio con un cartel que diga «Yo dañé un computador», para que sirva de ejemplo a los demás. Algunos padres apoyan la idea porque los equipos son costosos."
+  },
+  {
+   "id": "C577",
+   "titulo": "El que siempre sabe la respuesta",
+   "texto": "Samuel, de 9.°, tiene capacidades sobresalientes en programación y suele terminar primero los retos de la clase de Tecnología. Desde hace semanas, un grupo de compañeros lo llama con apodos, le esconde el portátil y se burla cada vez que participa. El comité de convivencia revisa el reglamento y descubre que no contempla nada para esta clase de comportamientos. Un docente opina que la norma de infancia solo protege a quienes tienen dificultades de aprendizaje."
+  },
+  {
+   "id": "C578",
+   "titulo": "Ventas en la esquina",
+   "texto": "Varios docentes de una institución oficial de Yopal han visto que, a la salida de la jornada, un adulto vende sustancias psicoactivas a estudiantes en la esquina del colegio. Además, el docente de Tecnología encontró en la sala de informática un empaque de esas sustancias. En la reunión de profesores se discute qué le corresponde hacer a la institución."
+  },
+  {
+   "id": "C579",
+   "titulo": "Un plan de área hecho de temas",
+   "texto": "Al revisar los planes de área de una institución oficial de Yopal, la coordinadora encuentra que el de Tecnología e Informática es una lista de temas por grado: «partes del computador», «procesador de texto», «circuitos», «Scratch». No indica qué se busca lograr en cada grado, cómo se trabajará, cuánto tiempo se dedicará a cada parte ni cómo se evaluará."
+  },
+  {
+   "id": "C580",
+   "titulo": "Resultados bajos en la sede rural",
+   "texto": "Una institución oficial con sede rural en Yopal obtiene resultados deficientes en la evaluación externa. El análisis de la secretaría muestra que la sede no tiene conectividad, que durante buena parte del año faltaron docentes por demoras en los nombramientos y que la vía estuvo cerrada varios meses por las lluvias. No se encontraron fallas de los directivos ni de los docentes en el cumplimiento de sus funciones."
+  },
+  {
+   "id": "C581",
+   "titulo": "El segundo examen",
+   "texto": "En un ejercicio de estudio sobre la Ley 115 de 1994, un grupo de aspirantes analiza este supuesto: un educador presenta el examen periódico de idoneidad académica de que trata el artículo 81 y no obtiene el puntaje requerido. Presenta un segundo examen dentro del año siguiente y tampoco obtiene el puntaje exigido."
+  },
+  {
+   "id": "C582",
+   "titulo": "La evaluación del coordinador",
+   "texto": "Un coordinador de una institución oficial de Yopal obtiene una evaluación negativa de la secretaría de educación en aspectos administrativos: retrasos en la organización de horarios y en el manejo de los registros. La evaluación aclara que no hay faltas de carácter ético ni causales de mala conducta. El coordinador pregunta qué sigue según la Ley 115 de 1994."
+  },
+  {
+   "id": "C583",
+   "titulo": "La comisión sin fecha de regreso",
+   "texto": "En una sede rural de Yopal quedó vacante el cargo de docente de Tecnología y no ha llegado reemplazo. El rector propone a la secretaría que el docente de Tecnología de la sede urbana vaya a la sede rural «en comisión de servicios» todo el año, sin fecha de terminación, hasta que se provea la vacante por concurso."
+  },
+  {
+   "id": "C584",
+   "titulo": "La maestría pagada",
+   "texto": "La secretaría de educación de Yopal concedió a Diana, docente de Tecnología, una comisión de estudios remunerada de un año para cursar una maestría en educación. Al regresar, Diana recibe una oferta para trasladarse a otra entidad territorial certificada y pregunta si hay alguna condición derivada de su comisión."
+  },
+  {
+   "id": "C585",
+   "titulo": "Dos años en la secretaría",
+   "texto": "Jorge, docente de Tecnología inscrito en el Escalafón Docente, fue designado en un cargo de libre nombramiento y remoción en la alcaldía de Yopal y la entidad le concedió comisión para ejercerlo. Después de dos años en la comisión, solicita que ese tiempo se le cuente para su próxima evaluación de ascenso en el escalafón."
+  },
+  {
+   "id": "C586",
+   "titulo": "Tres días por calamidad",
+   "texto": "Mónica, docente de Tecnología de una institución oficial de Yopal, debe viajar por una calamidad familiar justificada y necesita ausentarse tres días hábiles consecutivos. Le comenta la situación de palabra a la coordinadora en el pasillo. Por su parte, el rector piensa pedir a la secretaría un nombramiento provisional para que alguien dicte sus clases durante esos días."
+  },
+  {
+   "id": "C587",
+   "titulo": "Dos publicaciones de la misma semana",
+   "texto": "En 10.°, la docente de Tecnología trabaja lectura crítica de medios digitales con dos publicaciones de un portal de noticias de Yopal. En la primera, el portal difunde la foto de una niña de 6 años que se extravió en el parque principal, con un número de la Policía para ubicar a sus padres. En la segunda, publica el nombre, el colegio y la foto de un adolescente de 15 años que presenció un robo, junto con una entrevista que le hicieron sin autorización de sus padres."
+  },
+  {
+   "id": "C588",
+   "titulo": "La noticia de la agresión",
+   "texto": "Durante un proyecto de ciudadanía digital en 9.°, los estudiantes de Tecnología encuentran una noticia de un medio regional sobre un adolescente de 14 años que fue víctima de un atraco en Yopal. La nota incluye su nombre completo, el barrio donde vive y el nombre de su colegio. Un estudiante opina que el medio puede publicarlo porque tiene autonomía periodística."
+  },
+  {
+   "id": "C589",
+   "titulo": "El gesto durante la exposición",
+   "texto": "En 8.°, mientras Valeria expone su proyecto de Tecnología, un compañero le hace desde el fondo del salón un gesto obsceno para ridiculizarla, y varios se ríen. Valeria se siente humillada y no termina la exposición. La docente verifica que es la primera vez que ocurre algo así entre ellos, que no hay antecedentes y que no hubo ningún contacto físico."
+  },
+  {
+   "id": "C590",
+   "titulo": "La maqueta de la vivienda llanera",
+   "texto": "En 5.° de una institución oficial de Yopal, los estudiantes construirán en grupos una maqueta de una vivienda tradicional llanera con cartón, palitos de madera y pegante. Necesitarán regla, tijeras, bisturí escolar y segueta pequeña. La docente de Tecnología quiere que la actividad desarrolle el desempeño de la Guía 30 sobre el uso de herramientas manuales."
+  },
+  {
+   "id": "C591",
+   "titulo": "Puntos, niveles y misiones",
+   "texto": "En 7.° de una institución oficial de Yopal, la docente de Tecnología organiza la unidad de algoritmos como una «misión espacial». Cada guía de trabajo es un nivel; los grupos ganan puntos e insignias al resolver los ejercicios, asumen roles de piloto, ingeniero y bitácora, y una tabla muestra su avance. No usan ningún juego ni videojuego: las actividades son guías y ejercicios de la clase."
+  },
+  {
+   "id": "C592",
+   "titulo": "La vía cerrada",
+   "texto": "Durante el invierno, un derrumbe cerró por varios días la vía que comunica a Yopal con el interior del país. En las noticias se reportó que algunos productos escasearon en los supermercados, que subieron los precios de alimentos y que una droguería no recibió a tiempo ciertos medicamentos. La docente de Tecnología de 9.° quiere aprovechar el hecho para trabajar un desempeño de la Guía 30."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F59",
+   "familia": "NOR-DERECHOS",
+   "titulo": "Responsabilidades especiales de los medios de comunicación (Ley 1098, art. 47)",
+   "lectura": "El artículo 47 del Código de la Infancia y la Adolescencia establece que los medios de comunicación, en el ejercicio de su autonomía y demás derechos, deben cumplir responsabilidades especiales frente a niños, niñas y adolescentes. Deben promover sus derechos, su bienestar y su salud física y mental; respetar su libertad de expresión y su derecho a la información; adoptar políticas de difusión que tengan presente el carácter prevalente de sus derechos, y promover la divulgación de información que permita localizar a los padres cuando un niño se encuentre separado de ellos, extraviado o solicitado por las autoridades. También deben abstenerse de transmitir mensajes discriminatorios contra la infancia, contenidos que atenten contra su integridad o inciten a la violencia, publicidad de cigarrillos y alcohol por televisión en franja infantil, y de entrevistar, nombrar o divulgar datos que identifiquen a niños víctimas, autores o testigos de hechos delictivos. Los medios responden por estas violaciones, y el ICBF puede hacerse parte en los procesos. En el aula de Tecnología, este artículo es útil para analizar críticamente noticias y publicaciones en redes.",
+   "puntos": [
+    "La autonomía de los medios no los exime: «en el ejercicio de su autonomía» deben cumplir estas responsabilidades.",
+    "Promover: derechos y bienestar, y la información que permita localizar a los padres de un niño extraviado o separado de ellos.",
+    "Abstenerse: discriminación, violencia, publicidad de cigarrillos y alcohol en franja infantil, e identificar a niños víctimas, autores o testigos de delitos.",
+    "Responsabilidad: los medios responden por las violaciones y el ICBF puede hacerse parte en los procesos."
+   ],
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los medios de comunicación, en el ejercicio de su autonomía y demás derechos, deberán",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Abstenerse de entrevistar, dar el nombre, divulgar datos que identifiquen o que puedan conducir a la identificación de niños, niñas y adolescentes que hayan sido víctimas, autores o testigos de hechos delictivos",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q701",
+   "caso": "C575",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Detectar, apoyar y reportar situaciones de trabajo infantil",
+   "enunciado": "Según el artículo 44 de la Ley 1098 de 2006, lo que corresponde a la institución frente a la situación de Kevin es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "brindarle apoyo y orientación y reportar la situación de trabajo infantil a las autoridades competentes.",
+     "j": "Es correcta. El artículo 44 pide establecer la detección oportuna, el apoyo y la orientación en casos de explotación laboral y peores formas de trabajo infantil, y reportar esas situaciones a las autoridades competentes. La opción integra los dos deberes."
+    },
+    {
+     "l": "B",
+     "t": "dialogar con la familia sobre los horarios de Kevin y mantener la situación dentro de la institución.",
+     "j": "Es incorrecta. Dialogar con la familia es razonable como parte del apoyo, pero dejar la situación dentro de la institución desconoce el numeral 9 del artículo 44, que ordena reportar a las autoridades competentes el trabajo infantil detectado."
+    },
+    {
+     "l": "C",
+     "t": "ajustarle las actividades de la primera hora para que pueda descansar mientras se normaliza su situación.",
+     "j": "Es incorrecta. Flexibilizar las actividades atiende un síntoma, pero no la causa. La norma no pide adaptar la clase al trabajo nocturno del niño, sino detectar, apoyar, orientar y reportar la situación a las autoridades competentes para proteger sus derechos."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 44 de la Ley 1098 de 2006 enumera obligaciones complementarias de las instituciones educativas. El numeral 2 pide establecer la detección oportuna y el apoyo y la orientación en casos de explotación económica y laboral, incluidas las peores formas de trabajo infantil. El numeral 9 ordena reportar a las autoridades competentes las situaciones de abuso, maltrato o peores formas de trabajo infantil detectadas. Kevin trabaja de noche hasta la madrugada: la institución ya detectó la situación, así que le corresponde apoyarlo, orientarlo y reportar. En la CNSC, cuando un caso describe trabajo infantil, la respuesta completa incluye el apoyo pedagógico y el reporte; quedarse solo en lo interno es el distractor típico.",
+   "fuente": "Ley 1098 de 2006, art. 44",
+   "consejo": "Trabajo infantil detectado: apoyo y orientación al estudiante más reporte a las autoridades competentes.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Establecer la detección oportuna y el apoyo y la orientación en casos de malnutrición, maltrato, abandono, abuso sexual, violencia intrafamiliar, y explotación económica y laboral, las formas contemporáneas de servidumbre y esclavitud, incluidas las peores formas de trabajo infantil.",
+     "ubicacion": "Ley 1098 de 2006, art. 44"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Reportar a las autoridades competentes, las situaciones de abuso, maltrato o peores formas de trabajo infantil detectadas en niños, niñas y adolescentes.",
+     "ubicacion": "Ley 1098 de 2006, art. 44"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q702",
+   "caso": "C576",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Prohibición de sanciones que afecten la dignidad del estudiante",
+   "enunciado": "De acuerdo con el artículo 45 de la Ley 1098 de 2006, la medida propuesta",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "puede incluirse en el manual si la aprueba el consejo directivo y la conocen las familias al matricular.",
+     "j": "Es incorrecta. La aprobación del consejo directivo y la publicidad del manual no vuelven legítima una sanción humillante. El artículo 45 prohíbe incluir este tipo de medidas en los manuales de convivencia bajo cualquier modalidad."
+    },
+    {
+     "l": "B",
+     "t": "puede aplicarse solo cuando se compruebe que el daño fue intencional y no producto de un accidente.",
+     "j": "Es incorrecta. Comprobar la intención es una garantía del debido proceso, pero no cambia la naturaleza de la sanción. Exponer al estudiante con un cartel afecta su dignidad, y el artículo 45 prohíbe esa medida aunque el daño sea intencional."
+    },
+    {
+     "l": "C",
+     "t": "no puede incluirse en el manual, porque es una sanción que afecta la dignidad del estudiante sancionado.",
+     "j": "Es correcta. El artículo 45 prohíbe a directivos y docentes imponer sanciones que conlleven maltrato psicológico o adoptar medidas que afecten la dignidad de los estudiantes, y prohíbe su inclusión, bajo cualquier modalidad, en los manuales de convivencia."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 45 de la Ley 1098 de 2006 prohíbe a los directores y educadores imponer sanciones que conlleven maltrato físico o psicológico o adoptar medidas que de alguna manera afecten la dignidad de los estudiantes, y agrega que queda prohibida su inclusión, bajo cualquier modalidad, en los manuales de convivencia. Exhibir al estudiante con un cartel en el patio busca avergonzarlo frente a los demás: es una medida humillante. Ni la aprobación del consejo directivo ni la intención del daño la vuelven válida. El daño a los equipos se atiende con medidas pedagógicas y reparadoras. En la CNSC, las sanciones ejemplarizantes que exponen al estudiante siempre son incorrectas.",
+   "fuente": "Ley 1098 de 2006, art. 45",
+   "consejo": "Nada de sanciones humillantes, ni siquiera escritas en el manual de convivencia.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "no podrán imponer sanciones que conlleven maltrato físico o psicológico de los estudiantes a su cargo, o adoptar medidas que de alguna manera afecten su dignidad. Así mismo, queda prohibida su inclusión bajo cualquier modalidad, en los manuales de convivencia escolar.",
+     "ubicacion": "Ley 1098 de 2006, art. 45"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q703",
+   "caso": "C577",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Mecanismos del reglamento contra la burla hacia estudiantes con dificultades o capacidades sobresalientes",
+   "enunciado": "Según el numeral 6 del artículo 44 de la Ley 1098 de 2006, lo que corresponde a la institución es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "incluir en el reglamento solo sanciones severas para los agresores, porque el caso ya es reiterado.",
+     "j": "Es incorrecta. Reconoce que la institución debe actuar, pero reduce la respuesta a lo sancionatorio. El numeral 6 pide mecanismos de carácter disuasivo, correctivo y reeducativo, no solo castigos para quienes agreden."
+    },
+    {
+     "l": "B",
+     "t": "incluir en el reglamento mecanismos disuasivos, correctivos y reeducativos que también protejan a Samuel.",
+     "j": "Es correcta. El numeral 6 obliga a establecer en los reglamentos mecanismos disuasivos, correctivos y reeducativos para impedir la burla y la humillación hacia estudiantes con dificultades de aprendizaje y también hacia quienes tienen capacidades sobresalientes."
+    },
+    {
+     "l": "C",
+     "t": "dejar el reglamento como está, porque esa protección cubre a estudiantes con dificultades de aprendizaje.",
+     "j": "Es incorrecta. Es el error del docente del caso. El numeral 6 menciona expresamente a los niños o adolescentes con capacidades sobresalientes o especiales, así que Samuel está protegido y el reglamento debe prever los mecanismos."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El numeral 6 del artículo 44 de la Ley 1098 de 2006 obliga a las instituciones a establecer en sus reglamentos los mecanismos adecuados de carácter disuasivo, correctivo y reeducativo para impedir la agresión, la burla, el desprecio y la humillación hacia estudiantes con dificultades de aprendizaje, en el lenguaje, o hacia niños o adolescentes con capacidades sobresalientes o especiales. El caso tiene dos trampas: creer que la norma solo cubre dificultades de aprendizaje y creer que basta con sanciones severas. La norma incluye a Samuel y exige tres tipos de mecanismos, incluido el reeducativo. En la CNSC, lea completa la lista de sujetos protegidos y la de mecanismos antes de elegir.",
+   "fuente": "Ley 1098 de 2006, art. 44",
+   "consejo": "Reglamento: mecanismos disuasivos, correctivos y reeducativos; protege también a quienes tienen capacidades sobresalientes.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "hacia los niños, niñas y adolescentes, con dificultades de aprendizaje, en el lenguaje o hacia niños o adolescentes con capacidades sobresalientes o especiales.",
+     "ubicacion": "Ley 1098 de 2006, art. 44"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Establecer en sus reglamentos los mecanismos adecuados de carácter disuasivo, correctivo y reeducativo para impedir la agresión física o psicológica, los comportamientos de burla, desprecio y humillación hacia los niños, niñas y adolescentes, con dificultades de aprendizaje, en el lenguaje o hacia niños o adolescentes con capacidades sobresalientes o especiales.",
+     "ubicacion": "Ley 1098 de 2006, art. 44"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q704",
+   "caso": "C578",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Prevenir el consumo en la institución y pedir acción a las autoridades en el entorno",
+   "enunciado": "Con base en el numeral 7 del artículo 44 de la Ley 1098 de 2006, a la institución le corresponde",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "organizar rondas de docentes en la esquina para retirar al vendedor y requisar a los estudiantes que salen.",
+     "j": "Es incorrecta. La intención es proteger, pero asigna a los docentes funciones de policía. El numeral 7 indica que, frente al tráfico alrededor de la institución, lo que corresponde es solicitar a las autoridades competentes acciones efectivas."
+    },
+    {
+     "l": "B",
+     "t": "concentrarse en lo que pasa dentro del colegio, porque lo que sucede en la esquina no es de su competencia.",
+     "j": "Es incorrecta. Es una verdad a medias. La institución sí debe prevenir el consumo dentro de sus instalaciones, pero el numeral 7 también le ordena solicitar a las autoridades acciones contra el tráfico y la venta alrededor del colegio."
+    },
+    {
+     "l": "C",
+     "t": "prevenir el consumo dentro de la institución y solicitar a las autoridades acciones contra la venta en la esquina.",
+     "j": "Es correcta. El numeral 7 combina dos deberes: prevenir el tráfico y consumo de sustancias psicoactivas dentro de las instalaciones y solicitar a las autoridades competentes acciones efectivas contra el tráfico, venta y consumo alrededor de ellas."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El numeral 7 del artículo 44 de la Ley 1098 de 2006 asigna a la comunidad educativa dos tareas distintas según el lugar. Dentro de las instalaciones, debe prevenir el tráfico y consumo de todo tipo de sustancias psicoactivas que producen dependencia. Alrededor de las instalaciones, debe solicitar a las autoridades competentes acciones efectivas contra el tráfico, la venta y el consumo. Por eso no basta con mirar solo hacia adentro, y tampoco corresponde a los docentes requisar o retirar al vendedor, que es tarea de las autoridades. En la CNSC, distinga entre lo que la escuela hace directamente y lo que debe pedir a la autoridad competente.",
+   "fuente": "Ley 1098 de 2006, art. 44",
+   "consejo": "Dentro del colegio: prevenir. Alrededor del colegio: solicitar acción a las autoridades competentes.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Prevenir el tráfico y consumo de todo tipo de sustancias psicoactivas que producen dependencia dentro de las instalaciones educativas y solicitar a las autoridades competentes acciones efectivas contra el tráfico, venta y consumo alrededor de las instalaciones educativas.",
+     "ubicacion": "Ley 1098 de 2006, art. 44"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q705",
+   "caso": "C579",
+   "familia": "PED-CURR",
+   "dificultad": 2,
+   "competencia": "Elementos que debe establecer el plan de estudios",
+   "enunciado": "De acuerdo con el artículo 79 de la Ley 115 de 1994, para que el plan de área cumpla lo que la ley exige al plan de estudios, debe incorporar",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "objetivos por niveles, grados y áreas, metodología, distribución del tiempo y criterios de evaluación.",
+     "j": "Es correcta. El artículo 79 establece que el plan de estudios debe fijar los objetivos por niveles, grados y áreas, la metodología, la distribución del tiempo y los criterios de evaluación y administración, de acuerdo con el Proyecto Educativo Institucional."
+    },
+    {
+     "l": "B",
+     "t": "la bibliografía, los recursos tecnológicos disponibles y la lista de proyectos que se realizarán en el año.",
+     "j": "Es incorrecta. Son elementos útiles para planear, pero no son los que exige la ley. El artículo 79 pide objetivos, metodología, distribución del tiempo y criterios de evaluación; la bibliografía y los recursos no resuelven los vacíos del plan."
+    },
+    {
+     "l": "C",
+     "t": "los temas desagregados por periodo académico, con las fechas exactas de cada evaluación y su porcentaje.",
+     "j": "Es incorrecta. Desagregar los temas mantiene el mismo problema del plan: sigue siendo una lista de contenidos. El artículo 79 exige objetivos por grados y áreas, metodología y criterios de evaluación, no un cronograma de evaluaciones y porcentajes."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 79 de la Ley 115 de 1994 define el plan de estudios como el esquema estructurado de las áreas obligatorias y fundamentales y de las optativas, y precisa que en la educación formal debe establecer los objetivos por niveles, grados y áreas, la metodología, la distribución del tiempo y los criterios de evaluación y administración, de acuerdo con el PEI. El plan del caso solo enumera temas; le faltan justamente esos elementos. Agregar recursos o un cronograma de evaluaciones no corrige el vacío. En la CNSC, recuerde que un plan de estudios no es un listado de contenidos: articula propósitos, metodología, tiempos y evaluación con el PEI.",
+   "fuente": "Ley 115 de 1994, art. 79",
+   "consejo": "Plan de estudios = objetivos por niveles, grados y áreas + metodología + tiempo + criterios de evaluación, según el PEI.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "En la educación formal, dicho plan debe establecer los objetivos por niveles, grados y áreas, la metodología, la distribución del tiempo y los criterios de evaluación y administración, de acuerdo con el Proyecto Educativo Institucional y con las disposiciones legales vigentes.",
+     "ubicacion": "Ley 115 de 1994, art. 79"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q706",
+   "caso": "C580",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Apoyo o sanción ante resultados deficientes según su origen",
+   "enunciado": "Según el artículo 80 de la Ley 115 de 1994, lo que corresponde frente a esta institución es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la autoridad administrativa la sancione, porque los resultados deficientes muestran que no cumplió los fines de la educación.",
+     "j": "Es incorrecta. Aplica la consecuencia equivocada. El artículo 80 reserva las sanciones para las deficiencias que se derivan de factores internos que impliquen negligencias o responsabilidad, y el caso aclara que no hubo fallas de directivos ni docentes."
+    },
+    {
+     "l": "B",
+     "t": "reciba apoyo para mejorar sus procesos y el servicio, porque sus deficiencias no provienen de negligencia interna.",
+     "j": "Es correcta. El artículo 80 dice que las instituciones con resultados deficientes deben recibir apoyo para mejorar los procesos y la prestación del servicio. Solo cuando las deficiencias derivan de factores internos con negligencia o responsabilidad hay lugar a sanciones."
+    },
+    {
+     "l": "C",
+     "t": "se abra una investigación a sus docentes, porque el bajo desempeño de los estudiantes obedece a su labor en el aula.",
+     "j": "Es incorrecta. Presume una responsabilidad que el caso descarta. Los factores son externos: conectividad, demoras en los nombramientos y cierre de la vía. El artículo 80 dispone apoyo en esa situación, no investigaciones o sanciones a los docentes."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 80 de la Ley 115 de 1994 crea el Sistema Nacional de Evaluación de la Educación y fija dos consecuencias distintas para los resultados deficientes. La regla general es que las instituciones que presenten resultados deficientes deben recibir apoyo para mejorar los procesos y la prestación del servicio. Solo aquellas cuyas deficiencias se deriven de factores internos que impliquen negligencias o responsabilidad dan lugar a sanciones de la autoridad administrativa competente. En el caso, las causas son externas y no hubo fallas de directivos ni docentes, así que corresponde apoyo. En la CNSC, ante resultados bajos, pregúntese primero por el origen de la deficiencia antes de elegir entre apoyo y sanción.",
+   "fuente": "Ley 115 de 1994, art. 80",
+   "consejo": "Resultados deficientes: apoyo por regla general; sanción solo si hay negligencia o responsabilidad interna.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Las instituciones que presenten resultados deficientes deben recibir apoyo para mejorar los procesos y la prestación del servicio. Aquéllas cuyas deficiencias se deriven de factores internos que impliquen negligencias y/o responsabilidad darán lugar a sanciones por parte de la autoridad administrativa competente.",
+     "ubicacion": "Ley 115 de 1994, art. 80"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q707",
+   "caso": "C581",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Consecuencias de no aprobar el examen periódico de idoneidad",
+   "enunciado": "De acuerdo con el artículo 81 de la Ley 115 de 1994, la consecuencia de no aprobar el segundo examen es que el educador",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "puede presentar un tercer examen dentro del año siguiente, porque la ley prioriza su actualización profesional.",
+     "j": "Es incorrecta. La norma no prevé un tercer intento. El artículo 81 da una sola oportunidad adicional; si en el segundo examen, dentro del tiempo máximo de un año, no obtiene el puntaje, incurre en causal de ineficiencia profesional."
+    },
+    {
+     "l": "B",
+     "t": "es trasladado a un cargo administrativo de la secretaría mientras completa un plan de actualización pedagógica.",
+     "j": "Es incorrecta. El traslado a un cargo administrativo no aparece en el artículo 81. La consecuencia que fija la ley es la causal de ineficiencia profesional, con la sanción que corresponda de conformidad con el estatuto docente."
+    },
+    {
+     "l": "C",
+     "t": "incurre en causal de ineficiencia profesional y es sancionado de conformidad con el estatuto docente.",
+     "j": "Es correcta. El artículo 81 establece que, si presentado el segundo examen en el tiempo máximo de un año no obtiene el puntaje exigido, el educador incurrirá en causal de ineficiencia profesional y será sancionado de conformidad con el estatuto docente."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 81 de la Ley 115 de 1994 dispone que, además de la evaluación anual institucional, los educadores presentarán un examen de idoneidad académica y de actualización pedagógica y profesional según la reglamentación del Gobierno. Si el educador no obtiene el puntaje requerido, tiene la oportunidad de presentar un nuevo examen. Si en ese segundo examen, en el tiempo máximo de un año, tampoco obtiene el puntaje exigido, incurre en causal de ineficiencia profesional y es sancionado de conformidad con el estatuto docente. No hay tercer intento ni traslado administrativo. En la CNSC, identifique cuántas oportunidades da la norma y cuál es la consecuencia que nombra literalmente.",
+   "fuente": "Ley 115 de 1994, art. 81",
+   "consejo": "Examen periódico: una segunda oportunidad; si falla de nuevo en máximo un año, causal de ineficiencia profesional.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "El educador que no obtenga el puntaje requerido en el examen, tendrá la oportunidad de presentar un nuevo examen. Si presentado este segundo examen en el tiempo máximo de un año no obtiene el puntaje exigido, el educador incurrirá en causal de ineficiencia profesional y será sancionado de conformidad con el estatuto docente.",
+     "ubicacion": "Ley 115 de 1994, art. 81"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q708",
+   "caso": "C582",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Evaluación negativa de directivos en aspectos administrativos",
+   "enunciado": "Según el artículo 82 de la Ley 115 de 1994, lo que sigue para el coordinador es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "regrese de inmediato a la docencia, con el grado y la asignación salarial que tenga en el escalafón.",
+     "j": "Es incorrecta. Adelanta una consecuencia que la norma reserva para después. El retorno a la docencia solo procede si, tras el año para el proyecto y una nueva evaluación, el resultado sigue siendo negativo."
+    },
+    {
+     "l": "B",
+     "t": "tenga un año para presentar y aplicar un proyecto que solucione los problemas y luego sea evaluado de nuevo.",
+     "j": "Es correcta. El artículo 82 dispone que, si el resultado es negativo en aspectos administrativos que no sean éticos ni causales de mala conducta, se le dará un año para presentar y aplicar un proyecto, y al final será sometido a nueva evaluación."
+    },
+    {
+     "l": "C",
+     "t": "sea sometido a un proceso disciplinario, porque una evaluación negativa evidencia incumplimiento de funciones.",
+     "j": "Es incorrecta. El caso aclara que no hay faltas éticas ni causales de mala conducta. Para los aspectos administrativos, el artículo 82 no prevé un proceso disciplinario inmediato, sino un año para presentar y aplicar un proyecto de mejora."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 82 de la Ley 115 de 1994 regula la evaluación de los directivos docentes estatales por parte de las secretarías de educación. Si el resultado es negativo en aspectos administrativos que no sean de carácter ético ni constituyan causales de mala conducta, se le da al directivo un año para que presente y aplique un proyecto que tienda a solucionar los problemas encontrados; al final de ese periodo es sometido a nueva evaluación. Solo si la nueva evaluación sigue siendo negativa, retorna a la docencia con el grado y la asignación salarial que le correspondan en el escalafón. En la CNSC, ordene las consecuencias en el tiempo: primero la oportunidad de mejora, después la consecuencia.",
+   "fuente": "Ley 115 de 1994, art. 82",
+   "consejo": "Directivo con evaluación negativa administrativa: un año con proyecto de mejora, nueva evaluación y solo después retorno a la docencia.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "se le dará un año para que presente y aplique un proyecto que tienda a solucionar los problemas encontrados; al final de este período, será sometido a nueva evaluación.",
+     "ubicacion": "Ley 115 de 1994, art. 82"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Si realizada la nueva evaluación el resultado sigue siendo negativo, el directivo docente retornará al ejercicio de la docencia en el grado y con la asignación salarial que le corresponda en el escalafón.",
+     "ubicacion": "Ley 115 de 1994, art. 82"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q709",
+   "caso": "C583",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 3,
+   "competencia": "Límites de la comisión de servicios",
+   "enunciado": "De acuerdo con el artículo 54 del Decreto 1278 de 2002, la propuesta del rector",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "es procedente, porque la comisión de servicios permite ejercer las funciones del cargo en un lugar distinto de la sede habitual.",
+     "j": "Es incorrecta. Es una verdad a medias: la comisión sí permite ejercer funciones fuera de la sede habitual, pero de forma temporal. El artículo 54 prohíbe las comisiones permanentes y aclara que no son una forma de proveer cargos vacantes."
+    },
+    {
+     "l": "B",
+     "t": "es procedente si la secretaría la prorroga cada treinta días, porque así se respeta la duración máxima de la comisión.",
+     "j": "Es incorrecta. La norma permite prorrogar por razones del servicio una sola vez, hasta por treinta días más. Prorrogarla cada mes durante el año desconoce ese límite y la convierte en una forma de provisión, lo cual está prohibido."
+    },
+    {
+     "l": "C",
+     "t": "no es procedente, porque la comisión de servicios no puede ser permanente ni usarse para proveer un cargo vacante.",
+     "j": "Es correcta. El artículo 54 dice que no puede haber comisiones de servicio de carácter permanente y que no es una forma de provisión de cargos vacantes. La propuesta busca cubrir una vacante todo el año, sin fecha de terminación."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 54 del Decreto 1278 de 2002 permite conferir comisión de servicios para ejercer temporalmente las funciones del cargo en lugares distintos de la sede habitual o para atender actividades oficiales. El acto debe expresar su duración, que puede ser hasta por treinta días, prorrogables por razones del servicio y por una sola vez hasta por treinta días más, salvo que la naturaleza de la comisión exija más. Además, la norma es tajante: no puede haber comisiones de servicio de carácter permanente y no es una forma de provisión de cargos vacantes. La propuesta del rector incumple ambas reglas. En la CNSC, recuerde que las vacantes se proveen por los mecanismos de provisión, no con comisiones.",
+   "fuente": "Decreto 1278 de 2002, art. 54",
+   "consejo": "Comisión de servicios: temporal (30 días + una prórroga), nunca permanente ni para cubrir vacantes.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "que podrá ser hasta por treinta (30) días, prorrogables por razones del servicio y por una sola vez hasta por treinta (30) días más",
+     "ubicacion": "Decreto 1278 de 2002, art. 54"
+    },
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "No puede haber comisiones de servicio de carácter permanente y no es una forma de provisión de cargos vacantes.",
+     "ubicacion": "Decreto 1278 de 2002, art. 54"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q710",
+   "caso": "C584",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 2,
+   "competencia": "Obligaciones posteriores a la comisión de estudios remunerada",
+   "enunciado": "Según el artículo 55 del Decreto 1278 de 2002, la condición que debe tener en cuenta Diana es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "debe laborar en la misma entidad territorial por lo menos el doble del tiempo que duró su comisión.",
+     "j": "Es correcta. El artículo 55 establece que quien recibe una comisión de estudios remunerada debe laborar en la correspondiente entidad territorial por lo menos el doble del tiempo de la duración de la comisión. Diana debe permanecer al menos dos años."
+    },
+    {
+     "l": "B",
+     "t": "puede trasladarse a otra entidad sin restricción, porque la comisión ya terminó y cumplió su objetivo.",
+     "j": "Es incorrecta. Terminar la comisión no extingue sus obligaciones. El artículo 55 fija una permanencia mínima en la entidad territorial que la concedió, de por lo menos el doble del tiempo que duró la comisión de estudios remunerada."
+    },
+    {
+     "l": "C",
+     "t": "tiene derecho a reclamar las vacaciones de ese año, porque durante la comisión no pudo disfrutar de ellas.",
+     "j": "Es incorrecta. El artículo 55 dice expresamente que en las comisiones de estudio remuneradas no se tiene derecho a reclamar posteriormente vacaciones por dicho tiempo. Además, la opción no responde a la condición sobre el traslado."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 55 del Decreto 1278 de 2002 permite a las entidades territoriales regular las comisiones de estudio como estímulo. Para las remuneradas fija tres reglas: solo pueden concederse previa expedición del certificado de disponibilidad presupuestal; no dan derecho a reclamar después vacaciones por ese tiempo; y obligan al docente a laborar en la correspondiente entidad territorial por lo menos el doble del tiempo de la duración de la comisión. La comisión de Diana duró un año, así que debe trabajar al menos dos años en esa entidad antes de irse. En la CNSC, asocie la comisión de estudios remunerada con la contraprestación: el doble del tiempo en la misma entidad.",
+   "fuente": "Decreto 1278 de 2002, art. 55",
+   "consejo": "Comisión de estudios remunerada: CDP previo, sin vacaciones por ese tiempo y permanencia del doble del tiempo.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Las comisiones de estudio remuneradas sólo podrán concederse previa expedición del correspondiente certificado de disponibilidad presupuestal y no se tiene derecho a reclamar posteriormente vacaciones por dicho tiempo y debe laborar en la correspondiente entidad territorial por lo menos el doble del tiempo de la duración de la comisión.",
+     "ubicacion": "Decreto 1278 de 2002, art. 55"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q711",
+   "caso": "C585",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 2,
+   "competencia": "Efecto de la comisión para cargo de libre nombramiento sobre el ascenso",
+   "enunciado": "Con base en el artículo 56 del Decreto 1278 de 2002, la solicitud de Jorge",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "procede, porque mientras dura la comisión conserva su vínculo y su tiempo de servicio continúa normalmente.",
+     "j": "Es incorrecta. Conservar el vínculo no significa que el tiempo cuente para todo. El artículo 56 dice expresamente que, mientras se está en esta comisión, el tiempo de servicio no se contabiliza para efectos de ascenso ni de reubicación salarial."
+    },
+    {
+     "l": "B",
+     "t": "no procede, porque el tiempo en esa comisión no se contabiliza para ascenso ni para reubicación salarial.",
+     "j": "Es correcta. El artículo 56 permite conceder comisión hasta por tres años para ocupar un cargo de libre nombramiento y remoción, y establece que mientras se esté en ella el tiempo de servicio no se contabiliza para ascenso o reubicación de nivel salarial."
+    },
+    {
+     "l": "C",
+     "t": "procede solo si el cargo que ocupó tenía funciones relacionadas con la educación o con la tecnología.",
+     "j": "Es incorrecta. La norma no distingue según la naturaleza del cargo. Para cualquier comisión para ocupar un cargo de libre nombramiento y remoción, el artículo 56 excluye ese tiempo del cómputo para ascenso o reubicación de nivel salarial."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 56 del Decreto 1278 de 2002 permite conceder a los docentes y directivos inscritos en el Escalafón una comisión hasta por tres años para ocupar un cargo de libre nombramiento y remoción, en la misma entidad o en otra. A la vez fija una consecuencia que la CNSC suele preguntar: mientras se esté en esta comisión, el tiempo de servicio no se contabiliza para efectos de ascenso o de reubicación de nivel salarial en el grado del Escalafón Docente. Por eso los dos años de Jorge no cuentan para su ascenso, sin importar que el cargo se relacione con la educación. Recuerde: comisión para libre nombramiento, hasta tres años y sin sumar tiempo para el escalafón.",
+   "fuente": "Decreto 1278 de 2002, art. 56",
+   "consejo": "Comisión para libre nombramiento: hasta 3 años; ese tiempo no cuenta para ascenso ni reubicación.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "se les podrá conceder comisión hasta por tres (3) años para ocupar un cargo de libre nombramiento y remoción",
+     "ubicacion": "Decreto 1278 de 2002, art. 56"
+    },
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Mientras se esté en esta comisión, el tiempo de servicio no se contabiliza para efectos de ascenso o de reubicación de nivel salarial en el correspondiente grado del Escalafón Docente.",
+     "ubicacion": "Decreto 1278 de 2002, art. 56"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q712",
+   "caso": "C586",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 3,
+   "competencia": "Trámite y efectos del permiso remunerado",
+   "enunciado": "Según el artículo 57 del Decreto 1278 de 2002, el procedimiento correcto en este caso es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "Mónica pida el permiso por escrito al rector, quien lo concede por escrito, sin nombramiento provisional.",
+     "j": "Es correcta. El artículo 57 dice que el permiso debe solicitarse y concederse siempre por escrito, que corresponde al rector concederlo o negarlo y que no genera vacante, por lo que no hay lugar a encargo ni a nombramiento provisional."
+    },
+    {
+     "l": "B",
+     "t": "la coordinadora conceda el permiso verbal y el rector solicite el provisional para que no se pierdan clases.",
+     "j": "Es incorrecta. Falla en dos puntos. El permiso no se concede de palabra ni lo otorga la coordinadora, sino el rector por escrito, y el artículo 57 dice que el permiso no genera vacante, así que no hay lugar a nombramiento provisional."
+    },
+    {
+     "l": "C",
+     "t": "Mónica pida el permiso por escrito al rector, quien lo concede y solicita un encargo para cubrir sus clases.",
+     "j": "Es incorrecta. Es el distractor más cercano: el trámite escrito ante el rector es correcto. Pero el artículo 57 aclara que el permiso no genera vacante transitoria ni definitiva, y por eso no hay lugar a encargo ni a nombramiento provisional."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 57 del Decreto 1278 de 2002 reconoce a los docentes el derecho a permiso remunerado por causa justificada hasta por tres días hábiles consecutivos en un mes. Corresponde al rector o director rural concederlo o negarlo, y debe solicitarse y concederse siempre por escrito. El parágrafo agrega que los permisos no generan vacante transitoria ni definitiva del empleo, por lo que no hay lugar a encargo ni a nombramiento provisional durante su duración. El caso exige revisar tres detalles: forma escrita, autoridad competente y efecto sobre el cargo. En la CNSC, cuando dos opciones coinciden en el trámite, la diferencia suele estar en la consecuencia que niega el parágrafo.",
+   "fuente": "Decreto 1278 de 2002, art. 57",
+   "consejo": "Permiso: hasta 3 días hábiles al mes, por escrito, lo concede el rector y no genera vacante ni encargo.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "tienen derecho a permiso remunerado por causa justificada hasta por tres (3) días hábiles consecutivos en un mes. Corresponde al rector o director rural de la institución conceder o negar los permisos",
+     "ubicacion": "Decreto 1278 de 2002, art. 57"
+    },
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "El permiso deberá solicitarse y concederse siempre por escrito.",
+     "ubicacion": "Decreto 1278 de 2002, art. 57"
+    },
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Los permisos no generan vacante transitoria ni definitiva del empleo del cual es titular el respectivo beneficiario y en consecuencia, no habrá lugar a encargo ni a nombramiento provisional por el lapso de su duración.",
+     "ubicacion": "Decreto 1278 de 2002, art. 57"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K117",
+   "ficha": "F59",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 1,
+   "competencia": "Publicidad de cigarrillos y alcohol en franja infantil",
+   "enunciado": "Según el numeral 7 del artículo 47 de la Ley 1098 de 2006, respecto de la publicidad de cigarrillos y alcohol, los medios de comunicación deben",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acompañarla siempre de un mensaje de advertencia sobre los efectos que esos productos tienen en la salud.",
+     "j": "Es incorrecta. Las advertencias sanitarias pueden existir por otras normas, pero no es lo que dice el numeral 7. Este numeral ordena abstenerse de transmitir esa publicidad por televisión en los horarios de franja infantil."
+    },
+    {
+     "l": "B",
+     "t": "abstenerse de transmitirla por televisión en los horarios catalogados como franja infantil.",
+     "j": "Es correcta. El numeral 7 del artículo 47 dispone que los medios deben abstenerse de transmitir por televisión publicidad de cigarrillos y alcohol en horarios catalogados como franja infantil por el organismo competente."
+    },
+    {
+     "l": "C",
+     "t": "transmitirla solo en canales regionales, siempre que el contenido no esté dirigido a menores de edad.",
+     "j": "Es incorrecta. La norma no distingue entre canales nacionales y regionales ni depende del público al que se dirija el anuncio. El criterio del numeral 7 es el horario: no transmitir esa publicidad por televisión en franja infantil."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 47 de la Ley 1098 de 2006 enumera responsabilidades especiales de los medios de comunicación frente a niños, niñas y adolescentes. El numeral 7 les ordena abstenerse de transmitir por televisión publicidad de cigarrillos y alcohol en horarios catalogados como franja infantil por el organismo competente. El criterio es el horario, no el tipo de canal ni la presencia de advertencias. La disposición protege a la infancia de mensajes que promueven el consumo de sustancias nocivas en los momentos en que más probablemente ve televisión. En la CNSC, fíjese en el verbo de la norma: aquí no se trata de advertir, sino de abstenerse en un horario determinado.",
+   "fuente": "Ley 1098 de 2006, art. 47",
+   "consejo": "Cigarrillos y alcohol: nada de publicidad por televisión en franja infantil.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Abstenerse de transmitir por televisión publicidad de cigarrillos y alcohol en horarios catalogados como franja infantil por el organismo competente.",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K118",
+   "ficha": "F59",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 1,
+   "competencia": "Responsabilidad de los medios y papel del ICBF",
+   "enunciado": "De acuerdo con el parágrafo del artículo 47 de la Ley 1098 de 2006, cuando un medio de comunicación viola las disposiciones de ese artículo",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el medio es responsable por la violación y el ICBF puede hacerse parte en los procesos que se adelanten.",
+     "j": "Es correcta. El parágrafo establece que los medios de comunicación serán responsables por la violación de las disposiciones del artículo 47 y que el Instituto Colombiano de Bienestar Familiar podrá hacerse parte en los procesos que se adelanten."
+    },
+    {
+     "l": "B",
+     "t": "solo responde el periodista autor de la nota, porque la autonomía del medio protege su línea editorial.",
+     "j": "Es incorrecta. El parágrafo atribuye la responsabilidad a los medios de comunicación. Además, el encabezado del artículo aclara que estas obligaciones se cumplen en el ejercicio de su autonomía, de modo que la autonomía no los exime."
+    },
+    {
+     "l": "C",
+     "t": "la institución educativa del niño afectado es la encargada de iniciar y adelantar el proceso contra el medio.",
+     "j": "Es incorrecta. La norma no asigna esa función a la institución educativa. El parágrafo señala que el ICBF podrá hacerse parte en los procesos que por tales violaciones se adelanten contra los medios de comunicación."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El parágrafo del artículo 47 de la Ley 1098 de 2006 cierra la lista de responsabilidades de los medios con dos reglas: los medios de comunicación serán responsables por la violación de las disposiciones del artículo, y el Instituto Colombiano de Bienestar Familiar podrá hacerse parte en los procesos que por esas violaciones se adelanten contra ellos. El encabezado del artículo, además, aclara que los medios deben cumplir estas obligaciones en el ejercicio de su autonomía, por lo que la libertad editorial no los exime. La escuela puede formar a los estudiantes para identificar estas violaciones, pero no es la parte del proceso. En la CNSC, asocie al ICBF con la protección de los derechos de la infancia frente a terceros.",
+   "fuente": "Ley 1098 de 2006, art. 47",
+   "consejo": "Si un medio viola el art. 47, el medio responde y el ICBF puede hacerse parte en el proceso.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los medios de comunicación serán responsables por la violación de las disposiciones previstas en este artículo. El Instituto Colombiano de Bienestar Familiar podrá hacerse parte en los procesos que por tales violaciones se adelanten contra los medios.",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los medios de comunicación, en el ejercicio de su autonomía y demás derechos, deberán",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q713",
+   "caso": "C587",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Distinguir la información que los medios deben promover y la que deben abstenerse de divulgar",
+   "enunciado": "Según el artículo 47 de la Ley 1098 de 2006, la conclusión correcta del análisis es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "las dos publicaciones vulneran la norma, porque ambas difunden la imagen de un menor de edad sin su consentimiento.",
+     "j": "Es incorrecta. Trata igual dos situaciones que la ley distingue. Para la niña extraviada, el numeral 4 ordena promover la información que permita localizar a sus padres; la restricción del numeral 8 se refiere a víctimas, autores o testigos de delitos."
+    },
+    {
+     "l": "B",
+     "t": "las dos publicaciones se ajustan a la norma, porque ambas informan sobre hechos de interés para la comunidad.",
+     "j": "Es incorrecta. El interés público no autoriza identificar al testigo de un delito. El numeral 8 obliga a abstenerse de entrevistar, dar el nombre o divulgar datos que identifiquen a niños y adolescentes testigos de hechos delictivos."
+    },
+    {
+     "l": "C",
+     "t": "la primera cumple un deber del medio y la segunda lo incumple, porque identifica al testigo de un delito.",
+     "j": "Es correcta. El numeral 4 obliga a promover la información que permita localizar a los padres de un niño extraviado, y el numeral 8 obliga a abstenerse de entrevistar o identificar a adolescentes testigos de hechos delictivos."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 47 de la Ley 1098 de 2006 contiene deberes de hacer y de abstenerse. El numeral 4 ordena a los medios promover la divulgación de información que permita la localización de los padres de niños que se hayan extraviado o estén separados de ellos: la publicación sobre la niña perdida cumple ese deber. El numeral 8 ordena abstenerse de entrevistar, dar el nombre o divulgar datos que identifiquen a niños y adolescentes víctimas, autores o testigos de hechos delictivos: la segunda publicación lo incumple. El análisis exige dos pasos: identificar la situación de cada menor y aplicar el numeral correspondiente. En la CNSC, desconfíe de las opciones que tratan igual todas las publicaciones sobre menores.",
+   "fuente": "Ley 1098 de 2006, art. 47",
+   "consejo": "Niño extraviado: el medio debe ayudar a ubicar a los padres. Niño víctima, autor o testigo de delito: no se identifica.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Promover la divulgación de información que permita la localización de los padres o personas responsables de niños, niñas o adolescentes cuando por cualquier causa se encuentren separados de ellos, se hayan extraviado o sean solicitados por las autoridades competentes.",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Abstenerse de entrevistar, dar el nombre, divulgar datos que identifiquen o que puedan conducir a la identificación de niños, niñas y adolescentes que hayan sido víctimas, autores o testigos de hechos delictivos",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q714",
+   "caso": "C588",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Prohibición de identificar a niños víctimas de hechos delictivos",
+   "enunciado": "De acuerdo con el artículo 47 de la Ley 1098 de 2006, la valoración correcta de la noticia es que el medio",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "actuó dentro de su autonomía, porque la libertad de prensa le permite informar con todos los datos del caso.",
+     "j": "Es incorrecta. Es el argumento del estudiante. El encabezado del artículo 47 dice que los medios, en el ejercicio de su autonomía, deben cumplir estas obligaciones; la autonomía no autoriza identificar a un niño víctima de un delito."
+    },
+    {
+     "l": "B",
+     "t": "incumplió su deber, porque divulgó datos que permiten identificar a un adolescente víctima de un delito.",
+     "j": "Es correcta. El numeral 8 del artículo 47 obliga a los medios a abstenerse de dar el nombre o divulgar datos que identifiquen o puedan conducir a la identificación de niños y adolescentes víctimas de hechos delictivos."
+    },
+    {
+     "l": "C",
+     "t": "actuó bien al publicar el nombre, pero debía omitir el barrio para proteger la seguridad de la familia.",
+     "j": "Es incorrecta. Es una solución a medias. La prohibición cubre el nombre y cualquier dato que identifique o pueda conducir a la identificación del adolescente víctima; omitir solo el barrio no corrige la vulneración del numeral 8."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El numeral 8 del artículo 47 de la Ley 1098 de 2006 obliga a los medios de comunicación a abstenerse de entrevistar, dar el nombre o divulgar datos que identifiquen o que puedan conducir a la identificación de niños, niñas y adolescentes que hayan sido víctimas, autores o testigos de hechos delictivos. La noticia del caso publica el nombre, el barrio y el colegio de un adolescente víctima de un atraco: incumple la norma. El encabezado del artículo aclara que estas responsabilidades se cumplen en el ejercicio de la autonomía de los medios, así que la libertad de prensa no es excusa. En la CNSC, la prevalencia de los derechos del niño se impone sobre el interés informativo.",
+   "fuente": "Ley 1098 de 2006, art. 47",
+   "consejo": "Víctima, autor o testigo de un delito menor de edad: ni nombre ni datos que lo identifiquen.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Abstenerse de entrevistar, dar el nombre, divulgar datos que identifiquen o que puedan conducir a la identificación de niños, niñas y adolescentes que hayan sido víctimas, autores o testigos de hechos delictivos",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los medios de comunicación, en el ejercicio de su autonomía y demás derechos, deberán",
+     "ubicacion": "Ley 1098 de 2006, art. 47"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q715",
+   "caso": "C589",
+   "familia": "NOR-CONV-TIPO",
+   "dificultad": 3,
+   "competencia": "Clasificar una agresión gestual esporádica sin daño al cuerpo",
+   "enunciado": "Según los artículos 39 y 40 del Decreto 1965 de 2013, la situación se clasifica como",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "Tipo I, porque es una situación esporádica que afecta el clima escolar y no genera daños al cuerpo o a la salud.",
+     "j": "Es correcta. Hubo una agresión gestual, pero para ser Tipo II debe ser repetida o sistemática, o causar daños al cuerpo o a la salud. Es la primera vez y no hubo contacto físico: es una situación esporádica que afecta el clima escolar, es decir, Tipo I."
+    },
+    {
+     "l": "B",
+     "t": "Tipo II, porque toda agresión gestual que humilla a un estudiante corresponde a ese tipo de situación.",
+     "j": "Es incorrecta. Es el distractor más atractivo. La agresión gestual existe, pero el artículo 40 solo clasifica como Tipo II la agresión que cumpla alguna característica: ser repetida o sistemática, o causar daños al cuerpo o a la salud sin incapacidad."
+    },
+    {
+     "l": "C",
+     "t": "Tipo II, porque la humillación frente al grupo constituye un daño a la salud de la estudiante afectada.",
+     "j": "Es incorrecta. Convierte el malestar emocional del momento en el daño al cuerpo o a la salud que exige la norma, sin elementos en el caso. El hecho es aislado y sin contacto físico; sería Tipo II si se repitiera de forma sistemática."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 39 del Decreto 1965 de 2013 define la agresión gestual como toda acción que busque con los gestos degradar, humillar, atemorizar o descalificar a otros: el gesto del compañero lo es. Pero clasificar exige un segundo paso. El artículo 40 ubica en el Tipo II la agresión escolar que cumpla cualquiera de estas características: presentarse de manera repetida o sistemática, o causar daños al cuerpo o a la salud sin incapacidad. Ninguna se cumple: es la primera vez y no hubo contacto físico. Queda en Tipo I, que incluye situaciones esporádicas que inciden negativamente en el clima escolar. En la CNSC, que exista agresión no basta para el Tipo II: verifique repetición o daño.",
+   "fuente": "Decreto 1965 de 2013, art. 40",
+   "consejo": "Agresión aislada y sin daño = Tipo I. Para Tipo II debe ser repetida o sistemática, o causar daño.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Agresión gestual. Es toda acción que busque con los gestos degradar, humillar, atemorizar o descalificar a otros.",
+     "ubicacion": "Decreto 1965 de 2013, art. 39"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Corresponden a este tipo los conflictos manejados inadecuadamente y aquellas situaciones esporádicas que inciden negativamente en el clima escolar, y que en ningún caso generan daños al cuerpo o a la salud.",
+     "ubicacion": "Decreto 1965 de 2013, art. 40"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "que no revistan las características de la comisión de un delito y que cumplan con cualquiera de las siguientes características",
+     "ubicacion": "Decreto 1965 de 2013, art. 40"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "a. Que se presenten de manera repetida o sistemática.",
+     "ubicacion": "Decreto 1965 de 2013, art. 40"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q716",
+   "caso": "C590",
+   "familia": "DIS-SEG",
+   "dificultad": 2,
+   "competencia": "Uso seguro de herramientas manuales para construir modelos y maquetas",
+   "enunciado": "La planeación más coherente con ese desempeño de la Guía 30 para 4.° y 5.° es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la docente corte y prepare todas las piezas antes de la clase y los estudiantes solo las peguen en el orden indicado.",
+     "j": "Es incorrecta. Elimina el riesgo, pero también el aprendizaje. Los estudiantes no miden, no trazan ni cortan, de modo que no desarrollan el uso seguro de las herramientas que pide el desempeño; solo ejecutan el último paso del proceso."
+    },
+    {
+     "l": "B",
+     "t": "cada grupo mida, trace y corte las piezas con las herramientas, después de practicar su uso seguro con la docente.",
+     "j": "Es correcta. El desempeño pide utilizar herramientas manuales para realizar de manera segura la medición, el trazado, el corte, el doblado y la unión de materiales al construir maquetas. La práctica previa con la docente garantiza que el uso sea seguro."
+    },
+    {
+     "l": "C",
+     "t": "los estudiantes vean un video sobre normas de seguridad con herramientas y luego dibujen la maqueta en el cuaderno.",
+     "j": "Es incorrecta. Conocer las normas es útil, pero dibujar la maqueta no implica usar herramientas. El desempeño exige realizar los procesos de medición, trazado, corte y unión de manera segura para construir el modelo, no solo conocer reglas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 30 incluye para 4.° y 5.°, en apropiación y uso de la tecnología, el desempeño «Utilizo herramientas manuales para realizar de manera segura procesos de medición, trazado, corte, doblado y unión de materiales para construir modelos y maquetas». La clave está en dos ideas: los estudiantes usan las herramientas y lo hacen de manera segura. Preparar todo de antemano evita el riesgo pero impide el desempeño; ver un video y dibujar se queda en lo conceptual. Planear una práctica guiada del uso seguro y luego dejar que cada grupo mida, trace y corte responde a ambos elementos. En la CNSC, la seguridad en Tecnología se enseña usando la herramienta con cuidado, no evitándola.",
+   "fuente": "Guía 30 MEN, desempeños de 4.° a 5.°, Apropiación y uso de la tecnología",
+   "consejo": "Herramientas manuales: los niños miden, trazan y cortan ellos mismos, con prácticas de uso seguro.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Utilizo herramientas manuales para realizar de manera segura procesos de medición, trazado, corte, doblado y unión de materiales para construir modelos y maquetas.",
+     "ubicacion": "Guía 30 MEN, desempeños de 4.° a 5.°, Apropiación y uso de la tecnología"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q717",
+   "caso": "C591",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Distinguir gamificación, aprendizaje basado en juegos y juegos serios",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática, la estrategia que aplica la docente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el aprendizaje basado en juegos, porque los estudiantes aprenden los algoritmos mientras compiten y se divierten.",
+     "j": "Es incorrecta. Es el distractor más cercano. Las Orientaciones definen el aprendizaje basado en juegos como la implementación de diferentes tipos de juegos que ya existen, y en el caso no se usa ningún juego, solo sus elementos en las guías."
+    },
+    {
+     "l": "B",
+     "t": "los juegos serios, porque la docente diseñó una experiencia propia para desarrollar el conocimiento de los algoritmos.",
+     "j": "Es incorrecta. Los juegos serios requieren la creación de juegos originales para desarrollar una habilidad específica, con etapas de diseño y prototipo. La docente no creó un juego: añadió puntos, niveles y roles a las actividades de la clase."
+    },
+    {
+     "l": "C",
+     "t": "la gamificación, porque usa elementos del juego como puntos, niveles y roles en las actividades de la clase.",
+     "j": "Es correcta. Las Orientaciones explican que en la gamificación no se utilizan directamente juegos, sino sus elementos, como puntos, roles y niveles de reto, para motivar la experiencia de aprendizaje y generar compromiso con las actividades de aula."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares (2022) describen tres estrategias basadas en el juego. El aprendizaje basado en juegos utiliza diferentes tipos de juegos que ya existen para aplicar los conceptos. Los juegos serios requieren crear juegos originales para desarrollar un conocimiento o habilidad específica. La gamificación, en cambio, no utiliza directamente juegos, sino sus elementos, como puntos, roles y niveles de reto, para motivar y generar compromiso con las actividades de aula. La docente no usa ni crea un juego: incorpora puntos, insignias, niveles y roles a las guías y ejercicios. Por eso es gamificación. En la CNSC, la pregunta clave para distinguirlas es si hay un juego real o solo elementos de juego.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.3",
+   "consejo": "Gamificación = elementos de juego en actividades de clase. ABJ = juegos existentes. Juegos serios = crear un juego original.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Esto implica que no se utilizan directamente juegos, sino sus elementos para incentivar a los estudiantes a generar estructuras narrativas, enriquecer y motivar la experiencia de aprendizaje y generar compromiso con las actividades de aula",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.3"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "El aprendizaje basado en juegos (ABJ), propicia la construcción de conocimiento mediante la implementación de diferentes tipos de juegos que ya existen",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.3"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "la estrategia didáctica de juegos serios requiere de la creación de juegos originales para desarrollar un conocimiento o habilidad específica",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.4.3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q718",
+   "caso": "C592",
+   "familia": "DIS-SIST",
+   "dificultad": 2,
+   "competencia": "Analizar interacciones entre diferentes sistemas tecnológicos",
+   "enunciado": "La actividad más coherente con el desempeño de la Guía 30 sobre interacciones entre sistemas tecnológicos es que los estudiantes",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "describan los componentes del sistema de transporte por carretera, como vías, vehículos, peajes y señalización.",
+     "j": "Es incorrecta. Describir los componentes de un sistema es un desempeño válido, pero aquí se analiza un solo sistema. El desempeño pedido exige identificar y analizar las interacciones entre diferentes sistemas, como transporte, alimentación y salud."
+    },
+    {
+     "l": "B",
+     "t": "diseñen un prototipo de vehículo que pueda transitar por vías en mal estado durante la temporada de lluvias.",
+     "j": "Es incorrecta. Es una actividad de diseño y solución de problemas, útil en otro momento. No responde al desempeño planteado, porque no lleva a los estudiantes a analizar cómo la falla de un sistema afecta a otros sistemas tecnológicos."
+    },
+    {
+     "l": "C",
+     "t": "expliquen cómo el cierre del transporte por carretera afectó el abastecimiento de alimentos y de medicamentos.",
+     "j": "Es correcta. El desempeño pide identificar y analizar interacciones entre diferentes sistemas tecnológicos, como la alimentación y la salud, el transporte y la comunicación. Relacionar la falla del transporte con el abastecimiento de alimentos y medicamentos hace exactamente eso."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La Guía 30 incluye para 8.° y 9.° el desempeño «Identifico y analizo interacciones entre diferentes sistemas tecnológicos (como la alimentación y la salud, el transporte y la comunicación)». El hecho del caso es ideal porque muestra que los sistemas tecnológicos no funcionan aislados: cuando falla el transporte por carretera, se afectan el abastecimiento de alimentos, sus precios y la llegada de medicamentos. Describir solo las partes del transporte se queda en un sistema, y diseñar un vehículo cambia el propósito hacia la solución de problemas. En la CNSC, cuando el desempeño habla de interacciones, la actividad correcta relaciona al menos dos sistemas y explica cómo uno afecta al otro.",
+   "fuente": "Guía 30 MEN, desempeños de 8.° a 9.°, Naturaleza y evolución de la tecnología",
+   "consejo": "Interacciones entre sistemas: explicar cómo la falla de un sistema (transporte) afecta a otros (alimentación, salud).",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Identifico y analizo interacciones entre diferentes sistemas tecnológicos ( como la alimentación y la salud, el transporte y la comunicación).",
+     "ubicacion": "Guía 30 MEN, desempeños de 8.° a 9.°, Naturaleza y evolución de la tecnología"
+    }
+   ]
+  }
+ ]
+}
