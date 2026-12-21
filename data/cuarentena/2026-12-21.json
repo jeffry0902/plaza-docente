@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-21",
+ "fecha": "2026-12-21",
+ "casos": [
+  {
+   "id": "C680",
+   "titulo": "La copia del expediente",
+   "texto": "Julián, estudiante de 11.° de una institución oficial de Yopal, fue adoptado cuando era bebé y acaba de cumplir 18 años. La sentencia de adopción quedó ejecutoriada hace diecisiete años. Para un proyecto de Tecnología sobre su historia familiar, quiere pedir copia de los documentos de su proceso de adopción, pero un funcionario le dice que solo sus padres adoptivos pueden solicitarla y que, además, debe esperar a que se cumplan veinte años de reserva. La docente revisa el Código de la Infancia y la Adolescencia."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q806",
+   "caso": "C680",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Reserva del proceso de adopción y quiénes pueden pedir copia",
+   "enunciado": "Según el artículo 75 de la Ley 1098 de 2006, Julián",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "puede solicitar la copia directamente, porque la ley lo autoriza como adoptivo que llegó a la mayoría de edad.",
+     "j": "Es correcta. El artículo 75 establece una reserva de veinte años, pero permite expedir copia a solicitud, entre otros, del adoptivo que hubiere llegado a la mayoría de edad. Julián ya cumplió 18 años, así que puede pedirla aunque la reserva siga vigente."
+    },
+    {
+     "l": "B",
+     "t": "no puede solicitar la copia, porque la ley reserva esa solicitud a sus padres adoptivos y a su apoderado.",
+     "j": "Es incorrecta. Es lo que dice el funcionario. El artículo 75 incluye entre quienes pueden solicitar copia a los adoptantes, al defensor de familia y también al adoptivo que hubiere llegado a la mayoría de edad, como Julián."
+    },
+    {
+     "l": "C",
+     "t": "podrá solicitar la copia solo cuando se cumplan los veinte años de reserva contados desde la sentencia.",
+     "j": "Es incorrecta. Acierta en el término de veinte años de reserva, pero no en su efecto: durante la reserva el artículo 75 permite expedir copia a ciertas personas, entre ellas el adoptivo que llegó a la mayoría de edad."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 75 de la Ley 1098 de 2006 dispone que todos los documentos y actuaciones del proceso de adopción son reservados por veinte años a partir de la ejecutoria de la sentencia. Sin embargo, la reserva no es absoluta: de ellos se puede expedir copia a solicitud de los adoptantes, directamente o mediante apoderado, del defensor de familia o del adoptivo que hubiere llegado a la mayoría de edad, además de ciertas autoridades para investigaciones penales o disciplinarias. El parágrafo 1 permite también al adoptado acudir al Tribunal Superior para pedir el levantamiento de la reserva. Julián es mayor de edad, así que puede pedir la copia. En la CNSC, recuerde que una reserva puede tener excepciones expresas.",
+   "fuente": "Ley 1098 de 2006, art. 75",
+   "consejo": "Reserva de 20 años del proceso de adopción; el adoptivo mayor de edad puede pedir copia.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "De ellos solo se podrá expedir copia de la solicitud que los adoptantes hicieren directamente, a través de su apoderado o del Defensor de Familia o del adoptivo que hubiere llegado a la mayoría de edad",
+     "ubicacion": "Ley 1098 de 2006, art. 75"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Todos los documentos y actuaciones administrativas o judiciales propios del proceso de adopción, serán reservados por el término de veinte (20) años a partir de la ejecutoria de la sentencia judicial.",
+     "ubicacion": "Ley 1098 de 2006, art. 75"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "El adoptado, no obstante, podrá acudir ante el Tribunal Superior correspondiente, mediante apoderado o asistido por el defensor de familia, según el caso, para solicitar que se ordene el levantamiento de la reserva y el acceso a la información.",
+     "ubicacion": "Ley 1098 de 2006, art. 75, parágrafo 1"
+    }
+   ]
+  }
+ ]
+}
