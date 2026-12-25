@@ -1,0 +1,704 @@
+{
+ "id": "2026-12-25",
+ "fecha": "2026-12-25",
+ "casos": [
+  {
+   "id": "C739",
+   "titulo": "Las propuestas de los foros regionales",
+   "texto": "La docente de Tecnología de una institución oficial de Yopal participó en el foro educativo departamental de Casanare, donde se recogieron recomendaciones sobre conectividad rural y enseñanza de la programación. Al cierre, un asistente pregunta qué pasará con esas recomendaciones en el nivel nacional. Un colega dice que llegan directamente al Congreso; otro, que cada secretaría departamental organiza por su cuenta un foro nacional cuando lo considere necesario."
+  },
+  {
+   "id": "C740",
+   "titulo": "La red de docentes que quiere ir al foro",
+   "texto": "Una red nacional de docentes de Tecnología e Informática, en la que participa la docente de Yopal, quiere asistir al Foro Educativo Nacional para presentar una propuesta sobre robótica educativa. La red no figura en la lista de participantes del artículo 167 de la Ley 115 de 1994. Un miembro propone inscribirse como representante de los educadores; otro dice que la red no tiene ninguna vía para participar."
+  },
+  {
+   "id": "C741",
+   "titulo": "Quién vigila la educación",
+   "texto": "En un debate de 11.° sobre el sistema educativo colombiano, los estudiantes preparan una infografía digital con la herramienta de diseño que enseña la docente de Tecnología. Un equipo escribe que la suprema inspección y vigilancia de la educación la ejerce cada rector en su colegio; otro equipo escribe que la ejerce el Congreso mediante debates de control. La docente les pide revisar el artículo 168 de la Ley 115 de 1994."
+  },
+  {
+   "id": "C742",
+   "titulo": "Un colegio privado sin Tecnología",
+   "texto": "Una familia que se traslada a Yopal descubre que un colegio privado de la ciudad no ofrece Tecnología e Informática en la básica secundaria. En una reunión de padres de la institución oficial donde trabaja la docente de Tecnología, la familia pregunta qué puede pasar con ese colegio. Un padre afirma que la Secretaría debe cancelarle de inmediato el reconocimiento oficial, sin más trámite; otro dice que el Estado no puede sancionar a un colegio privado."
+  },
+  {
+   "id": "C743",
+   "titulo": "Vacaciones donde la abuela",
+   "texto": "Un estudiante de 8.° de una institución oficial de Yopal pasa las vacaciones en casa de su abuela en Paz de Ariporo. Por un chat del curso de Tecnología, la docente se entera de que allí el niño está siendo obligado a trabajar en una finca y no lo dejan comunicarse con su madre. La docente activa la ruta y una colega duda sobre ante qué autoridad debe tramitarse la protección, porque el niño está matriculado y vive habitualmente en Yopal."
+  },
+  {
+   "id": "C744",
+   "titulo": "Un municipio sin defensor de familia",
+   "texto": "La docente de Tecnología apoya un proyecto de alfabetización digital en un municipio pequeño de Casanare donde no hay defensor de familia, pero sí comisario de familia. Allí conoce el caso de una niña abandonada por sus padres. Un funcionario de la alcaldía afirma que, como no hay defensor, el comisario puede asumir todas las funciones del defensor, incluida la declaratoria de adoptabilidad."
+  },
+  {
+   "id": "C745",
+   "titulo": "La estudiante que quiere ir sola",
+   "texto": "Después de una clase de ciudadanía digital, una estudiante de 15 años de 10.° le cuenta a la docente de Tecnología que en su casa la amenazan con quitarle el celular y encerrarla si sigue asistiendo al colegio. Le pregunta si ella misma puede pedir protección ante la comisaría de familia o si necesita que su madre, que es quien la tiene bajo su cuidado, haga la solicitud."
+  },
+  {
+   "id": "C747",
+   "titulo": "Un municipio sin secretaría de educación",
+   "texto": "Un docente de Tecnología trabaja en un municipio de Casanare que no tiene Secretaría de Educación propia. En una jornada pedagógica se discute quién puede ejercer la inspección y vigilancia en las escuelas del municipio. Un directivo afirma que el alcalde puede delegarla en los directores de núcleo; otro asegura que, sin secretaría municipal, solo el Ministerio de Educación puede ejercerla directamente."
+  },
+  {
+   "id": "C748",
+   "titulo": "Quién vigila a quién",
+   "texto": "Para una actividad de pensamiento computacional, la docente de Tecnología pide a los estudiantes de 9.° dibujar un diagrama jerárquico (un árbol) que muestre qué autoridad ejerce la inspección, vigilancia, control y asesoría sobre cuál, según el artículo 170 de la Ley 115 de 1994. Un equipo coloca a las instituciones educativas bajo el control directo del nivel nacional; otro las ubica bajo el nivel departamental."
+  },
+  {
+   "id": "C750",
+   "titulo": "La naturaleza del gasto en educación",
+   "texto": "En un proyecto de 11.° que integra Tecnología y Matemáticas, los estudiantes construyen en una hoja de cálculo un tablero con la inversión pública en educación de Yopal. Un estudiante clasifica esos recursos como gasto de funcionamiento ordinario sin ninguna naturaleza especial; la docente les pide revisar cómo los califica el artículo 174 de la Ley 115 de 1994."
+  },
+  {
+   "id": "C753",
+   "titulo": "La medida que ordena un cupo",
+   "texto": "La defensora de familia profirió una resolución con una medida de restablecimiento que obliga a la institución educativa a garantizar de inmediato el cupo y el acompañamiento a un niño de 10 años que estaba desescolarizado. La resolución señala la medida, su justificación, la forma de cumplirla y la periodicidad de su evaluación. El rector, en reunión con la docente de Tecnología, dice que podrán cumplirla el próximo año lectivo, cuando haya un cupo disponible."
+  },
+  {
+   "id": "C755",
+   "titulo": "El docente recién nombrado",
+   "texto": "Un ingeniero de sistemas acaba de posesionarse como docente de Tecnología e Informática en una institución oficial de Yopal, donde enseña en la básica secundaria y la media. En la inducción pregunta a qué fondo puede quedar afiliado para sus prestaciones sociales. Un compañero le dice que debe afiliarse a un fondo privado de pensiones que él escoja; otro, que esas prestaciones las paga directamente el rector con recursos del colegio."
+  },
+  {
+   "id": "C757",
+   "titulo": "Una resolución de una sola línea",
+   "texto": "La madre de un estudiante de 4.° le muestra a la docente de Tecnología la resolución que le entregó la comisaría de familia en el proceso de restablecimiento de derechos de su hijo. El documento solo dice cuál es la decisión, sin relatar los hechos, sin analizar las pruebas y sin mencionar las normas en que se apoya. La madre pregunta si así debe ser un fallo; una vecina le dijo que basta con que diga qué se decidió."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F69",
+   "familia": "NOR-SERV",
+   "titulo": "Inspección y vigilancia de la educación (Ley 115, arts. 168 a 172)",
+   "lectura": "El artículo 168 de la Ley 115 de 1994 dispone que el Estado ejerce, a través del Presidente de la República, la suprema inspección y vigilancia de la educación, y que la ejecuta mediante un proceso de evaluación y un cuerpo técnico que apoye, fomente y dignifique la educación; el Presidente o su delegado puede sancionar a los establecimientos, previo el correspondiente proceso y cuando encuentre mérito, con amonestación pública, suspensión o cancelación del reconocimiento oficial. El artículo 169 le permite delegar esas funciones en el Ministro de Educación Nacional, los gobernadores y los alcaldes. El artículo 170 escalona la inspección, vigilancia, control y asesoría: la Nación sobre los departamentos y el Distrito Capital, los departamentos sobre los distritos y municipios, y estos sobre las instituciones educativas. Según el artículo 171, gobernadores y alcaldes la ejercen a través de las secretarías de educación y, donde no exista secretaría, el alcalde puede delegarla en los directores de núcleo. El artículo 172 crea un cuerpo técnico de supervisores en los niveles nacional, departamental y distrital, con funciones en especial curriculares y pedagógicas, ejercidas de manera descentralizada.",
+   "puntos": [
+    "Suprema inspección y vigilancia: el Presidente; se ejecuta con evaluación y un cuerpo técnico.",
+    "Delegación posible en el Ministro de Educación, los gobernadores y los alcaldes.",
+    "Escalones: Nación → departamentos y D.C. → distritos y municipios → instituciones.",
+    "Supervisores en los niveles nacional, departamental y distrital: funciones en especial curriculares y pedagógicas, de manera descentralizada."
+   ],
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "el Estado ejercerá a través del Presidente de la República, la suprema inspección y vigilancia de la Educación",
+     "ubicacion": "Ley 115 de 1994, art. 168"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "el Presidente de la República podrá delegar en el Ministro de Educación Nacional, en los Gobernadores y en los Alcaldes, el ejercicio de las funciones de inspección y vigilancia previstas en esta Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 169"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "existirá un cuerpo técnico de supervisores en los niveles nacional, departamental y distrital, quienes cumplirán las funciones propias de su cargo, en especial las curriculares y pedagógicas, de manera descentralizada.",
+     "ubicacion": "Ley 115 de 1994, art. 172"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q865",
+   "caso": "C739",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Convocatoria y propósito del Foro Educativo Nacional",
+   "enunciado": "Según el artículo 167 de la Ley 115 de 1994, las recomendaciones del foro departamental llegan al nivel nacional porque",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el Congreso las recibe directamente de cada foro departamental y las tramita como proyectos de ley.",
+     "j": "Es incorrecta. Es la idea del primer colega. El artículo 167 no envía las recomendaciones al Congreso: dispone que el Foro Educativo Nacional las agrupe y elabore propuestas a la JUNE y a las autoridades nacionales."
+    },
+    {
+     "l": "B",
+     "t": "cada secretaría departamental organiza un foro nacional cuando considera que el tema lo amerita.",
+     "j": "Es incorrecta. Es la idea del segundo colega. El artículo 167 no deja el foro nacional a la iniciativa de las secretarías departamentales; quien lo convoca y preside es el Ministerio de Educación Nacional, y debe hacerlo anualmente."
+    },
+    {
+     "l": "C",
+     "t": "el Ministerio convoca cada año un foro nacional que las agrupa y elabora propuestas a la JUNE.",
+     "j": "Es correcta. El artículo 167 ordena que el Ministerio de Educación Nacional convoque y presida anualmente un Foro Educativo Nacional que agrupe las recomendaciones de los foros departamentales y elabore propuestas a la JUNE y a las autoridades nacionales."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La palabra clave del enunciado es «llegan al nivel nacional». El artículo 167 de la Ley 115 de 1994 crea el mecanismo: el Ministerio de Educación Nacional convoca y preside anualmente un Foro Educativo Nacional que agrupa las recomendaciones de los foros departamentales y elabora propuestas a la Junta Nacional de Educación (JUNE) y a las autoridades nacionales. Por eso las recomendaciones de Casanare no van directo al Congreso ni dependen de que una secretaría departamental decida organizar un foro nacional. En la CNSC, recuerde la cadena de los foros: municipales, departamentales y nacional, con convocatoria anual y propuestas a la JUNE.",
+   "fuente": "Ley 115 de 1994, art. 167",
+   "consejo": "Foro Educativo Nacional: lo convoca y preside el MEN cada año; agrupa lo departamental y propone a la JUNE.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "El Ministerio de Educación Nacional convocará y presidirá anualmente un Foro Educativo Nacional que agrupe las recomendaciones de los foros departamentales y elabore propuestas a la Junta Nacional de Educación, June y a las autoridades nacionales.",
+     "ubicacion": "Ley 115 de 1994, art. 167"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q866",
+   "caso": "C740",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Participación en el Foro Educativo Nacional",
+   "enunciado": "De acuerdo con el artículo 167 de la Ley 115 de 1994, la vía que tiene la red para participar en el foro es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ser invitada por la Junta Nacional de Educación, como organización que tiene relación con la educación.",
+     "j": "Es correcta. El parágrafo del artículo 167 dispone que podrán participar representantes de las organizaciones que tengan relación con la educación a nivel nacional, por invitación de la Junta. Esa es la vía de una red nacional de docentes que no figura en la lista."
+    },
+    {
+     "l": "B",
+     "t": "inscribirse ante el Ministerio como el representante de los educadores, que es la silla que le corresponde.",
+     "j": "Es incorrecta. Es la propuesta del primer miembro. El artículo 167 dice que el representante de los educadores es designado por la asociación sindical de educadores que acredite mayor número de afiliados; una red académica no ocupa esa silla por inscripción."
+    },
+    {
+     "l": "C",
+     "t": "ninguna, porque al foro solo asisten los integrantes de la lista y los miembros de la Junta Nacional.",
+     "j": "Es incorrecta. Es la idea del segundo miembro, una verdad a medias: los miembros de la JUNE asisten por derecho propio, pero el mismo parágrafo permite participar a organizaciones relacionadas con la educación a nivel nacional cuando la Junta las invita."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Este ítem exige leer dos condiciones del artículo 167 de la Ley 115 de 1994. Primero, la lista de participantes fija quién ocupa cada silla: el representante de los educadores lo designa la asociación sindical con mayor número de afiliados, no una red que se inscribe. Segundo, el parágrafo agrega que los miembros de la JUNE asisten por derecho propio y que podrán participar representantes de organizaciones relacionadas con la educación a nivel nacional, por invitación de la Junta. Así, la red sí tiene una vía, pero es la invitación de la JUNE. En la CNSC, revise los parágrafos: allí suelen estar las excepciones que deciden el caso.",
+   "fuente": "Ley 115 de 1994, art. 167, parágrafo",
+   "consejo": "Foro nacional: la JUNE asiste por derecho propio; otras organizaciones nacionales, por invitación de la Junta.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Podrán participar representantes de las organizaciones que tengan relación con la educación a nivel nacional, por invitación de la Junta.",
+     "ubicacion": "Ley 115 de 1994, art. 167, parágrafo"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Un representante de los educadores, designado por la asociación sindical de educadores que acredite mayor número de afiliados.",
+     "ubicacion": "Ley 115 de 1994, art. 167"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q867",
+   "caso": "C741",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Titular y forma de la suprema inspección y vigilancia",
+   "enunciado": "Según el artículo 168 de la Ley 115 de 1994, la infografía debe decir que la suprema inspección y vigilancia de la educación",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la ejerce el Congreso, mediante debates de control político a las autoridades del sector educativo.",
+     "j": "Es incorrecta. Es la versión del segundo equipo. El artículo 168 no asigna esa función al Congreso; dispone que el Estado la ejerce a través del Presidente de la República, mediante un proceso de evaluación y un cuerpo técnico."
+    },
+    {
+     "l": "B",
+     "t": "la ejerce el Presidente, mediante un proceso de evaluación y un cuerpo técnico que apoye la educación.",
+     "j": "Es correcta. El artículo 168 establece que el Estado ejercerá a través del Presidente de la República la suprema inspección y vigilancia de la educación, y que la ejecutará mediante un proceso de evaluación y un cuerpo técnico que apoye, fomente y dignifique la educación."
+    },
+    {
+     "l": "C",
+     "t": "la ejerce cada rector, mediante la autoevaluación institucional y el seguimiento al plan de estudios.",
+     "j": "Es incorrecta. Es la versión del primer equipo. El rector dirige su institución, pero el artículo 168 reserva la suprema inspección y vigilancia al Estado a través del Presidente de la República, no a cada establecimiento."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 168 de la Ley 115 de 1994 desarrolla la obligación constitucional de inspección y vigilancia: el Estado la ejerce a través del Presidente de la República, vela por el cumplimiento de los fines de la educación y ejecuta esa función mediante un proceso de evaluación y un cuerpo técnico que apoye, fomente y dignifique la educación. Además, debe exigir el cumplimiento de lo referente a áreas obligatorias y fundamentales. Ni el Congreso ni cada rector son titulares de esa suprema inspección. La palabra «suprema» del enunciado es la pista: en la CNSC, asocie la suprema inspección y vigilancia con el Presidente de la República.",
+   "fuente": "Ley 115 de 1994, art. 168",
+   "consejo": "Suprema inspección y vigilancia: el Presidente; se ejecuta con evaluación y un cuerpo técnico que apoye la educación.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "el Estado ejercerá a través del Presidente de la República, la suprema inspección y vigilancia de la Educación",
+     "ubicacion": "Ley 115 de 1994, art. 168"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Ejecutará esa función a través de un proceso de evaluación y un cuerpo técnico que apoye, fomente y dignifique la educación.",
+     "ubicacion": "Ley 115 de 1994, art. 168"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q868",
+   "caso": "C742",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Sanciones a establecimientos en ejercicio de la inspección y vigilancia",
+   "enunciado": "Con base en el artículo 168 de la Ley 115 de 1994, lo que procede frente al colegio privado es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "se le cancele de inmediato el reconocimiento oficial, porque omitir un área obligatoria no exige trámite.",
+     "j": "Es incorrecta. Es la idea del primer padre. La cancelación del reconocimiento oficial sí está prevista, pero el artículo 168 la condiciona a que exista el correspondiente proceso y a que la autoridad encuentre mérito; no procede de inmediato y sin trámite."
+    },
+    {
+     "l": "B",
+     "t": "no se le aplique sanción alguna, porque la inspección del Estado recae solo sobre los colegios oficiales.",
+     "j": "Es incorrecta. Es la idea del segundo padre. El artículo 168 habla de aplicar sanciones a los establecimientos educativos y de exigir el cumplimiento de las áreas obligatorias, sin limitar la inspección a los colegios oficiales."
+    },
+    {
+     "l": "C",
+     "t": "previo el proceso y si hay mérito, se le aplique amonestación pública, suspensión o cancelación del reconocimiento.",
+     "j": "Es correcta. El artículo 168 permite al Presidente o a su delegado aplicar a los establecimientos educativos, previo el correspondiente proceso y cuando encuentre mérito, las sanciones de amonestación pública, suspensión o cancelación del reconocimiento oficial."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El caso combina dos ideas del artículo 168 de la Ley 115 de 1994. La primera: el Estado debe velar y exigir el cumplimiento de las disposiciones sobre áreas obligatorias y fundamentales, y Tecnología e Informática es una de ellas; por eso sí hay lugar a actuar frente a un colegio privado. La segunda: el Presidente o su delegado puede aplicar amonestación pública, suspensión o cancelación del reconocimiento oficial, pero solo previo el correspondiente proceso y cuando encuentre mérito. Los distractores fallan en una de las dos condiciones. En la CNSC, toda sanción exige debido proceso: desconfíe de las opciones que dicen «de inmediato» o «sin trámite».",
+   "fuente": "Ley 115 de 1994, art. 168",
+   "consejo": "Sanción a un establecimiento: previo proceso y con mérito; amonestación pública, suspensión o cancelación del reconocimiento.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "previo el correspondiente proceso y cuando encuentre mérito para ello, las sanciones de amonestación pública, suspensión o cancelación del reconocimiento oficial.",
+     "ubicacion": "Ley 115 de 1994, art. 168"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "velará y exigirá el cumplimiento de las disposiciones referentes a áreas obligatorias y fundamentales",
+     "ubicacion": "Ley 115 de 1994, art. 168"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q869",
+   "caso": "C743",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Competencia territorial de las autoridades administrativas",
+   "enunciado": "Según el artículo 97 de la Ley 1098 de 2006, la autoridad competente para conocer de la situación del estudiante es la",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "del lugar donde tiene su residencia habitual y su matrícula, es decir, una autoridad de Yopal.",
+     "j": "Es incorrecta. Es la duda de la colega. La última residencia solo cuenta, según el artículo 97, cuando el niño se encuentra fuera del país; si está en Colombia, la regla es el lugar donde se encuentra en ese momento."
+    },
+    {
+     "l": "B",
+     "t": "del lugar donde se encuentra el niño en este momento, es decir, una autoridad de Paz de Ariporo.",
+     "j": "Es correcta. El artículo 97 dispone que será competente la autoridad del lugar donde se encuentre el niño, la niña o el adolescente. Como el estudiante está en Paz de Ariporo, allí está la autoridad competente."
+    },
+    {
+     "l": "C",
+     "t": "que escoja la docente que hizo el reporte, sea la de Yopal o la del lugar donde ocurren los hechos.",
+     "j": "Es incorrecta. La competencia no depende de quien reporta. El artículo 97 la fija de manera objetiva en la autoridad del lugar donde se encuentre el niño; quien reporta no elige la autoridad."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 97 de la Ley 1098 de 2006 resuelve la competencia territorial con una regla simple: es competente la autoridad del lugar donde se encuentre el niño, la niña o el adolescente. Solo cuando está fuera del país se acude a la autoridad del lugar de su última residencia en el territorio nacional. En el caso, el estudiante vive en Yopal, pero se encuentra en Paz de Ariporo, donde está siendo vulnerado; por eso la competente es la autoridad de ese municipio. La palabra clave es «se encuentre». En la CNSC, la protección sigue al niño: actúa la autoridad que puede llegar a él más rápido.",
+   "fuente": "Ley 1098 de 2006, art. 97",
+   "consejo": "Competencia territorial: la autoridad del lugar donde se encuentre el niño; si está fuera del país, la de su última residencia.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Será competente la autoridad del lugar donde se encuentre el niño, la niña o el adolescente",
+     "ubicacion": "Ley 1098 de 2006, art. 97"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "cuando se encuentre fuera del país, será competente la autoridad del lugar en donde haya tenido su última residencia dentro del territorio nacional.",
+     "ubicacion": "Ley 1098 de 2006, art. 97"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q870",
+   "caso": "C744",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Competencia subsidiaria y declaratoria de adoptabilidad",
+   "enunciado": "De acuerdo con el artículo 98 de la Ley 1098 de 2006, la afirmación del funcionario de la alcaldía",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "es correcta, porque sin defensor de familia todas sus funciones pasan al comisario, adoptabilidad incluida.",
+     "j": "Es incorrecta. Repite el error del funcionario. Es cierto que el comisario asume las funciones del defensor donde este no existe, pero el mismo artículo 98 reserva la declaratoria de adoptabilidad exclusivamente al defensor de familia."
+    },
+    {
+     "l": "B",
+     "t": "es incorrecta, porque sin defensor de familia sus funciones pasan al inspector de policía y no al comisario.",
+     "j": "Es incorrecta. Confunde el orden de la subsidiariedad. El inspector de policía solo asume las funciones en ausencia del comisario; en este municipio sí hay comisario, de modo que él cumple las funciones del defensor."
+    },
+    {
+     "l": "C",
+     "t": "es incorrecta en parte, porque el comisario asume las funciones, pero la adoptabilidad es solo del defensor.",
+     "j": "Es correcta. El artículo 98 dispone que, donde no haya defensor, sus funciones las cumple el comisario de familia; pero aclara que la declaratoria de adoptabilidad corresponde exclusivamente al defensor de familia."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 98 de la Ley 1098 de 2006 regula la competencia subsidiaria en dos escalones: donde no hay defensor de familia, sus funciones las cumple el comisario de familia; en ausencia de este último, corresponden al inspector de policía. Pero el mismo artículo fija una excepción: la declaratoria de adoptabilidad corresponde exclusivamente al defensor de familia. Por eso el funcionario acierta en la regla general y se equivoca en la excepción. El distractor del inspector salta un escalón, porque en el municipio sí hay comisario. En la CNSC, busque las palabras «exclusivamente» o «en todo caso»: marcan los límites de una regla general.",
+   "fuente": "Ley 1098 de 2006, art. 98",
+   "consejo": "Sin defensor: comisario; sin comisario: inspector de policía. La adoptabilidad, exclusivamente el defensor.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En los municipios donde no haya defensor de familia, las funciones que este Código le atribuye serán cumplidas por el comisario de familia.",
+     "ubicacion": "Ley 1098 de 2006, art. 98"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "La declaratoria de adoptabilidad del niño, niña o adolescente corresponde exclusivamente al defensor de familia.",
+     "ubicacion": "Ley 1098 de 2006, art. 98"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q871",
+   "caso": "C745",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 1,
+   "competencia": "Quién puede solicitar la protección de derechos",
+   "enunciado": "Según el artículo 99 de la Ley 1098 de 2006, sobre quién puede pedir la protección, la docente debe aclararle a la estudiante que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ella misma puede solicitar directamente la protección de sus derechos ante la comisaría de familia.",
+     "j": "Es correcta. El artículo 99 dispone que la protección la pueden solicitar el representante legal o quien tenga al niño bajo su cuidado, y agrega que también podrá hacerlo directamente el niño, niña o adolescente."
+    },
+    {
+     "l": "B",
+     "t": "solo su madre, como persona que la tiene bajo su cuidado, puede solicitar la protección ante la comisaría.",
+     "j": "Es incorrecta. Es una verdad a medias: la madre sí puede solicitarla, según el artículo 99, pero la norma no la convierte en la única; la misma disposición permite que lo haga directamente la adolescente."
+    },
+    {
+     "l": "C",
+     "t": "debe esperar a cumplir la mayoría de edad para solicitar por sí misma la protección ante la comisaría.",
+     "j": "Es incorrecta. El artículo 99 no exige mayoría de edad para pedir protección; al contrario, reconoce expresamente que el niño, niña o adolescente puede hacer la solicitud directamente ante la autoridad."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 99 de la Ley 1098 de 2006 regula cómo inicia la actuación administrativa. Pueden solicitar la protección de los derechos ante el defensor o el comisario de familia, o en su defecto ante el inspector de policía, el representante legal del niño o la persona que lo tenga bajo su cuidado o custodia; y la norma agrega que también podrá hacerlo directamente el niño, niña o adolescente. Por eso la estudiante de 15 años puede acudir ella misma. Esto no exime a la docente de activar la ruta de su institución. En la CNSC, recuerde que los niños son titulares de derechos y pueden pedir su protección por sí mismos.",
+   "fuente": "Ley 1098 de 2006, art. 99",
+   "consejo": "La protección la piden el representante, quien cuida al niño o directamente el niño, niña o adolescente.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "También podrá hacerlo directamente el niño, niña o adolescente.",
+     "ubicacion": "Ley 1098 de 2006, art. 99"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "El representante legal del niño, niña o adolescente, o la persona que lo tenga bajo su cuidado o custodia, podrá solicitar, ante el defensor o comisario de familia o en su defecto ante el inspector de policía, la protección de los derechos de aquel.",
+     "ubicacion": "Ley 1098 de 2006, art. 99"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q873",
+   "caso": "C747",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Delegación local de la inspección y vigilancia",
+   "enunciado": "Con base en los artículos 169 y 171 de la Ley 115 de 1994, en ese municipio la inspección y vigilancia",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "solo puede ejercerla el Ministerio de Educación, porque sin secretaría municipal no hay autoridad local.",
+     "j": "Es incorrecta. Es la idea del segundo directivo. El artículo 171 prevé justamente el caso de los municipios sin Secretaría de Educación y permite al alcalde delegar la función; no la traslada de forma exclusiva al Ministerio."
+    },
+    {
+     "l": "B",
+     "t": "puede delegarla el alcalde en los directores de núcleo, ya que el municipio no tiene Secretaría de Educación.",
+     "j": "Es correcta. El artículo 171 dispone que en los municipios donde no exista Secretaría de Educación, el alcalde podrá delegar la función de inspección y vigilancia en los directores de núcleo del correspondiente municipio."
+    },
+    {
+     "l": "C",
+     "t": "puede delegarla el alcalde en los rectores, para que cada uno inspeccione y vigile a su propia institución.",
+     "j": "Es incorrecta. Acierta en que el alcalde puede delegar, pero se equivoca en el destinatario: el artículo 171 habla de los directores de núcleo, no de los rectores, que además serían vigilados por sí mismos."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso exige encadenar dos artículos de la Ley 115 de 1994. El artículo 169 permite al Presidente delegar la inspección y vigilancia en el Ministro de Educación, los gobernadores y los alcaldes. El artículo 171 explica cómo la ejercen gobernadores y alcaldes: a través de las secretarías de educación u organismos que hagan sus veces; y donde no exista Secretaría de Educación, el alcalde podrá delegarla en los directores de núcleo del municipio. Por eso la respuesta no es el Ministerio ni los rectores. En la CNSC, cuando el caso dice «no existe» una instancia, busque la regla que la norma prevé para esa ausencia.",
+   "fuente": "Ley 115 de 1994, arts. 169 y 171",
+   "consejo": "Sin Secretaría de Educación municipal, el alcalde puede delegar la inspección y vigilancia en los directores de núcleo.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "En los municipios donde no exista Secretaría de Educación, el Alcalde podrá delegar la función de inspección y vigilancia en los directores de núcleo del correspondiente municipio.",
+     "ubicacion": "Ley 115 de 1994, art. 171"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "el Presidente de la República podrá delegar en el Ministro de Educación Nacional, en los Gobernadores y en los Alcaldes, el ejercicio de las funciones de inspección y vigilancia previstas en esta Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 169"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q874",
+   "caso": "C748",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Niveles de la inspección, vigilancia, control y asesoría",
+   "enunciado": "Según el artículo 170 de la Ley 115 de 1994, en el diagrama las instituciones educativas deben quedar bajo",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "las autoridades del nivel nacional, que ejercen directamente esas funciones sobre cada institución.",
+     "j": "Es incorrecta. Es la versión del primer equipo. El artículo 170 ubica al nivel nacional sobre las autoridades departamentales y del Distrito Capital, no directamente sobre cada institución educativa."
+    },
+    {
+     "l": "B",
+     "t": "las autoridades del nivel departamental, que ejercen esas funciones sobre cada institución educativa.",
+     "j": "Es incorrecta. Es la versión del segundo equipo. Según el artículo 170, el nivel departamental ejerce esas funciones sobre las autoridades de orden distrital y municipal, no directamente sobre las instituciones."
+    },
+    {
+     "l": "C",
+     "t": "las autoridades del orden distrital y municipal, que ejercen esas funciones sobre cada institución.",
+     "j": "Es correcta. El artículo 170 dispone que el nivel nacional actúa sobre el departamental y el Distrito Capital, el departamental sobre el distrital y municipal, y estas últimas autoridades sobre las instituciones educativas."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 170 de la Ley 115 de 1994 describe una cadena escalonada para las funciones de inspección, vigilancia, control y asesoría: las autoridades del nivel nacional las ejercen sobre las del nivel departamental y del Distrito Capital; las del nivel departamental, sobre las de orden distrital y municipal; y estas últimas, sobre las instituciones educativas. Representado como un árbol, cada nodo vigila solo al nivel inmediatamente inferior, y las instituciones son las hojas que dependen del nivel distrital o municipal. Los distractores saltan niveles. En la CNSC, piense en la descentralización: cada nivel controla al siguiente, no a todos los de abajo.",
+   "fuente": "Ley 115 de 1994, art. 170",
+   "consejo": "Nación → departamentos y D.C. → distritos y municipios → instituciones educativas.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "por las autoridades del nivel departamental sobre las de orden distrital y municipal y por estas últimas sobre las instituciones educativas.",
+     "ubicacion": "Ley 115 de 1994, art. 170"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q876",
+   "caso": "C750",
+   "familia": "NOR-SERV",
+   "dificultad": 1,
+   "competencia": "Naturaleza de los recursos financieros de la educación",
+   "enunciado": "Según el artículo 174 de la Ley 115 de 1994, en el tablero los recursos que se destinan a la educación deben clasificarse como",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "gasto de funcionamiento ordinario, igual que cualquier otro gasto corriente de la administración municipal.",
+     "j": "Es incorrecta. Es la clasificación del estudiante. El artículo 174 no deja esos recursos como un gasto corriente cualquiera: les da una naturaleza específica al considerarlos gasto público social."
+    },
+    {
+     "l": "B",
+     "t": "inversión privada de las familias, porque son ellas las que financian la matrícula de sus hijos.",
+     "j": "Es incorrecta. El caso trata de inversión pública, y el artículo 173 dice que la educación estatal se financia con recursos públicos nacionales y aportes de las entidades territoriales, no con la inversión de las familias."
+    },
+    {
+     "l": "C",
+     "t": "gasto público social, que es la naturaleza que la ley les da a los recursos de la educación.",
+     "j": "Es correcta. El artículo 174 dispone literalmente que los recursos financieros que se destinen a la educación se consideran gasto público social; esa es la categoría que debe aparecer en el tablero de los estudiantes."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 174 de la Ley 115 de 1994 es breve y directo: los recursos financieros que se destinen a la educación se consideran gasto público social. El artículo 173, por su parte, señala que la educación estatal se financia con el situado fiscal, con los demás recursos públicos nacionales dispuestos en la ley y con el aporte de departamentos, distritos y municipios. Por eso el tablero no debe tratar esos recursos como un gasto corriente cualquiera ni como inversión de las familias. El proyecto integra Tecnología y Matemáticas, pero la clasificación sale de la norma. En la CNSC, recuerde la fórmula exacta: educación igual a gasto público social.",
+   "fuente": "Ley 115 de 1994, arts. 173 y 174",
+   "consejo": "Los recursos financieros destinados a la educación se consideran gasto público social.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los recursos financieros que se destinen a la educación se consideran gasto público social.",
+     "ubicacion": "Ley 115 de 1994, art. 174"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación estatal se financia con los recursos del situado fiscal, con los demás recursos públicos nacionales dispuestos en la ley, más el aporte de los departamentos, los distritos y los municipios",
+     "ubicacion": "Ley 115 de 1994, art. 173"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q879",
+   "caso": "C753",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Contenido y fuerza obligatoria del fallo de restablecimiento",
+   "enunciado": "Según el artículo 101 de la Ley 1098 de 2006, frente a lo que propone el rector, la institución debe",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cumplir la medida desde el año lectivo siguiente, porque la resolución no puede alterar la planeación de cupos.",
+     "j": "Es incorrecta. Es la propuesta del rector. El artículo 101 dispone que la resolución obliga a las autoridades prestadoras de servicios requeridos para la ejecución inmediata de la medida; aplazarla al año siguiente desconoce esa obligación."
+    },
+    {
+     "l": "B",
+     "t": "cumplir la medida de inmediato, porque la resolución obliga a quienes prestan los servicios para ejecutarla.",
+     "j": "Es correcta. El artículo 101 establece que la resolución obliga a los particulares y a las autoridades prestadoras de servicios requeridos para la ejecución inmediata de la medida. La institución presta el servicio educativo que la medida requiere."
+    },
+    {
+     "l": "C",
+     "t": "pedir primero que se complete la resolución, porque le falta indicar la forma y la periodicidad de su evaluación.",
+     "j": "Es incorrecta. Es un requisito real del artículo 101 aplicado al caso equivocado: la resolución debe señalar la medida, su justificación, su forma de cumplimiento y la periodicidad de su evaluación, y el caso dice que ya los contiene."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 101 de la Ley 1098 de 2006 regula el contenido del fallo: debe sintetizar los hechos, examinar críticamente las pruebas y dar los fundamentos jurídicos; y si contiene una medida de restablecimiento, debe señalarla concretamente, justificarla e indicar su forma de cumplimiento y la periodicidad de su evaluación. El caso dice que la resolución cumple esos requisitos, de modo que no hay nada que completar. Además, el artículo agrega que la resolución obliga a los particulares y a las autoridades prestadoras de servicios requeridos para la ejecución inmediata de la medida. En la CNSC, el colegio no negocia los plazos de una medida de protección: la ejecuta.",
+   "fuente": "Ley 1098 de 2006, art. 101",
+   "consejo": "La resolución de restablecimiento obliga a particulares y prestadores de servicios a ejecutar de inmediato la medida.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "La resolución obliga a los particulares y a las autoridades prestadoras de servicios requeridos para la ejecución inmediata de la medida.",
+     "ubicacion": "Ley 1098 de 2006, art. 101"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Cuando contenga una medida de restablecimiento deberá señalarla concretamente, explicar su justificación e indicar su forma de cumplimiento, la periodicidad de su evaluación",
+     "ubicacion": "Ley 1098 de 2006, art. 101"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q881",
+   "caso": "C755",
+   "familia": "NOR-SERV",
+   "dificultad": 1,
+   "competencia": "Afiliación de los docentes oficiales al Fondo del Magisterio",
+   "enunciado": "Según el artículo 176 de la Ley 115 de 1994, al docente recién nombrado se le debe responder que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "debe afiliarse al fondo privado de pensiones que él escoja, porque la ley no prevé un fondo para el magisterio.",
+     "j": "Es incorrecta. Es la idea del primer compañero. El artículo 176 sí prevé un fondo específico: los docentes de establecimientos oficiales podrán ser afiliados al Fondo Nacional de Prestaciones Sociales del Magisterio."
+    },
+    {
+     "l": "B",
+     "t": "puede ser afiliado al Fondo Nacional de Prestaciones Sociales del Magisterio, por ser docente oficial.",
+     "j": "Es correcta. El artículo 176 dispone que los docentes que laboran en establecimientos públicos educativos oficiales de preescolar, básica y media podrán ser afiliados al Fondo Nacional de Prestaciones Sociales del Magisterio."
+    },
+    {
+     "l": "C",
+     "t": "sus prestaciones las paga directamente el rector, con los recursos propios que administra la institución.",
+     "j": "Es incorrecta. Es la idea del segundo compañero. La ley no asigna al rector el pago de prestaciones; el artículo 176 remite al Fondo Nacional de Prestaciones Sociales del Magisterio y el artículo 179 asigna el trámite a los FER."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 176 de la Ley 115 de 1994 regula la afiliación al Fondo Nacional de Prestaciones Sociales del Magisterio: los docentes que laboran en establecimientos públicos educativos oficiales en preescolar, básica primaria y secundaria y media podrán ser afiliados a ese fondo. El docente nombrado en Yopal enseña en básica secundaria y media de una institución oficial, de modo que está cubierto por la norma. Ni un fondo privado escogido libremente ni el rector aparecen en esta disposición. En la CNSC, asocie al docente oficial con el Fondo Nacional de Prestaciones Sociales del Magisterio, y a los FER de las secretarías con el trámite de esas prestaciones.",
+   "fuente": "Ley 115 de 1994, art. 176",
+   "consejo": "Docentes oficiales de preescolar, básica y media: podrán ser afiliados al Fondo Nacional de Prestaciones Sociales del Magisterio.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los docentes que laboran en los establecimientos públicos educativos oficiales en los niveles de preescolar, de educación básica en los ciclos de primaria y secundaria y de educación media, podrán ser afiliados al Fondo Nacional de Prestaciones Sociales del Magisterio.",
+     "ubicacion": "Ley 115 de 1994, art. 176"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q883",
+   "caso": "C757",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Contenido mínimo de la resolución que decide el proceso",
+   "enunciado": "Según el artículo 101 de la Ley 1098 de 2006, la resolución que recibió la madre debía contener",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la decisión adoptada y la firma de la autoridad, porque el análisis de las pruebas queda en el expediente.",
+     "j": "Es incorrecta. Es la idea de la vecina. El artículo 101 no se conforma con la decisión: exige que la resolución misma contenga la síntesis de los hechos, el examen crítico de las pruebas y los fundamentos jurídicos."
+    },
+    {
+     "l": "B",
+     "t": "una síntesis de los hechos, el examen crítico de las pruebas y los fundamentos jurídicos de la decisión.",
+     "j": "Es correcta. El artículo 101 dispone literalmente que la resolución deberá contener una síntesis de los hechos en que se funda, el examen crítico de las pruebas y los fundamentos jurídicos de la decisión."
+    },
+    {
+     "l": "C",
+     "t": "la decisión adoptada y los fundamentos jurídicos, porque los hechos y las pruebas solo se relatan en la audiencia.",
+     "j": "Es incorrecta. Es una verdad a medias: los fundamentos jurídicos sí son obligatorios, pero el artículo 101 exige además, en la propia resolución, la síntesis de los hechos y el examen crítico de las pruebas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 101 de la Ley 1098 de 2006 fija el contenido mínimo del fallo: la resolución deberá contener una síntesis de los hechos en que se funda, el examen crítico de las pruebas y los fundamentos jurídicos de la decisión. Si contiene una medida de restablecimiento, además debe señalarla concretamente, justificarla e indicar su forma de cumplimiento y la periodicidad de su evaluación. Una resolución que solo enuncia la decisión no permite a la familia entender por qué se decidió ni controvertirla. Los distractores dejan por fuera uno o dos de los tres elementos. En la CNSC, la motivación de las decisiones es parte del debido proceso.",
+   "fuente": "Ley 1098 de 2006, art. 101",
+   "consejo": "El fallo contiene: síntesis de hechos, examen crítico de pruebas y fundamentos jurídicos.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "La resolución deberá contener una síntesis de los hechos en que se funda, el examen crítico de las pruebas y los fundamentos jurídicos de la decisión.",
+     "ubicacion": "Ley 1098 de 2006, art. 101"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K137",
+   "ficha": "F69",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Delegación de la inspección y vigilancia por el Presidente",
+   "enunciado": "Según el artículo 169 de la Ley 115 de 1994, el Presidente de la República puede delegar el ejercicio de las funciones de inspección y vigilancia en",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "los rectores y los consejos directivos de las instituciones educativas oficiales y privadas.",
+     "j": "Es incorrecta. El artículo 169 no menciona a rectores ni a consejos directivos como delegatarios; además, según el artículo 170, las instituciones educativas son vigiladas, no las que ejercen esta función sobre otras."
+    },
+    {
+     "l": "B",
+     "t": "el Ministro de Educación Nacional, los gobernadores y los alcaldes, en los términos de la Constitución.",
+     "j": "Es correcta. El artículo 169 dispone que, en los términos del artículo 211 de la Constitución, el Presidente podrá delegar en el Ministro de Educación Nacional, en los gobernadores y en los alcaldes el ejercicio de esas funciones."
+    },
+    {
+     "l": "C",
+     "t": "la Junta Nacional de Educación y las juntas departamentales y municipales de educación del país.",
+     "j": "Es incorrecta. Las juntas de educación son órganos de asesoría y propuesta; el artículo 169 no las nombra como delegatarias de la inspección y vigilancia, que solo puede delegarse en el Ministro, los gobernadores y los alcaldes."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 169 de la Ley 115 de 1994 desarrolla el artículo 211 de la Constitución y permite al Presidente de la República delegar las funciones de inspección y vigilancia en tres autoridades: el Ministro de Educación Nacional, los gobernadores y los alcaldes. Luego, el artículo 171 explica que gobernadores y alcaldes pueden ejercerla a través de las secretarías de educación. Ni los rectores ni las juntas de educación figuran como delegatarios: los primeros dirigen las instituciones vigiladas y las segundas asesoran y proponen. En la CNSC, distinga los órganos de inspección y vigilancia de los órganos consultivos, aunque ambos pertenezcan a la organización del servicio educativo.",
+   "fuente": "Ley 115 de 1994, art. 169",
+   "consejo": "El Presidente puede delegar la inspección y vigilancia en el Ministro de Educación, los gobernadores y los alcaldes.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "el Presidente de la República podrá delegar en el Ministro de Educación Nacional, en los Gobernadores y en los Alcaldes, el ejercicio de las funciones de inspección y vigilancia previstas en esta Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 169"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K138",
+   "ficha": "F69",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Niveles y funciones del cuerpo técnico de supervisores",
+   "enunciado": "Según el artículo 172 de la Ley 115 de 1994, el cuerpo técnico de supervisores existe en los niveles",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "nacional, departamental y distrital, con funciones en especial curriculares y pedagógicas, de manera descentralizada.",
+     "j": "Es correcta. El artículo 172 dispone que existirá un cuerpo técnico de supervisores en los niveles nacional, departamental y distrital, que cumplirá en especial funciones curriculares y pedagógicas, de manera descentralizada."
+    },
+    {
+     "l": "B",
+     "t": "nacional, departamental, distrital y municipal, con funciones en especial curriculares y pedagógicas, descentralizadas.",
+     "j": "Es incorrecta. Acierta en las funciones, pero agrega un nivel que la norma no menciona: el artículo 172 habla de los niveles nacional, departamental y distrital; en lo municipal, el artículo 171 prevé las secretarías o los directores de núcleo."
+    },
+    {
+     "l": "C",
+     "t": "nacional, departamental y distrital, con funciones en especial administrativas y financieras, de manera centralizada.",
+     "j": "Es incorrecta. Acierta en los niveles, pero cambia las funciones y la forma de ejercerlas: el artículo 172 dice que son en especial curriculares y pedagógicas y que se cumplen de manera descentralizada."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 172 de la Ley 115 de 1994 crea, para el ejercicio de la inspección y vigilancia, un cuerpo técnico de supervisores en los niveles nacional, departamental y distrital, que cumplen las funciones propias de su cargo, en especial las curriculares y pedagógicas, de manera descentralizada. El ítem es de dos condiciones: una opción falla en los niveles, al agregar el municipal, y otra falla en las funciones y en la forma, al decir administrativas, financieras y centralizadas. En la CNSC, compare cada parte de la opción con la norma, no solo la primera.",
+   "fuente": "Ley 115 de 1994, art. 172",
+   "consejo": "Supervisores: niveles nacional, departamental y distrital; funciones curriculares y pedagógicas, descentralizadas.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "existirá un cuerpo técnico de supervisores en los niveles nacional, departamental y distrital, quienes cumplirán las funciones propias de su cargo, en especial las curriculares y pedagógicas, de manera descentralizada.",
+     "ubicacion": "Ley 115 de 1994, art. 172"
+    }
+   ]
+  }
+ ]
+}

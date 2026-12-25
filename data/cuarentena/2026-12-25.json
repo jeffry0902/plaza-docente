@@ -1,0 +1,401 @@
+{
+ "id": "2026-12-25",
+ "fecha": "2026-12-25",
+ "motivo": "Verificación ciega 2026-12-25: posible falta de vigencia. Q872, Q877, Q878 y Q880 se basan en los arts. 100 y 102 de la Ley 1098 en su texto original de 2006 (fuentes/ trae esa edición); la Ley 1878 de 2018 modificó el trámite (término y prórroga). Q882, K135, K136 y la ficha F68 enseñan los FER y el situado fiscal (Ley 115, arts. 175 a 179), ligados a la Ley 60 de 1993, que la Ley 715 de 2001 derogó. Q877 además tuvo dos opciones defendibles con la norma vigente. Q875: el art. 172 de la Ley 115 (supervisores con carácter docente y sin cargos directivos simultáneos) choca con la Ley 715 de 2001, art. 39, que se refiere a «docentes directivos que se desempeñen como supervisores».",
+ "casos": [
+  {
+   "id": "C746",
+   "titulo": "Una audiencia de conciliación",
+   "texto": "La comisaría de familia de Yopal conoce el caso de un estudiante de 6.° cuyos padres separados discuten la custodia, un asunto que puede conciliarse. La docente de Tecnología, que es directora de grupo, escucha a la madre decir que la comisaría puede citar a conciliación cuando tenga espacio en la agenda, aunque pasen varios meses, y al padre decir que en estos casos no se cita a conciliación."
+  },
+  {
+   "id": "C751",
+   "titulo": "Un proceso que se demora",
+   "texto": "La comisaría de familia abrió de oficio una investigación de restablecimiento de derechos a favor de un estudiante de 7.° de la institución donde trabaja la docente de Tecnología, quien había reportado el caso. Han pasado cuatro meses desde la apertura, no se ha ampliado el término y todavía no hay fallo. La orientadora pregunta qué ocurre con el proceso."
+  },
+  {
+   "id": "C752",
+   "titulo": "La segunda prórroga",
+   "texto": "En un proceso de restablecimiento de derechos de una estudiante de 9.°, la defensora de familia pidió y obtuvo del director regional una ampliación del término para fallar. Al acercarse el final de esa ampliación, la defensora considera pedir otra para practicar una prueba adicional. La docente de Tecnología, citada como testigo, escucha en la sala de espera opiniones distintas sobre si eso es posible."
+  },
+  {
+   "id": "C754",
+   "titulo": "Una citación sin dirección",
+   "texto": "La defensoría de familia necesita citar al padre de un estudiante de 5.° en un proceso de restablecimiento de derechos, pero nadie conoce su dirección. Una madre de familia del curso le pide a la docente de Tecnología, que administra la página web del colegio, publicar allí la foto del niño y el aviso para encontrar al padre, porque así lo verá más gente."
+  },
+  {
+   "id": "C756",
+   "titulo": "El trámite de las prestaciones",
+   "texto": "La docente de Tecnología de una institución oficial de Yopal necesita adelantar una solicitud de prestaciones sociales que debe pagarse con cargo al Fondo Nacional de Prestaciones Sociales del Magisterio. Una colega le dice que la radique ante el consejo directivo del colegio; otra, que la tramite ante el Ministerio de Hacienda, porque es la entidad que hace los ajustes presupuestales. Ella revisa el artículo 179 de la Ley 115 de 1994."
+  },
+  {
+   "id": "C749",
+   "titulo": "El supervisor que quiere ser rector",
+   "texto": "Un supervisor del nivel departamental, que acompaña las prácticas curriculares de Tecnología en varios colegios de Casanare, recibe la propuesta de asumir también, al mismo tiempo, la rectoría de una institución de Yopal mientras se nombra un titular. Él cree que puede aceptar porque es docente de carrera; un colega opina que los supervisores no tienen carácter docente y por eso no pueden aspirar a ningún cargo del magisterio."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F68",
+   "familia": "NOR-SERV",
+   "titulo": "Financiación de la educación estatal y Fondos Educativos Regionales (Ley 115, arts. 175 a 179)",
+   "lectura": "El artículo 175 de la Ley 115 de 1994 dispone que, con los recursos del situado fiscal y demás que determine la ley, se cubre el gasto del servicio educativo estatal, garantizando el pago de salarios y prestaciones sociales del personal docente, directivo docente y administrativo de la educación estatal en preescolar, básica (primaria y secundaria) y media; estos recursos aumentan anualmente. El artículo 176 permite afiliar al Fondo Nacional de Prestaciones Sociales del Magisterio a los docentes de los establecimientos oficiales de esos niveles. El artículo 177 da prioridad y apoyo financiero adicional de la Nación a los departamentos y distritos que en los cinco años anteriores a junio de 1993 invirtieron en educación, en promedio, más del 15 % de su presupuesto ordinario; los que invirtieron menos deben incrementar su aporte hasta ese porcentaje, siempre que las metas de cobertura del Plan de Desarrollo lo exijan. El artículo 179 ubica los Fondos Educativos Regionales (FER) en la estructura de las secretarías de educación y les asigna, entre otras funciones, pagar salarios, administrar financieramente los recursos del situado fiscal y tramitar las solicitudes de prestaciones sociales del personal docente.",
+   "puntos": [
+    "El situado fiscal y demás recursos de ley garantizan salarios y prestaciones del personal docente, directivo y administrativo estatal.",
+    "Los docentes oficiales de preescolar, básica y media podrán ser afiliados al Fondo Nacional de Prestaciones Sociales del Magisterio.",
+    "Más del 15 % invertido en educación: prioridad y apoyo adicional de la Nación; menos del 15 %: incrementar el aporte si las metas de cobertura lo exigen.",
+    "Los FER hacen parte de las secretarías de educación: pagan salarios y tramitan las solicitudes de prestaciones sociales."
+   ],
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "garantizando el pago de salarios y prestaciones sociales del personal docente, directivo docente y administrativo de la educación estatal",
+     "ubicacion": "Ley 115 de 1994, art. 175"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "podrán ser afiliados al Fondo Nacional de Prestaciones Sociales del Magisterio.",
+     "ubicacion": "Ley 115 de 1994, art. 176"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "recibirán prioridad y apoyo financiero adicional de la Nación para cofinanciar los gastos que realicen en educación.",
+     "ubicacion": "Ley 115 de 1994, art. 177"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los Fondos Educativos Regionales, FER, harán parte de la estructura de las Secretarías de Educación de las entidades territoriales respectivas",
+     "ubicacion": "Ley 115 de 1994, art. 179"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q872",
+   "caso": "C746",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Audiencia de conciliación en asuntos conciliables",
+   "enunciado": "Según el artículo 100 de la Ley 1098 de 2006, en este asunto la comisaría debe",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "decidir la custodia por resolución motivada sin citar a las partes, porque la custodia no se concilia.",
+     "j": "Es incorrecta. Es la idea del padre. La resolución motivada sin conciliación procede cuando el asunto no admite conciliación o cuando esta fracasó; aquí el caso dice que el asunto puede conciliarse, así que primero se cita a audiencia."
+    },
+    {
+     "l": "B",
+     "t": "citar a las partes a conciliación dentro de los diez días siguientes al conocimiento de los hechos.",
+     "j": "Es correcta. El artículo 100 dispone que, en asuntos conciliables, el comisario citará a las partes por el medio más expedito a audiencia de conciliación, que deberá efectuarse dentro de los diez días siguientes al conocimiento de los hechos."
+    },
+    {
+     "l": "C",
+     "t": "citar a las partes a conciliación cuando su agenda lo permita, sin un plazo fijo desde que conoció el caso.",
+     "j": "Es incorrecta. Es la idea de la madre. El artículo 100 no deja la fecha a la agenda de la comisaría: fija que la audiencia debe efectuarse dentro de los diez días siguientes al conocimiento de los hechos."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 100 de la Ley 1098 de 2006 ordena el trámite. Cuando el asunto puede conciliarse, el defensor, el comisario de familia o, en su caso, el inspector de policía cita a las partes, por el medio más expedito, a una audiencia de conciliación que debe efectuarse dentro de los diez días siguientes al conocimiento de los hechos. Solo si la conciliación fracasa, si vence ese plazo sin audiencia o si el asunto no admite conciliación, el funcionario establece las obligaciones de protección mediante resolución motivada. El caso aclara que la custodia aquí es conciliable. En la CNSC, primero se intenta conciliar y con plazo cierto; la decisión unilateral viene después.",
+   "fuente": "Ley 1098 de 2006, art. 100",
+   "consejo": "Asunto conciliable: audiencia de conciliación dentro de los 10 días siguientes al conocimiento de los hechos.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "citará a las partes, por el medio más expedito, a audiencia de conciliación que deberá efectuarse dentro de los diez días siguientes al conocimiento de los hechos.",
+     "ubicacion": "Ley 1098 de 2006, art. 100"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Fracasado el intento de conciliación, o transcurrido el plazo previsto en el inciso anterior sin haberse realizado la audiencia, y cuando se trate de asuntos que no la admitan, el funcionario citado procederá a establecer mediante resolución motivada las obligaciones de protección al menor",
+     "ubicacion": "Ley 1098 de 2006, art. 100"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q877",
+   "caso": "C751",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Término para resolver y pérdida de competencia",
+   "enunciado": "Según el parágrafo 2 del artículo 100 de la Ley 1098 de 2006, vencidos los cuatro meses sin fallo y sin ampliación, la comisaría",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "pierde competencia y remite de inmediato el expediente al juez de familia para que adelante la actuación.",
+     "j": "Es correcta. El parágrafo 2 dispone que, vencido el término para fallar sin decisión, la autoridad administrativa perderá competencia y remitirá inmediatamente el expediente al juez de familia para que, de oficio, adelante la actuación."
+    },
+    {
+     "l": "B",
+     "t": "conserva la competencia y debe fallar cuanto antes, informando la demora a la Procuraduría General.",
+     "j": "Es incorrecta. Mezcla dos reglas. La norma sí involucra a la Procuraduría, pero es el juez quien le informa al recibir el expediente; y la comisaría no conserva la competencia, sino que la pierde al vencer el término."
+    },
+    {
+     "l": "C",
+     "t": "conserva la competencia y debe pedir al director regional una ampliación de dos meses para fallar.",
+     "j": "Es incorrecta. La ampliación de hasta dos meses existe, pero el parágrafo la cuenta desde el vencimiento de los cuatro meses iniciales y la presenta como excepcional; el caso dice que no se amplió, así que vencido el término se pierde la competencia."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El parágrafo 2 del artículo 100 de la Ley 1098 de 2006 fija que la actuación administrativa debe resolverse dentro de los cuatro meses siguientes a la solicitud o a la apertura oficiosa. Si vence el término sin decisión, la autoridad administrativa pierde competencia y remite inmediatamente el expediente al juez de familia, quien adelanta de oficio la actuación e informa a la Procuraduría General para la investigación disciplinaria a que haya lugar. Las dos condiciones del caso, cuatro meses cumplidos y ninguna ampliación, llevan a la pérdida de competencia. En la CNSC, los plazos en protección de la niñez no son orientativos: su vencimiento tiene consecuencias.",
+   "fuente": "Ley 1098 de 2006, art. 100, parágrafo 2",
+   "consejo": "Cuatro meses sin fallo: la autoridad pierde competencia y remite el expediente al juez de familia.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "la autoridad administrativa perderá competencia para seguir conociendo del asunto y remitirá inmediatamente el expediente al juez de familia para que, de oficio, adelante la actuación o el proceso respectivo.",
+     "ubicacion": "Ley 1098 de 2006, art. 100, parágrafo 2"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "la actuación administrativa deberá resolverse dentro de los cuatro meses siguientes a la fecha de la presentación de la solicitud o a la apertura oficiosa de la investigación",
+     "ubicacion": "Ley 1098 de 2006, art. 100, parágrafo 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q878",
+   "caso": "C752",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Ampliación excepcional del término para fallar",
+   "enunciado": "Con base en el parágrafo 2 del artículo 100 de la Ley 1098 de 2006, sobre la nueva ampliación que considera la defensora se concluye que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "es posible, porque el director regional puede ampliar el término cuantas veces lo justifique la práctica de pruebas.",
+     "j": "Es incorrecta. La norma sí permite que el director regional amplíe el término por solicitud razonada, pero lo limita a una sola ampliación de hasta dos meses y excluye expresamente cualquier nueva prórroga."
+    },
+    {
+     "l": "B",
+     "t": "no es posible, porque la ampliación de hasta dos meses es excepcional y la norma excluye una nueva prórroga.",
+     "j": "Es correcta. El parágrafo 2 permite excepcionalmente ampliar el término para fallar hasta por dos meses más, contados desde el vencimiento de los cuatro meses iniciales, sin que exista en ningún caso nueva prórroga."
+    },
+    {
+     "l": "C",
+     "t": "es posible, porque la segunda ampliación no la decide el director regional sino directamente el juez de familia.",
+     "j": "Es incorrecta. El parágrafo 2 no prevé una segunda ampliación a cargo del juez de familia. El juez interviene cuando la autoridad pierde competencia, no para conceder más tiempo a la defensora."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El parágrafo 2 del artículo 100 de la Ley 1098 de 2006 permite, excepcionalmente y por solicitud razonada del defensor, el comisario o el inspector, que el director regional amplíe el término para fallar hasta por dos meses más, contados a partir del vencimiento de los cuatro meses iniciales. La misma frase cierra la puerta: «sin que exista en ningún caso nueva prórroga». Como la defensora ya obtuvo esa ampliación, no puede pedir otra, ni ante el director regional ni ante el juez. En la CNSC, fíjese en expresiones como «en ningún caso», «hasta por» y «excepcionalmente»: delimitan con precisión lo que la norma permite.",
+   "fuente": "Ley 1098 de 2006, art. 100, parágrafo 2",
+   "consejo": "Ampliación excepcional: hasta dos meses más, por una sola vez; en ningún caso nueva prórroga.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "el director regional podrá ampliar el término para fallar la actuación administrativa hasta por dos meses más, contados a partir del vencimiento de los cuatro meses iniciales, sin que exista en ningún caso nueva prórroga.",
+     "ubicacion": "Ley 1098 de 2006, art. 100, parágrafo 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q880",
+   "caso": "C754",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Citación cuando se ignora la dirección del citado",
+   "enunciado": "De acuerdo con el artículo 102 de la Ley 1098 de 2006, la docente debe explicar que, cuando se ignora la dirección, la citación se hace",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "en la página web de la institución educativa, con la foto del niño, porque allí la verán más personas.",
+     "j": "Es incorrecta. Es la propuesta de la madre. El artículo 102 no autoriza a la institución a publicar la citación; señala la página de Internet del ICBF o un medio masivo, y quien decide es la autoridad que tramita el proceso."
+    },
+    {
+     "l": "B",
+     "t": "por notificación personal en la casa de la madre, porque es la dirección que el colegio sí conoce.",
+     "j": "Es incorrecta. La notificación personal procede cuando se conoce la identidad y la dirección de quien debe ser citado. Aquí se ignora la dirección del padre, de modo que el artículo 102 manda otra forma de citación."
+    },
+    {
+     "l": "C",
+     "t": "en una página de Internet del ICBF o en un medio masivo, durante no menos de cinco días.",
+     "j": "Es correcta. El artículo 102 dispone que, cuando se ignore la dirección, la citación se realizará mediante publicación en una página de Internet del ICBF por tiempo no inferior a cinco días, o por transmisión en un medio masivo de comunicación."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 102 de la Ley 1098 de 2006 distingue dos situaciones. Si se conoce la identidad y la dirección del citado, se hace notificación personal según el procedimiento civil. Si se ignoran, la citación se realiza mediante publicación en una página de Internet del ICBF por tiempo no inferior a cinco días, o por transmisión en un medio masivo de comunicación, que incluirá una fotografía del niño si fuere posible. La decisión de publicar le corresponde a la autoridad del proceso, no al colegio. Para la docente que administra la web, la lección es doble: conocer el procedimiento y proteger la imagen del estudiante en los canales institucionales.",
+   "fuente": "Ley 1098 de 2006, art. 102",
+   "consejo": "Sin dirección conocida: citación en página de Internet del ICBF (mínimo 5 días) o en medio masivo.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "la citación se realizará mediante publicación en una página de Internet del Instituto Colombiano de Bienestar Familiar por tiempo no inferior a cinco días, o por transmisión en un medio masivo de comunicación",
+     "ubicacion": "Ley 1098 de 2006, art. 102"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "siempre que se conozca la identidad y la dirección de las personas que deban ser citadas.",
+     "ubicacion": "Ley 1098 de 2006, art. 102"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q882",
+   "caso": "C756",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Funciones de los Fondos Educativos Regionales",
+   "enunciado": "Con base en el artículo 179 de la Ley 115 de 1994, la solicitud de prestaciones sociales de la docente debe atenderse y tramitarse",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "en el consejo directivo de su institución, que administra los recursos del colegio y aprueba sus gastos.",
+     "j": "Es incorrecta. Es la idea de la primera colega. El artículo 179 no asigna esa función a un órgano del colegio; la entrega a los Fondos Educativos Regionales, que hacen parte de las secretarías de educación."
+    },
+    {
+     "l": "B",
+     "t": "en el Ministerio de Hacienda, que es la entidad que hace los ajustes presupuestales del sector educativo.",
+     "j": "Es incorrecta. Es la idea de la segunda colega. Hacienda hace ajustes presupuestales según el artículo 177, pero el artículo 179 asigna la atención y el trámite de las solicitudes de prestaciones a los FER."
+    },
+    {
+     "l": "C",
+     "t": "en el Fondo Educativo Regional, que hace parte de la estructura de la Secretaría de Educación territorial.",
+     "j": "Es correcta. El artículo 179 dispone que los FER harán parte de la estructura de las secretarías de educación y les asigna atender y tramitar las solicitudes de prestaciones sociales del personal docente para que se paguen con cargo al Fondo del Magisterio."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El caso exige distinguir tres instancias que aparecen en los artículos 177 y 179 de la Ley 115 de 1994. El Ministerio de Hacienda hace los ajustes presupuestales necesarios para cumplir lo dispuesto en el artículo 177, pero no tramita solicitudes individuales. El consejo directivo pertenece al gobierno escolar y no figura en estos artículos. El artículo 179 ubica los Fondos Educativos Regionales en la estructura de las secretarías de educación y les asigna, entre otras funciones, atender y tramitar las solicitudes de prestaciones sociales del personal docente para que sean pagadas con cargo al Fondo Nacional de Prestaciones Sociales del Magisterio. En la CNSC, identifique la instancia por su función exacta, no por su importancia.",
+   "fuente": "Ley 115 de 1994, art. 179",
+   "consejo": "FER: parte de las secretarías de educación; pagan salarios y tramitan las solicitudes de prestaciones sociales.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Atender y tramitar las solicitudes de prestaciones sociales del personal docente del servicio educativo estatal para que sean pagadas con cargo a los recursos del Fondo Nacional de Prestaciones Sociales del Magisterio",
+     "ubicacion": "Ley 115 de 1994, art. 179"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los Fondos Educativos Regionales, FER, harán parte de la estructura de las Secretarías de Educación de las entidades territoriales respectivas",
+     "ubicacion": "Ley 115 de 1994, art. 179"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K135",
+   "ficha": "F68",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Destino de los recursos del situado fiscal",
+   "enunciado": "Según el artículo 175 de la Ley 115 de 1994, con los recursos del situado fiscal y demás que determine la ley se cubre el gasto del servicio educativo estatal, garantizando",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el pago de salarios y prestaciones del personal docente, directivo docente y administrativo estatal.",
+     "j": "Es correcta. El artículo 175 dispone que esos recursos cubren el gasto del servicio educativo estatal, garantizando el pago de salarios y prestaciones sociales del personal docente, directivo docente y administrativo de la educación estatal."
+    },
+    {
+     "l": "B",
+     "t": "el pago de salarios del personal docente y directivo docente, sin incluir al personal administrativo.",
+     "j": "Es incorrecta. Es una verdad a medias: el artículo 175 sí incluye a docentes y directivos docentes, pero también menciona expresamente al personal administrativo de la educación estatal y garantiza, además, sus prestaciones sociales."
+    },
+    {
+     "l": "C",
+     "t": "el pago de salarios y prestaciones del personal docente estatal solo en los niveles de básica y media.",
+     "j": "Es incorrecta. Recorta los niveles cubiertos. El artículo 175 se refiere a la educación estatal en preescolar, básica primaria y secundaria y media, de modo que el preescolar también queda incluido."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 175 de la Ley 115 de 1994 señala que, con los recursos del situado fiscal y demás que se determinen por ley, se cubre el gasto del servicio educativo estatal, garantizando el pago de salarios y prestaciones sociales del personal docente, directivo docente y administrativo de la educación estatal en preescolar, básica (primaria y secundaria) y media. Agrega que estos recursos aumentarán anualmente para atender adecuadamente el servicio. Los distractores recortan la lista: uno deja por fuera al personal administrativo y las prestaciones; otro deja por fuera el preescolar. En la CNSC, cuando la norma enumera, verifique que la opción no excluya ningún elemento de la lista.",
+   "fuente": "Ley 115 de 1994, art. 175",
+   "consejo": "Situado fiscal: salarios y prestaciones de docentes, directivos docentes y administrativos, en preescolar, básica y media.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "garantizando el pago de salarios y prestaciones sociales del personal docente, directivo docente y administrativo de la educación estatal en sus niveles de educación preescolar, básica (primaria y secundaria) y media.",
+     "ubicacion": "Ley 115 de 1994, art. 175"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K136",
+   "ficha": "F68",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Aportes de las entidades territoriales según su inversión en educación",
+   "enunciado": "Según el artículo 177 de la Ley 115 de 1994, los departamentos y distritos que en el lapso fijado invirtieron en educación menos del 15 % de su presupuesto ordinario",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "recibirán prioridad y apoyo financiero adicional de la Nación para cofinanciar sus gastos en educación.",
+     "j": "Es incorrecta. Invierte la regla. El artículo 177 reserva la prioridad y el apoyo financiero adicional de la Nación a los departamentos y distritos que invirtieron más del quince por ciento, no a los que invirtieron menos."
+    },
+    {
+     "l": "B",
+     "t": "incrementarán su aporte hasta alcanzar ese porcentaje, siempre que las metas de cobertura lo exijan.",
+     "j": "Es correcta. El artículo 177 dispone que quienes invirtieron menos del quince por ciento incrementarán su aporte hasta alcanzar ese porcentaje, siempre y cuando las metas de cobertura del Plan de Desarrollo así lo exijan."
+    },
+    {
+     "l": "C",
+     "t": "incrementarán su aporte hasta alcanzar ese porcentaje, en todos los casos y sin ninguna condición adicional.",
+     "j": "Es incorrecta. Acierta en la obligación de incrementar el aporte, pero omite la condición: el artículo 177 la sujeta a que las metas de cobertura establecidas en el Plan de Desarrollo así lo exijan."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 177 de la Ley 115 de 1994 trata de forma distinta a dos grupos de entidades territoriales. Los departamentos y distritos que, en los cinco años anteriores a junio de 1993, invirtieron en promedio más del 15 % de su presupuesto ordinario en educación reciben prioridad y apoyo financiero adicional de la Nación. Los que invirtieron menos deben incrementar su aporte hasta alcanzar ese porcentaje, siempre y cuando las metas de cobertura del Plan de Desarrollo así lo exijan. Este ítem tiene dos opciones muy cercanas: la diferencia está en la condición final. En la CNSC, lea hasta la última palabra: «siempre y cuando» cambia el sentido de la obligación.",
+   "fuente": "Ley 115 de 1994, art. 177",
+   "consejo": "Más del 15 %: prioridad y apoyo de la Nación. Menos del 15 %: subir el aporte si las metas de cobertura lo exigen.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "incrementarán su aporte hasta alcanzar este porcentaje, siempre y cuando las metas de cobertura establecidas en Plan de Desarrollo así lo exijan.",
+     "ubicacion": "Ley 115 de 1994, art. 177"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "recibirán prioridad y apoyo financiero adicional de la Nación para cofinanciar los gastos que realicen en educación.",
+     "ubicacion": "Ley 115 de 1994, art. 177"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q875",
+   "caso": "C749",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Carácter docente e incompatibilidad de los supervisores",
+   "enunciado": "De acuerdo con el artículo 172 de la Ley 115 de 1994, frente a la propuesta hecha al supervisor",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "no puede asumir la rectoría al mismo tiempo, aunque tiene carácter docente, porque no puede ejercer simultáneamente cargos directivos.",
+     "j": "Es correcta. El artículo 172 reconoce que los supervisores tienen carácter docente, pero establece que no podrán ejercer simultáneamente cargos directivos. Asumir la rectoría mientras sigue como supervisor sería ese ejercicio simultáneo."
+    },
+    {
+     "l": "B",
+     "t": "puede asumir la rectoría al mismo tiempo, porque los supervisores tienen carácter docente de acuerdo con el Estatuto Docente.",
+     "j": "Es incorrecta. Es la idea del supervisor, una verdad a medias. El carácter docente es cierto según el artículo 172, pero el mismo artículo le prohíbe ejercer simultáneamente cargos directivos, como la rectoría que le ofrecen."
+    },
+    {
+     "l": "C",
+     "t": "no puede asumir la rectoría al mismo tiempo, porque los supervisores no tienen carácter docente según el Estatuto Docente.",
+     "j": "Es incorrecta. Es la idea del colega. Acierta en la conclusión, pero por una razón falsa: el artículo 172 dice expresamente que los supervisores tendrán carácter docente de conformidad con el Estatuto Docente."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El ítem tiene dos opciones con la conclusión correcta y una sola con la razón correcta. El artículo 172 de la Ley 115 de 1994 crea un cuerpo técnico de supervisores en los niveles nacional, departamental y distrital, que cumplen funciones especialmente curriculares y pedagógicas de manera descentralizada. Sobre ellos dice dos cosas: tienen carácter docente de conformidad con el Estatuto Docente y no pueden ejercer simultáneamente cargos directivos. Por eso el supervisor no puede asumir al mismo tiempo la rectoría, y no porque carezca de carácter docente. En la CNSC, verifique siempre el «porque»: una conclusión bien sustentada vale más que una acertada por casualidad.",
+   "fuente": "Ley 115 de 1994, art. 172",
+   "consejo": "Supervisores: carácter docente, funciones curriculares y pedagógicas; no pueden ejercer simultáneamente cargos directivos.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los supervisores tendrán carácter docente de conformidad con el Estatuto Docente y no podrán ejercer simultáneamente cargos directivos",
+     "ubicacion": "Ley 115 de 1994, art. 172"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "quienes cumplirán las funciones propias de su cargo, en especial las curriculares y pedagógicas, de manera descentralizada.",
+     "ubicacion": "Ley 115 de 1994, art. 172"
+    }
+   ]
+  }
+ ]
+}
