@@ -1,0 +1,909 @@
+{
+ "id": "2026-12-26",
+ "fecha": "2026-12-26",
+ "casos": [
+  {
+   "id": "C758",
+   "titulo": "Una asociación de docentes quiere ir al foro nacional",
+   "texto": "Una asociación nacional de docentes de tecnología, distinta de la asociación sindical de educadores con más afiliados, quiere presentar en el Foro Educativo Nacional una propuesta sobre conectividad rural. La docente de Tecnología de una institución oficial de Yopal, que pertenece a esa asociación, escucha dos opiniones: que la asociación puede ocupar el puesto de representante de los educadores porque agrupa docentes, y que su única vía es el foro departamental de Casanare."
+  },
+  {
+   "id": "C759",
+   "titulo": "El hijo de la auxiliar administrativa",
+   "texto": "La auxiliar administrativa de la secretaría de una institución oficial de Yopal pregunta a la docente de Tecnología si su hijo tiene prioridad para ingresar a un establecimiento educativo estatal. Un colega opina que ese beneficio es solo para los hijos de los docentes de aula; otro sostiene que es para todo el personal, pero únicamente al ingresar a la educación superior."
+  },
+  {
+   "id": "C760",
+   "titulo": "El colegio de la caja de compensación",
+   "texto": "En un taller sobre lectura de normas con padres de familia, un trabajador afiliado a una caja de compensación familiar de Casanare cuenta que la caja ofrece programas de educación básica y media. Otro padre cree que esos cupos son, ante todo, para los adolescentes que trabajan; un tercero, que primero se atiende a los trabajadores afiliados que no terminaron el bachillerato. La docente de Tecnología propone leer el artículo 190 de la Ley 115 de 1994."
+  },
+  {
+   "id": "C761",
+   "titulo": "Un colegio creado por padres y educadores",
+   "texto": "En una vereda de Yopal, un grupo de padres de familia y educadores piensa crear una asociación sin ánimo de lucro para fundar un establecimiento educativo que se financie con sus aportes y con ayuda del Estado. En el taller de lectura de normas, la docente de Tecnología pide analizar cómo está construido el artículo 191 de la Ley 115 de 1994 y qué papel cumple su frase inicial."
+  },
+  {
+   "id": "C762",
+   "titulo": "Resultados destacados en la evaluación",
+   "texto": "La institución oficial de Yopal donde trabaja la docente de Tecnología, junto con sus estudiantes, se destacó en un proceso evaluativo convocado por la Secretaría de Educación. En la reunión de profesores, un colega asegura que, por ley, todo docente con calificación sobresaliente en su evaluación anual debe recibir un incentivo de capacitación; otro propone que el consejo directivo cree esos incentivos por su cuenta."
+  },
+  {
+   "id": "C763",
+   "titulo": "Un trabajo en la ferretería del barrio",
+   "texto": "Mateo tiene 16 años y cursa noveno en una institución oficial de Yopal. Una ferretería del barrio le ofreció trabajo y sus padres buscan a la docente de Tecnología, su directora de grupo, para saber qué hacer. El dueño de la ferretería les dijo tres cosas: que basta con una carta firmada por el rector, que el horario sería de lunes a sábado de 2:00 p. m. a 8:00 p. m., y que le pagaría menos del salario mínimo «porque es menor de edad y está aprendiendo»."
+  },
+  {
+   "id": "C764",
+   "titulo": "Trabajar sin dejar el colegio",
+   "texto": "Valentina tiene 16 años, cursa octavo en una institución oficial de Yopal y no ha terminado la educación básica. Un taller de reparación de celulares quiere contratarla. El empleador propone que se retire del colegio mientras trabaje y que retome los estudios al cumplir 18 años; asegura que, si respeta el límite de horas diarias, no hay problema. Los padres le preguntan a la docente de Tecnología si eso es posible."
+  },
+  {
+   "id": "C765",
+   "titulo": "Una estudiante gestante que trabaja",
+   "texto": "Daniela tiene 17 años, estudia undécimo en la jornada de la mañana y trabaja en las tardes en una panadería, con autorización del inspector de trabajo. Está en el séptimo mes de gestación. Su empleador le dice que, si quiere trabajar menos horas, se le descontarán del salario; además sostiene que, por ser adolescente, a ella solo le aplica el Código de la Infancia y la Adolescencia y no las normas de maternidad del Código Sustantivo del Trabajo. Daniela se lo cuenta a la docente de Tecnología, su directora de grupo."
+  },
+  {
+   "id": "C766",
+   "titulo": "Fumigar el arrozal en vacaciones",
+   "texto": "Julián tiene 17 años, estudia décimo en una institución oficial de Casanare y cuenta con autorización del inspector de trabajo para trabajar en una finca arrocera. Para las vacaciones, el capataz quiere asignarle la fumigación del cultivo con agroquímicos. Argumenta que los padres firmaron su consentimiento, que le entregará equipo de protección y que la jornada respetará los límites legales para su edad. Julián le cuenta a la docente de Tecnología."
+  },
+  {
+   "id": "C767",
+   "titulo": "Una demanda laboral de un estudiante indígena",
+   "texto": "Un estudiante indígena de 16 años, de una comunidad de Casanare, trabajó con autorización en una finca durante las vacaciones y no le pagaron lo acordado. Con apoyo de su familia presentó una demanda laboral. En la escuela de padres, la docente de Tecnología explica qué garantías especiales prevé el Código de la Infancia y la Adolescencia para ese proceso."
+  },
+  {
+   "id": "C768",
+   "titulo": "Una cuota para los kits de robótica",
+   "texto": "En una institución oficial de Yopal, la docente de Tecnología quiere iniciar un proyecto de robótica con séptimo grado. La asociación de padres de familia propone cobrar a cada familia una cuota obligatoria para comprar los kits; el estudiante cuya familia no pague no participaría. Un padre sugiere llamarla «bono de aporte de capital», porque servirá para mejorar el proyecto educativo institucional."
+  },
+  {
+   "id": "C769",
+   "titulo": "Leer una excepción con varias condiciones",
+   "texto": "En un taller de lectura de normas para docentes, la docente de Tecnología presenta el inciso primero del artículo 203 de la Ley 115 de 1994. Pide a los participantes identificar qué condiciones deben cumplirse para que opere la excepción del bono como aporte de capital y qué obligación trae consigo, y advierte que una lista incompleta o ampliada cambia el sentido de la norma."
+  },
+  {
+   "id": "C770",
+   "titulo": "El riego que se enciende con la tierra húmeda",
+   "texto": "En décimo grado, los estudiantes montaron un sistema de riego automático para la huerta escolar con un sensor de humedad, una placa programable y una electrobomba. Desde hace una semana la bomba se enciende aunque la tierra está húmeda. La docente de Tecnología quiere aprovechar la situación con una actividad que corresponda al desempeño de detección de fallas que la Guía 30 propone para décimo a undécimo, y no al que propone para octavo a noveno."
+  },
+  {
+   "id": "C771",
+   "titulo": "Dos evidencias en la malla curricular",
+   "texto": "Al construir la malla curricular de Tecnología e Informática de primero a undécimo con las Orientaciones Curriculares de 2022, un colega ubica la evidencia «el niño dice que un juguete no funciona» en el componente Uso y apropiación, y la evidencia «presenta alternativas de solución novedosas e innovadoras» en el componente Naturaleza y evolución. La docente de Tecnología revisa la descripción de los cuatro componentes antes de aprobar la malla."
+  },
+  {
+   "id": "C772",
+   "titulo": "El plan de trabajo del comité escolar",
+   "texto": "En la primera sesión del año del comité escolar de convivencia de una institución oficial de Yopal, la docente de Tecnología, que lidera procesos de convivencia, recibe tres propuestas para el plan de trabajo. Un integrante advierte que algunas de ellas corresponden al comité municipal de convivencia escolar y no al comité de la institución, y pide revisarlas con la Ley 1620 de 2013 antes de aprobar el plan."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F70",
+   "familia": "PED-CURR",
+   "titulo": "Educación en el ambiente (Ley 115, art. 204)",
+   "lectura": "El artículo 204 de la Ley 115 de 1994 parte de una idea amplia: el proceso educativo se desarrolla en la familia, en el establecimiento educativo, en el ambiente y en la sociedad. Define la educación en el ambiente como la que se practica en los espacios pedagógicos diferentes a los familiares y escolares, mediante la utilización del tiempo libre de los educandos. Le fija tres objetivos: enseñar la utilización constructiva del tiempo libre para el perfeccionamiento personal y el servicio a la comunidad; fomentar actividades de recreación, arte, cultura, deporte y semejantes, apropiadas a la edad de los niños, jóvenes, adultos y personas de la tercera edad, y propiciar las formas asociativas para que los educandos complementen la educación ofrecida en la familia y en los establecimientos educativos. Para el docente de Tecnología, esto ayuda a reconocer el valor formativo de clubes, semilleros y actividades comunitarias que ocurren en el tiempo libre, fuera de la casa y del colegio.",
+   "puntos": [
+    "El proceso educativo ocurre en la familia, el establecimiento, el ambiente y la sociedad.",
+    "Educación en el ambiente: espacios pedagógicos diferentes a los familiares y escolares, en el tiempo libre.",
+    "Objetivos: uso constructivo del tiempo libre; recreación, arte, cultura y deporte; formas asociativas.",
+    "Las formas asociativas complementan (no reemplazan) la educación de la familia y del establecimiento."
+   ],
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "El proceso educativo se desarrolla en la familia, en el establecimiento educativo, en el ambiente y en la sociedad.",
+     "ubicacion": "Ley 115 de 1994, art. 204"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación en el ambiente es aquella que se practica en los espacios pedagógicos diferentes a los familiares y escolares mediante la utilización del tiempo libre de los educandos.",
+     "ubicacion": "Ley 115 de 1994, art. 204"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Propiciar las formas asociativas, para que los educandos complementen la educación ofrecida en la familia y en los establecimientos educativos.",
+     "ubicacion": "Ley 115 de 1994, art. 204, literal c"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q884",
+   "caso": "C758",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Participación en el Foro Educativo Nacional",
+   "enunciado": "Según el artículo 167 de la Ley 115 de 1994, la asociación de docentes de tecnología puede participar en el Foro Educativo Nacional",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "con el puesto de representante de los educadores, porque agrupa a docentes de un área obligatoria del currículo.",
+     "j": "Es incorrecta. El artículo 167 asigna ese puesto a un representante designado por la asociación sindical de educadores que acredite mayor número de afiliados. Una asociación distinta no puede ocuparlo por el solo hecho de agrupar docentes de un área."
+    },
+    {
+     "l": "B",
+     "t": "por invitación de la Junta Nacional de Educación, como organización relacionada con la educación a nivel nacional.",
+     "j": "Es correcta. El parágrafo del artículo 167 permite que participen representantes de las organizaciones que tengan relación con la educación a nivel nacional, por invitación de la Junta. Esa es la vía que corresponde a una asociación nacional que no es la que designa al representante de los educadores."
+    },
+    {
+     "l": "C",
+     "t": "solo por medio del foro departamental de Casanare, porque el foro nacional no recibe a otras organizaciones.",
+     "j": "Es incorrecta. Es cierto que el foro nacional agrupa las recomendaciones de los foros departamentales, pero el parágrafo abre otra vía: las organizaciones relacionadas con la educación a nivel nacional pueden participar por invitación de la Junta."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 167 de la Ley 115 de 1994 enumera quiénes participan en el Foro Educativo Nacional. Entre ellos está un representante de los educadores, designado por la asociación sindical que acredite mayor número de afiliados; ese puesto no se reparte entre otras asociaciones. El parágrafo agrega que los miembros de la JUNE asisten por derecho propio y que pueden participar representantes de las organizaciones relacionadas con la educación a nivel nacional, por invitación de la Junta. Por eso la asociación de docentes de tecnología llega al foro por invitación. En la CNSC, distinga quién tiene un puesto fijo, quién asiste por derecho propio y quién participa por invitación.",
+   "fuente": "Ley 115 de 1994, art. 167",
+   "consejo": "Puesto de los educadores: la asociación sindical con más afiliados; otras organizaciones nacionales: por invitación de la Junta.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los miembros de la Junta Nacional de Educación, June, asistirán a este foro por derecho propio. Podrán participar representantes de las organizaciones que tengan relación con la educación a nivel nacional, por invitación de la Junta.",
+     "ubicacion": "Ley 115 de 1994, art. 167, parágrafo"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Un representante de los educadores, designado por la asociación sindical de educadores que acredite mayor número de afiliados.",
+     "ubicacion": "Ley 115 de 1994, art. 167"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q885",
+   "caso": "C759",
+   "familia": "NOR-SERV",
+   "dificultad": 2,
+   "competencia": "Prioridad y estudio gratuito para hijos del personal educativo estatal",
+   "enunciado": "Según el artículo 186 de la Ley 115 de 1994, la respuesta acertada para la auxiliar administrativa es que el beneficio",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cubre a los hijos de educadores, directivos y administrativos estatales, en básica, media y superior.",
+     "j": "Es correcta. El artículo 186 incluye a los hijos del personal de educadores, directivo y administrativo del sector educativo estatal, y les da prioridad para el ingreso y estudio gratuito en establecimientos estatales de educación básica, media y superior."
+    },
+    {
+     "l": "B",
+     "t": "cubre solo a los hijos de los educadores de aula, en los niveles de básica, media y superior estatales.",
+     "j": "Es incorrecta. Acierta en los niveles, pero deja por fuera al personal directivo y administrativo, que el artículo 186 nombra de forma expresa junto con los educadores. La auxiliar administrativa sí está incluida."
+    },
+    {
+     "l": "C",
+     "t": "cubre a los hijos de todo el personal del sector estatal, pero solo para ingresar a la educación superior.",
+     "j": "Es incorrecta. Acierta en que incluye al personal administrativo, pero recorta los niveles: el artículo 186 habla de establecimientos estatales de educación básica, media y superior, no solo de la superior."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 186 de la Ley 115 de 1994 establece dos grupos de beneficiarios: los hijos del personal de educadores, directivo y administrativo del sector educativo estatal, y los hijos de los miembros de las Fuerzas Armadas y de la Policía Nacional muertos en servicio activo. Ambos tienen prioridad para el ingreso y estudio gratuito en los establecimientos estatales de educación básica, media y superior. Las opciones incorrectas recortan una de las dos variables: quiénes son los beneficiarios o en qué niveles aplica. En preguntas de la CNSC sobre listas legales, verifique cada elemento de la lista: una opción que acierta en una parte y recorta la otra sigue siendo incorrecta.",
+   "fuente": "Ley 115 de 1994, art. 186",
+   "consejo": "Hijos de educadores, directivos y administrativos estatales: prioridad y estudio gratuito en básica, media y superior estatales.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los hijos del personal de educadores, directivo y administrativo del sector educativo estatal y los de los miembros de las Fuerzas Armadas y de la Policía Nacional muertos en servicio activo, tendrán prioridad para el ingreso y estudio gratuito en los establecimientos educativos estatales de educación básica, media y superior.",
+     "ubicacion": "Ley 115 de 1994, art. 186"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q886",
+   "caso": "C760",
+   "familia": "LC-LIT",
+   "dificultad": 1,
+   "competencia": "Identificar información explícita en un texto normativo",
+   "enunciado": "Según el artículo 190 de la Ley 115 de 1994, en los programas de educación básica y media de las cajas de compensación familiar participan prioritariamente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "los adolescentes trabajadores que tienen autorización del inspector.",
+     "j": "Es incorrecta. El artículo 190 no menciona a los adolescentes trabajadores. Esta opción trae un tema de otra norma (la autorización de trabajo de la Ley 1098) que el texto leído no contiene."
+    },
+    {
+     "l": "B",
+     "t": "los trabajadores afiliados que no terminaron la educación básica.",
+     "j": "Es incorrecta. El texto no da prioridad a los trabajadores afiliados, sino a sus hijos. Confundir a los beneficiarios del subsidio con los destinatarios prioritarios de los programas es un error de lectura literal."
+    },
+    {
+     "l": "C",
+     "t": "los hijos de los trabajadores beneficiarios del subsidio familiar.",
+     "j": "Es correcta. El artículo 190 dice de manera explícita que en estos programas participarán prioritariamente los hijos de los trabajadores beneficiarios del subsidio familiar. Es la información literal que pide el enunciado."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Esta pregunta evalúa la lectura literal: ubicar en el texto un dato que aparece de forma explícita. El artículo 190 de la Ley 115 de 1994 obliga a las cajas de compensación familiar a contar con programas de educación básica y media, en forma directa o contratada, y precisa que en ellos participarán prioritariamente los hijos de los trabajadores beneficiarios del subsidio familiar. Las opciones incorrectas cambian el sujeto: una trae a los adolescentes trabajadores, que no aparecen en el artículo, y otra pone a los trabajadores en lugar de sus hijos. En lectura crítica, antes de elegir, vuelva al texto y subraye el sujeto exacto de la oración que responde la pregunta.",
+   "fuente": "Ley 115 de 1994, art. 190",
+   "consejo": "Programas de básica y media de las cajas: prioridad para los hijos de los trabajadores beneficiarios del subsidio.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "En estos programas participarán prioritariamente los hijos de los trabajadores beneficiarios del subsidio familiar.",
+     "ubicacion": "Ley 115 de 1994, art. 190"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Las cajas de compensación familiar tendrán la obligación de contar con programas de educación básica y educación media en forma directa o contratada.",
+     "ubicacion": "Ley 115 de 1994, art. 190"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q887",
+   "caso": "C761",
+   "familia": "LC-INF",
+   "dificultad": 2,
+   "competencia": "Comprender cómo se articulan las partes de un texto",
+   "enunciado": "En el artículo 191 de la Ley 115 de 1994, la frase «Para asegurar la universalidad de la educación básica» cumple la función de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "fijar un requisito que la asociación debe demostrar antes de recibir cualquier tipo de ayuda del Estado.",
+     "j": "Es incorrecta. Lee la frase de finalidad como si fuera una condición. El artículo no exige que la asociación pruebe que asegura la universalidad; dice para qué el Estado podrá estimularlas. Convertir un propósito en requisito agrega al texto algo que no dice."
+    },
+    {
+     "l": "B",
+     "t": "señalar la finalidad por la que el Estado puede estimular esas asociaciones de padres y educadores.",
+     "j": "Es correcta. La preposición «para» introduce un propósito: la frase explica con qué fin el Gobierno Nacional y las entidades territoriales podrán estimular la conformación de esas asociaciones. Es la finalidad que justifica la facultad del Estado."
+    },
+    {
+     "l": "C",
+     "t": "restringir el estímulo a las asociaciones cuyos establecimientos ofrezcan solo educación básica.",
+     "j": "Es incorrecta. Interpreta la finalidad como una restricción de niveles. El artículo no prohíbe que el establecimiento ofrezca otros niveles; la mención de la educación básica expresa el objetivo de política, no un límite a la oferta."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La pregunta evalúa cómo se relacionan las partes de una oración normativa. En el artículo 191, la frase «Para asegurar la universalidad de la educación básica» va al inicio y está introducida por «para», un conector de finalidad. Lo que sigue es la facultad: el Gobierno Nacional y las entidades territoriales podrán estimular asociaciones sin ánimo de lucro o de economía solidaria formadas por padres de familia y educadores. Las opciones incorrectas convierten el propósito en requisito o en restricción de niveles, dos lecturas que el texto no respalda. En lectura crítica, identifique el conector (para, salvo, siempre que, sin perjuicio de) antes de decidir qué papel cumple cada parte.",
+   "fuente": "Ley 115 de 1994, art. 191",
+   "consejo": "«Para…» al inicio de una norma expresa la finalidad, no un requisito ni una restricción.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Para asegurar la universalidad de la educación básica, el Gobierno Nacional y las entidades territoriales podrán estimular la conformación de asociaciones sin ánimo de lucro o de economía solidaria, formadas por padres de familia y educadores",
+     "ubicacion": "Ley 115 de 1994, art. 191"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q888",
+   "caso": "C762",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Incentivos de capacitación y profesionalización",
+   "enunciado": "Según el artículo 192 de la Ley 115 de 1994, la afirmación acertada sobre los incentivos de capacitación y profesionalización es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la Nación y las entidades territoriales deberán darlos a todo docente sobresaliente en su evaluación anual de desempeño individual.",
+     "j": "Es incorrecta. Comete dos errores: convierte una facultad («podrán») en obligación («deberán») y cambia el criterio, pues el artículo atiende a que las instituciones y los educandos se destaquen en procesos evaluativos, no a la evaluación individual."
+    },
+    {
+     "l": "B",
+     "t": "el consejo directivo podrá crearlos para los docentes cuya institución y educandos se destaquen en procesos evaluativos.",
+     "j": "Es incorrecta. Acierta en el criterio de las instituciones y los educandos destacados, pero se equivoca de autoridad: el artículo 192 faculta a la Nación y a las entidades territoriales, no al consejo directivo de la institución."
+    },
+    {
+     "l": "C",
+     "t": "la Nación y los entes territoriales podrán crearlos para docentes y directivos de instituciones destacadas en evaluaciones.",
+     "j": "Es correcta. El artículo 192 dice que la Nación y las entidades territoriales podrán crear estos incentivos para los docentes y directivos docentes cuyas instituciones y educandos se destaquen en los procesos evaluativos convocados para el efecto."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 192 de la Ley 115 de 1994 tiene tres elementos que conviene leer por separado: quién (la Nación y las entidades territoriales), con qué fuerza (podrán, es decir, una facultad) y para quiénes (docentes y directivos docentes cuyas instituciones y educandos se destaquen en los procesos evaluativos convocados para el efecto). Cada distractor cambia uno de esos elementos: uno convierte la facultad en obligación y la ata a la evaluación individual de desempeño; otro traslada la competencia al consejo directivo. En la CNSC, desconfíe de las opciones que transforman «podrán» en «deberán» o que cambian la autoridad que la norma nombra, aunque el resto de la frase suene correcto.",
+   "fuente": "Ley 115 de 1994, art. 192",
+   "consejo": "Incentivos del art. 192: los PUEDE crear la Nación o la entidad territorial; criterio: instituciones y educandos destacados.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "La Nación y las entidades territoriales podrán crear incentivos de capacitación, profesionalización y otros para los docentes y directivos docentes, cuyas instituciones y educandos se destaquen en los procesos evaluativos que se convoquen para el efecto.",
+     "ubicacion": "Ley 115 de 1994, art. 192"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q889",
+   "caso": "C763",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Autorización de trabajo para adolescentes",
+   "enunciado": "Según el artículo 113 de la Ley 1098 de 2006, la autorización escrita para que Mateo pueda trabajar la expide",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el inspector de trabajo; a falta de este, el comisario de familia y, en su defecto, el alcalde.",
+     "j": "Es correcta. El artículo 113 asigna al inspector de trabajo la expedición escrita de la autorización y fija el orden de reemplazo: a falta del inspector, el comisario de familia, y en defecto de este, el alcalde municipal."
+    },
+    {
+     "l": "B",
+     "t": "el rector de la institución, a solicitud de los padres y con el certificado de escolaridad del estudiante.",
+     "j": "Es incorrecta. El rector no está entre las autoridades que nombra el artículo 113. El certificado de escolaridad sí es un requisito para obtener la autorización, pero lo presenta el interesado ante la autoridad competente, no lo convierte al rector en ella."
+    },
+    {
+     "l": "C",
+     "t": "el defensor de familia; a falta de este, el inspector de trabajo y, en su defecto, el alcalde.",
+     "j": "Es incorrecta. El defensor de familia aparece en el artículo 113 como uno de los que pueden solicitar la autorización, no como quien la expide. Además, altera el orden: la autoridad principal es el inspector de trabajo."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 113 de la Ley 1098 de 2006 dice quién autoriza el trabajo de un adolescente y en qué orden: corresponde al inspector de trabajo expedirla por escrito; a falta de él, al comisario de familia, y en defecto de este, al alcalde municipal. La solicitud la pueden presentar los padres, el representante legal o el Defensor de Familia. Los distractores confunden los papeles: uno pone al rector, que no aparece en la norma, y otro convierte al defensor de familia, que solo puede solicitar, en la autoridad que expide. En la CNSC, separe siempre quién solicita, quién decide y quién reemplaza a quién cuando falta la autoridad principal.",
+   "fuente": "Ley 1098 de 2006, art. 113",
+   "consejo": "Autoriza el trabajo adolescente: inspector de trabajo → comisario de familia → alcalde. El defensor puede solicitarla.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Corresponde al inspector de trabajo expedir por escrito la autorización para que un adolescente pueda trabajar, a solicitud de los padres, del respectivo representante legal o del Defensor de Familia. A falta del inspector del trabajo la autorización será expedida por el comisario de familia y en defecto de este por el alcalde municipal.",
+     "ubicacion": "Ley 1098 de 2006, art. 113"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q890",
+   "caso": "C764",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Garantía de la educación del adolescente trabajador",
+   "enunciado": "Con base en el artículo 113 de la Ley 1098 de 2006, la orientación acertada para los padres de Valentina es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "puede retirarse del colegio por un tiempo si los padres lo aceptan por escrito, porque son ellos quienes piden la autorización.",
+     "j": "Es incorrecta. Es verdad que los padres pueden solicitar la autorización, pero eso no les permite renunciar a la educación de su hija: el numeral 4 obliga al empleador a facilitarle tiempo para continuar sus estudios, y sin esa garantía la autorización puede negarse."
+    },
+    {
+     "l": "B",
+     "t": "puede trabajar sin estudiar si su jornada no pasa de seis horas diarias y termina antes de las 6:00 de la tarde.",
+     "j": "Es incorrecta. Aplica una regla real, la de la jornada del artículo 114, a una pregunta que no resuelve: cumplir los límites de horas no reemplaza la exigencia del artículo 113 de garantizar que la adolescente continúe su proceso educativo."
+    },
+    {
+     "l": "C",
+     "t": "el empleador debe darle el tiempo necesario para seguir estudiando, y sin esa garantía la autorización puede negarse.",
+     "j": "Es correcta. El numeral 4 exige el certificado de escolaridad y, si la adolescente no ha terminado la básica, obliga al empleador a inscribirla y a facilitarle el tiempo necesario para continuar el proceso educativo. El parágrafo permite negar o revocar la autorización si no hay garantías de educación."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El caso exige combinar dos partes del artículo 113 de la Ley 1098 de 2006. El numeral 4 pide el certificado de escolaridad y, si la adolescente no ha terminado la formación básica, obliga al empleador a inscribirla y, en todo caso, a facilitarle el tiempo necesario para continuar el proceso educativo. El parágrafo añade que la autorización puede negarse o revocarse si no se dan las garantías mínimas de educación. Los distractores son atractivos porque usan elementos verdaderos: que los padres solicitan la autorización y que existen límites de jornada; pero ninguno permite sacrificar el estudio. En la CNSC, ante un adolescente trabajador, la educación es una garantía que condiciona el permiso.",
+   "fuente": "Ley 1098 de 2006, art. 113",
+   "consejo": "Adolescente trabajador sin básica terminada: el empleador lo inscribe y le da tiempo para estudiar; si no, se niega o revoca el permiso.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Para obtener la autorización se requiere la presentación del certificado de escolaridad del adolescente y si este no ha terminado su formación básica, el empleador procederá a inscribirlo y, en todo caso, a facilitarle el tiempo necesario para continuar el proceso educativo o de formación, teniendo en cuenta su orientación vocacional.",
+     "ubicacion": "Ley 1098 de 2006, art. 113, numeral 4"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "La autorización para trabajar podrá ser negada o revocada en caso de que no se den las garantías mínimas de salud, seguridad social y educación del adolescente.",
+     "ubicacion": "Ley 1098 de 2006, art. 113, parágrafo"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q891",
+   "caso": "C763",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Jornada de trabajo de los adolescentes",
+   "enunciado": "Según el artículo 114 de la Ley 1098 de 2006, el horario que la ferretería le propone a Mateo",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "se ajusta: no pasa de seis horas diarias y, desde los 16 años, el límite de salida es a las 8:00 de la noche.",
+     "j": "Es incorrecta. Acierta en las seis horas diarias, pero el límite de las 8:00 de la noche corresponde a los adolescentes mayores de diecisiete años. A los 16 años, el artículo 114 fija la salida hasta las 6:00 de la tarde y un máximo de treinta horas semanales."
+    },
+    {
+     "l": "B",
+     "t": "no se ajusta: a su edad la jornada es diurna, de máximo seis horas diarias, treinta semanales y hasta las 6:00 p. m.",
+     "j": "Es correcta. Mateo tiene 16 años, así que está entre los mayores de 15 y menores de 17. Para ellos el artículo 114 fija jornada diurna máxima de seis horas diarias y treinta a la semana, hasta las 6:00 de la tarde; el horario propuesto suma 36 horas y termina a las 8:00 p. m."
+    },
+    {
+     "l": "C",
+     "t": "se ajusta: el tope de treinta horas a la semana solo rige para quienes todavía no han cumplido 16 años.",
+     "j": "Es incorrecta. Inventa un corte de edad que el artículo 114 no tiene. El tope de treinta horas semanales se aplica a los mayores de 15 y menores de 17 años, grupo en el que está Mateo con 16 años."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Para resolver el caso hay que hacer dos operaciones. Primero, ubicar a Mateo en el grupo de edad: con 16 años es mayor de 15 y menor de 17. Segundo, comparar el horario propuesto con la regla de ese grupo en el artículo 114 de la Ley 1098 de 2006: jornada diurna, máximo seis horas diarias y treinta a la semana, hasta las 6:00 de la tarde. De lunes a sábado, de 2:00 a 8:00 p. m., suma 36 horas y termina dos horas después del límite. El distractor más cercano usa la regla de los mayores de 17 años. En la CNSC, cuando una norma tiene tramos de edad, ubique primero el tramo y solo después aplique los límites.",
+   "fuente": "Ley 1098 de 2006, art. 114",
+   "consejo": "Entre 15 y 17 años: máximo 6 h diarias, 30 h semanales, hasta las 6:00 p. m. Mayores de 17: 8 h, 40 h, hasta las 8:00 p. m.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los adolescentes mayores de 15 y menores de 17 años, sólo podrán trabajar en jornada diurna máxima de seis horas diarias y treinta horas a la semana y hasta las 6:00 de la tarde.",
+     "ubicacion": "Ley 1098 de 2006, art. 114, numeral 1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q892",
+   "caso": "C763",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Salario de los adolescentes autorizados para trabajar",
+   "enunciado": "Sobre la oferta de pagarle a Mateo menos del salario mínimo, el artículo 115 de la Ley 1098 de 2006 establece que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "su salario puede quedar por debajo del mínimo mientras sea aprendiz, si es proporcional al tiempo trabajado.",
+     "j": "Es incorrecta. Toma una parte real del artículo, la proporcionalidad al tiempo trabajado, y le agrega una excepción que no existe. El artículo 115 dice que en ningún caso la remuneración podrá ser inferior al salario mínimo legal vigente."
+    },
+    {
+     "l": "B",
+     "t": "su salario lo acuerdan libremente el empleador y los padres, porque el código solo regula el permiso y la jornada.",
+     "j": "Es incorrecta. El Código de la Infancia y la Adolescencia no se limita al permiso y a la jornada: el artículo 115 regula el salario y prohíbe que la remuneración sea inferior al salario mínimo legal vigente."
+    },
+    {
+     "l": "C",
+     "t": "su salario depende de la actividad y del tiempo trabajado, y nunca puede ser inferior al salario mínimo legal vigente.",
+     "j": "Es correcta. El artículo 115 dice que el adolescente autorizado tiene derecho a un salario de acuerdo con la actividad y proporcional al tiempo trabajado, y agrega que en ningún caso la remuneración podrá ser inferior al salario mínimo legal vigente."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 115 de la Ley 1098 de 2006 contiene dos reglas que funcionan juntas. La primera: el adolescente autorizado para trabajar tiene derecho a un salario de acuerdo con la actividad que desempeña y proporcional al tiempo trabajado. La segunda pone un piso: en ningún caso la remuneración podrá ser inferior al salario mínimo legal vigente. Por eso la oferta de pagarle menos «porque es menor de edad» va contra la norma. El distractor más atractivo usa la proporcionalidad para justificar una excepción que el artículo no prevé. En la CNSC, cuando lea «en ningún caso», tómelo como un límite que no admite las excepciones que propongan las opciones.",
+   "fuente": "Ley 1098 de 2006, art. 115",
+   "consejo": "Adolescente trabajador: salario según actividad y tiempo, y en ningún caso inferior al mínimo legal vigente.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En ningún caso la remuneración podrá ser inferior al salario mínimo legal vigente.",
+     "ubicacion": "Ley 1098 de 2006, art. 115"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los adolescentes autorizados para trabajar tendrán derecho a un salario de acuerdo a la actividad desempeñada y proporcional al tiempo trabajado.",
+     "ubicacion": "Ley 1098 de 2006, art. 115"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q893",
+   "caso": "C765",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Derechos de la adolescente trabajadora en caso de maternidad",
+   "enunciado": "Según el artículo 116 de la Ley 1098 de 2006, la situación laboral de Daniela debe atenderse así:",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "desde el séptimo mes y en la lactancia, su jornada puede bajar a cuatro horas, con salario proporcional a ellas.",
+     "j": "Es incorrecta. Acierta en el límite de cuatro horas y en el periodo, pero acepta el descuento que propone el empleador. El artículo 116 dice expresamente que la reducción se hace sin disminución de su salario y prestaciones sociales."
+    },
+    {
+     "l": "B",
+     "t": "desde el séptimo mes y en la lactancia, su jornada no puede exceder cuatro horas diarias, sin bajar su salario.",
+     "j": "Es correcta. El artículo 116 dispone que la jornada de la adolescente mayor de 15 y menor de 18 años no podrá exceder de cuatro horas diarias a partir del séptimo mes de gestación y durante la lactancia, sin disminución de su salario y prestaciones sociales."
+    },
+    {
+     "l": "C",
+     "t": "desde el séptimo mes, su jornada no puede exceder seis horas diarias, y la protección termina con el parto.",
+     "j": "Es incorrecta. Cambia el límite y el periodo: el artículo 116 fija cuatro horas diarias, no seis, y la protección se mantiene durante la lactancia, de modo que no termina el día del parto."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 116 de la Ley 1098 de 2006 protege a la adolescente trabajadora gestante o lactante con tres elementos: un límite (no más de cuatro horas diarias), un periodo (desde el séptimo mes de gestación y durante la lactancia) y una garantía económica (sin disminución de su salario y prestaciones sociales). El distractor más cercano conserva el límite y el periodo, pero acepta el descuento salarial; el otro cambia las horas y acorta la protección. En la CNSC, cuando una norma protege un derecho, revise si la opción conserva todas las garantías: una que acierta en las horas pero permite reducir el salario sigue siendo contraria a la norma.",
+   "fuente": "Ley 1098 de 2006, art. 116",
+   "consejo": "Adolescente gestante (desde el 7.º mes) o lactante: máximo 4 h diarias, sin rebajar salario ni prestaciones.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "la jornada de la adolescente mayor de quince (15) y menor de dieciocho (18) años, no podrá exceder de cuatro horas diarias",
+     "ubicacion": "Ley 1098 de 2006, art. 116"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "partir del séptimo mes de gestación y durante la lactancia, sin disminución de su salario y prestaciones sociales.",
+     "ubicacion": "Ley 1098 de 2006, art. 116"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q896",
+   "caso": "C765",
+   "familia": "LC-INF",
+   "dificultad": 3,
+   "competencia": "Comprender cómo se articulan las partes de un texto",
+   "enunciado": "En el artículo 116 de la Ley 1098 de 2006, la expresión «Sin perjuicio de los derechos consagrados en el Capítulo V del Título VIII del Código Sustantivo del Trabajo» indica que la regla de las cuatro horas",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "se suma a los derechos de maternidad del Código Sustantivo del Trabajo, que la adolescente conserva.",
+     "j": "Es correcta. «Sin perjuicio de» significa que la regla no afecta ni elimina lo que ya está reconocido: la protección de las cuatro horas se agrega a los derechos de maternidad del Código Sustantivo del Trabajo, que Daniela mantiene."
+    },
+    {
+     "l": "B",
+     "t": "reemplaza los derechos de maternidad del Código Sustantivo del Trabajo cuando la trabajadora es adolescente.",
+     "j": "Es incorrecta. Lee la expresión al revés, como si significara «en lugar de». Es la tesis del empleador del caso, pero «sin perjuicio de» indica justamente que los derechos del Código Sustantivo del Trabajo no se pierden."
+    },
+    {
+     "l": "C",
+     "t": "solo se aplica si la adolescente no tiene los derechos de maternidad del Código Sustantivo del Trabajo.",
+     "j": "Es incorrecta. Convierte la expresión en una condición excluyente que el texto no establece. «Sin perjuicio de» no fija cuándo se aplica la regla; indica que convive con los derechos del Código Sustantivo del Trabajo."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La pregunta evalúa el sentido de un conector frecuente en las normas. «Sin perjuicio de» significa que lo que se dispone a continuación no afecta, no elimina ni reemplaza lo que se menciona. En el artículo 116 de la Ley 1098 de 2006, la regla de las cuatro horas diarias para la adolescente gestante o lactante se aplica sin perjuicio de los derechos de maternidad del Código Sustantivo del Trabajo: ambos se suman. Por eso el argumento del empleador del caso es equivocado. Los distractores leen el conector como sustitución o como condición. En lectura crítica de normas, cada vez que aparezca «sin perjuicio de», pregúntese qué derecho o competencia se está conservando.",
+   "fuente": "Ley 1098 de 2006, art. 116 (lectura inferencial)",
+   "consejo": "«Sin perjuicio de» = se suma y se conserva; no reemplaza ni condiciona.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Sin perjuicio de los derechos consagrados en el Capítulo V del Título VIII del Código Sustantivo del Trabajo",
+     "ubicacion": "Ley 1098 de 2006, art. 116"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q894",
+   "caso": "C766",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Prohibición de trabajos peligrosos para menores de 18 años",
+   "enunciado": "Con base en el artículo 117 de la Ley 1098 de 2006, la asignación de fumigar con agroquímicos",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "es válida, porque tiene permiso del inspector, consentimiento de los padres y jornada dentro del límite.",
+     "j": "Es incorrecta. Suma requisitos reales del trabajo adolescente (autorización, solicitud de los padres, límites de jornada), pero ninguno habilita una labor nociva. El artículo 117 prohíbe esos trabajos a toda persona menor de 18 años."
+    },
+    {
+     "l": "B",
+     "t": "está prohibida, porque es nociva para su salud y él es menor de 18, aunque tenga permiso y consentimiento.",
+     "j": "Es correcta. El artículo 117 prohíbe que una persona menor de 18 años realice trabajos que impliquen peligro o sean nocivos para su salud. La prohibición no se levanta con la autorización de trabajo, el consentimiento de los padres ni el equipo de protección."
+    },
+    {
+     "l": "C",
+     "t": "es válida solo si el empleador le entrega el equipo de protección y la jornada no pasa de cuatro horas.",
+     "j": "Es incorrecta. Propone condiciones que el artículo 117 no prevé para estos trabajos. Las cuatro horas diarias son la regla del artículo 116 para la adolescente gestante o lactante, y el equipo de protección no vuelve permitido un trabajo nocivo."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso pone a prueba la diferencia entre requisitos y prohibiciones. La autorización del inspector, la solicitud de los padres y los límites de jornada son requisitos para que un adolescente trabaje; pero el artículo 117 de la Ley 1098 de 2006 establece una prohibición: ninguna persona menor de 18 años podrá ser empleada ni realizar trabajos que impliquen peligro o sean nocivos para su salud e integridad, ni las peores formas de trabajo infantil. Fumigar con agroquímicos es nocivo para la salud, así que ningún requisito cumplido la vuelve permitida. En la CNSC, cuando una opción acumula requisitos cumplidos, verifique primero si la actividad está prohibida, porque la prohibición prevalece.",
+   "fuente": "Ley 1098 de 2006, art. 117",
+   "consejo": "Trabajo peligroso o nocivo: prohibido a menores de 18, aunque haya permiso, consentimiento o equipo de protección.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Ninguna persona menor de 18 años podrá ser empleada o realizar trabajos que impliquen peligro o que sean nocivos para su salud e integridad física o psicológica o los considerados como peores formas de trabajo infantil.",
+     "ubicacion": "Ley 1098 de 2006, art. 117"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q895",
+   "caso": "C767",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Garantías del adolescente indígena trabajador",
+   "enunciado": "Según el artículo 118 de la Ley 1098 de 2006, en el proceso laboral que inició el estudiante",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "es obligatoria la intervención de las autoridades de su pueblo, y se informa a la Dirección de Etnias del Ministerio del Interior.",
+     "j": "Es correcta. El artículo 118 dispone que, cuando el demandante en un proceso laboral es un adolescente indígena, es obligatoria la intervención de las autoridades de su respectivo pueblo, y que se informará a la Dirección de Etnias del Ministerio del Interior."
+    },
+    {
+     "l": "B",
+     "t": "las autoridades de su pueblo pueden intervenir si el juez lo considera conveniente, y se informa al defensor de familia.",
+     "j": "Es incorrecta. Convierte en facultativa una intervención que el artículo 118 declara obligatoria y cambia la entidad a la que se informa: la norma nombra a la Dirección de Etnias del Ministerio del Interior, no al defensor de familia."
+    },
+    {
+     "l": "C",
+     "t": "es obligatoria la intervención del inspector de trabajo que lo autorizó, y se informa a la Dirección de Etnias.",
+     "j": "Es incorrecta. Acierta en el aviso a la Dirección de Etnias, pero cambia a quién corresponde intervenir: el artículo 118 exige la intervención de las autoridades del pueblo del adolescente, no la del inspector de trabajo."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 118 de la Ley 1098 de 2006 establece dos garantías cuando un adolescente indígena es demandante en un proceso laboral: la intervención obligatoria de las autoridades de su respectivo pueblo y el aviso a la Dirección de Etnias del Ministerio del Interior o la dependencia que haga sus veces. Esta regla reconoce el carácter diverso de la Nación y el papel de las autoridades propias de cada pueblo. Los distractores cambian la fuerza de la regla (de obligatoria a facultativa) o el sujeto que interviene. En la CNSC, preste atención a las palabras «será obligatoria»: una opción que la vuelve opcional o la traslada a otra autoridad no respeta la norma.",
+   "fuente": "Ley 1098 de 2006, art. 118",
+   "consejo": "Adolescente indígena demandante en proceso laboral: intervienen obligatoriamente sus autoridades; se informa a la Dirección de Etnias.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En los procesos laborales en que sea demandante un adolescente indígena será obligatoria la intervención de las autoridades de su respectivo pueblo. Igualmente se informará a la Dirección de Etnias del Ministerio del Interior o de la dependencia que haga sus veces.",
+     "ubicacion": "Ley 1098 de 2006, art. 118"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q897",
+   "caso": "C768",
+   "familia": "NOR-SERV",
+   "dificultad": 3,
+   "competencia": "Prohibición de cuotas adicionales",
+   "enunciado": "Con base en el artículo 203 de la Ley 115 de 1994, la docente debe advertir que la cuota",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "se puede exigir si la recauda la asociación de padres y no la institución, que así no la cobra por sí misma.",
+     "j": "Es incorrecta. Busca un atajo que el artículo 203 cierra de forma expresa: los establecimientos no pueden exigir cuotas adicionales por sí mismos ni por medio de las asociaciones de padres de familia ni de otras organizaciones."
+    },
+    {
+     "l": "B",
+     "t": "se puede exigir como bono de aporte de capital, porque su destino es el mejoramiento del proyecto educativo institucional.",
+     "j": "Es incorrecta. Acierta en que el bono tiene como destino el mejoramiento del proyecto educativo institucional, pero olvida a quién se permite: solo a los establecimientos privados sin ánimo de lucro en régimen controlado, no a una institución oficial."
+    },
+    {
+     "l": "C",
+     "t": "no se puede exigir, ni directamente ni por medio de la asociación, y el bono solo aplica a privados sin ánimo de lucro.",
+     "j": "Es correcta. El artículo 203 prohíbe exigir cuotas adicionales por sí mismos o por medio de las asociaciones de padres, y la única excepción, el bono como aporte de capital, es solo para establecimientos privados sin ánimo de lucro en régimen controlado."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 203 de la Ley 115 de 1994 tiene una regla general y una excepción. La regla: los establecimientos educativos no pueden exigir cuotas, bonos o tarifas adicionales a las aprobadas, ni por sí mismos ni por medio de las asociaciones de padres de familia u otras organizaciones. La excepción: solo los establecimientos privados sin ánimo de lucro bajo régimen controlado pueden establecer un bono como aporte de capital destinado al proyecto educativo institucional. Una institución oficial no cabe en la excepción, y cambiar el nombre del cobro o el recaudador no lo vuelve válido. En la CNSC, antes de aplicar una excepción, verifique que el caso cumpla cada una de sus condiciones.",
+   "fuente": "Ley 115 de 1994, art. 203",
+   "consejo": "Ninguna cuota adicional exigida, ni por medio de la asociación de padres. El bono de capital: solo privados sin ánimo de lucro en régimen controlado.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Los establecimientos educativos no podrán exigir por sí mismos, ni por medio de las asociaciones de padres de familia, ni de otras organizaciones, cuotas, bonos o tarifas adicionales a las aprobadas por concepto de matrículas, pensiones y cobros periódicos",
+     "ubicacion": "Ley 115 de 1994, art. 203"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Sólo los establecimientos educativos privados sin ánimo de lucro, podrán establecer un bono como aporte de capital, con destino al mejoramiento del proyecto educativo institucional, siempre y cuando se encuentren bajo el régimen controlado establecido en el artículo 202. En este caso se deberá expedir el título correspondiente.",
+     "ubicacion": "Ley 115 de 1994, art. 203"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q898",
+   "caso": "C769",
+   "familia": "LC-INF",
+   "dificultad": 3,
+   "competencia": "Comprender cómo se articulan las partes de un texto",
+   "enunciado": "Según el texto, la excepción del bono como aporte de capital opera cuando",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el establecimiento es privado sin ánimo de lucro, está en régimen controlado, destina el bono al PEI y expide el título.",
+     "j": "Es correcta. Reúne todas las condiciones del texto: «Sólo» los privados sin ánimo de lucro, con destino al mejoramiento del proyecto educativo institucional, «siempre y cuando» estén en régimen controlado, y en ese caso se deberá expedir el título correspondiente."
+    },
+    {
+     "l": "B",
+     "t": "el establecimiento es privado, con o sin ánimo de lucro, está en régimen controlado y destina el bono al PEI.",
+     "j": "Es incorrecta. Amplía la excepción a los privados con ánimo de lucro, cuando el texto empieza con «Sólo los establecimientos educativos privados sin ánimo de lucro». Además omite la obligación de expedir el título correspondiente."
+    },
+    {
+     "l": "C",
+     "t": "el establecimiento, oficial o privado, tiene el aval de la asociación de padres, destina el bono al PEI y expide el título.",
+     "j": "Es incorrecta. Incluye a los establecimientos oficiales, que el texto no menciona, y agrega el aval de la asociación de padres como condición, cuando la norma prohíbe exigir cobros por medio de esas asociaciones."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La pregunta evalúa cómo se articulan las condiciones de una excepción. En el artículo 203, la palabra «Sólo» limita el sujeto (establecimientos privados sin ánimo de lucro); la expresión «con destino a» fija la finalidad (mejorar el proyecto educativo institucional); «siempre y cuando» introduce una condición adicional (estar bajo el régimen controlado del artículo 202), y la última oración agrega una obligación (expedir el título correspondiente). Las opciones incorrectas amplían el sujeto o inventan condiciones. En lectura crítica, cuando un texto use «sólo», «siempre y cuando» o «en este caso», haga una lista de las condiciones y compruebe que la opción elegida no quite ni agregue ninguna.",
+   "fuente": "Ley 115 de 1994, art. 203 (lectura inferencial)",
+   "consejo": "«Sólo» limita el sujeto; «siempre y cuando» suma una condición: compruebe la lista completa.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Sólo los establecimientos educativos privados sin ánimo de lucro, podrán establecer un bono como aporte de capital, con destino al mejoramiento del proyecto educativo institucional, siempre y cuando se encuentren bajo el régimen controlado establecido en el artículo 202. En este caso se deberá expedir el título correspondiente.",
+     "ubicacion": "Ley 115 de 1994, art. 203"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K139",
+   "ficha": "F70",
+   "familia": "PED-CURR",
+   "dificultad": 1,
+   "competencia": "Concepto de educación en el ambiente",
+   "enunciado": "Según el artículo 204 de la Ley 115 de 1994, la educación en el ambiente es la que se practica",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "en espacios del colegio distintos al aula, durante la jornada escolar, por medio de proyectos pedagógicos transversales.",
+     "j": "Es incorrecta. Confunde la educación en el ambiente con actividades escolares fuera del aula. El artículo 204 la ubica en espacios diferentes a los escolares y en el tiempo libre, no durante la jornada ni dentro del colegio."
+    },
+    {
+     "l": "B",
+     "t": "en espacios pedagógicos distintos a los familiares y escolares, usando el tiempo libre de los educandos.",
+     "j": "Es correcta. El artículo 204 la define como la que se practica en los espacios pedagógicos diferentes a los familiares y escolares mediante la utilización del tiempo libre de los educandos. Las dos notas que la identifican son el espacio y el tiempo libre."
+    },
+    {
+     "l": "C",
+     "t": "en el hogar y en el barrio, por medio de actividades que la familia organiza en el tiempo libre.",
+     "j": "Es incorrecta. Acierta en el tiempo libre, pero incluye el hogar, que es un espacio familiar. El artículo 204 define la educación en el ambiente justamente por practicarse en espacios diferentes a los familiares y escolares."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 204 de la Ley 115 de 1994 reconoce que el proceso educativo se desarrolla en la familia, en el establecimiento educativo, en el ambiente y en la sociedad. Dentro de ese marco, la educación en el ambiente tiene dos rasgos que la distinguen: se practica en espacios pedagógicos diferentes a los familiares y escolares, y utiliza el tiempo libre de los educandos. Los distractores cambian uno de esos rasgos: uno la lleva al colegio durante la jornada y otro la ubica en el hogar. Para la prueba, recuerde la definición por exclusión: no es la casa ni el colegio, y ocurre en el tiempo libre.",
+   "fuente": "Ley 115 de 1994, art. 204",
+   "consejo": "Educación en el ambiente: ni casa ni colegio; espacios pedagógicos distintos y tiempo libre.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "La educación en el ambiente es aquella que se practica en los espacios pedagógicos diferentes a los familiares y escolares mediante la utilización del tiempo libre de los educandos.",
+     "ubicacion": "Ley 115 de 1994, art. 204"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K140",
+   "ficha": "F70",
+   "familia": "PED-CURR",
+   "dificultad": 2,
+   "competencia": "Objetivos de la educación en el ambiente",
+   "enunciado": "Según el artículo 204 de la Ley 115 de 1994, uno de los objetivos de la educación en el ambiente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reemplazar las actividades extracurriculares del establecimiento por actividades organizadas por la comunidad.",
+     "j": "Es incorrecta. El artículo 204 habla de complementar la educación de la familia y del establecimiento, no de reemplazar lo que hace el colegio. Ningún objetivo de la norma propone sustituir actividades escolares."
+    },
+    {
+     "l": "B",
+     "t": "valorar los aprendizajes logrados fuera del aula para incluirlos en el informe periódico de evaluación escolar.",
+     "j": "Es incorrecta. Mezcla la educación en el ambiente con la evaluación escolar. Los objetivos del artículo 204 se refieren al uso constructivo del tiempo libre, a actividades de recreación, arte, cultura y deporte, y a las formas asociativas."
+    },
+    {
+     "l": "C",
+     "t": "propiciar formas asociativas para que los educandos complementen la educación de la familia y del establecimiento.",
+     "j": "Es correcta. El literal c del artículo 204 fija como objetivo propiciar las formas asociativas para que los educandos complementen la educación ofrecida en la familia y en los establecimientos educativos. La palabra clave es «complementen»."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 204 de la Ley 115 de 1994 señala tres objetivos para la educación en el ambiente: enseñar la utilización constructiva del tiempo libre para el perfeccionamiento personal y el servicio a la comunidad; fomentar actividades de recreación, arte, cultura, deporte y semejantes, apropiadas a la edad; y propiciar las formas asociativas para que los educandos complementen la educación ofrecida en la familia y en los establecimientos educativos. La relación que establece la norma es de complemento: la educación en el ambiente se suma a la de la familia y la escuela, no las reemplaza ni se confunde con la evaluación escolar. Recuerde los tres objetivos como tiempo libre, actividades y asociación.",
+   "fuente": "Ley 115 de 1994, art. 204",
+   "consejo": "Tres objetivos: tiempo libre constructivo; recreación, arte, cultura y deporte; formas asociativas que complementan.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Propiciar las formas asociativas, para que los educandos complementen la educación ofrecida en la familia y en los establecimientos educativos.",
+     "ubicacion": "Ley 115 de 1994, art. 204, literal c"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "Enseñar la utilización constructiva del tiempo libre para el perfeccionamiento personal y el servicio a la comunidad;",
+     "ubicacion": "Ley 115 de 1994, art. 204, literal a"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q899",
+   "caso": "C770",
+   "familia": "DIS-FALLAS",
+   "dificultad": 3,
+   "competencia": "Detección de fallas según el grupo de grados",
+   "enunciado": "La actividad que mejor corresponde al desempeño de décimo a undécimo es pedir a los estudiantes que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "describan la falla, formulen hipótesis sobre su causa, las prueben por descarte y propongan cómo repararla.",
+     "j": "Es correcta. Corresponde al estándar de décimo a undécimo: detectar, describir y formular hipótesis sobre fallas en sistemas tecnológicos sencillos, siguiendo un proceso de prueba y descarte, y proponer estrategias para repararlas. La formulación de hipótesis es lo que marca el avance."
+    },
+    {
+     "l": "B",
+     "t": "ubiquen la falla en el sistema mediante prueba y descarte y luego propongan soluciones para el riego.",
+     "j": "Es incorrecta. Es una buena actividad, pero corresponde al estándar de octavo a noveno: detectar fallas en sistemas tecnológicos sencillos mediante prueba y descarte y proponer soluciones. Le falta describir la falla y formular hipótesis, que la Guía 30 agrega en décimo a undécimo."
+    },
+    {
+     "l": "C",
+     "t": "comparen sistemas de riego comerciales según características, costos y eficiencia, y elijan el mejor.",
+     "j": "Es incorrecta. Comparar soluciones según características, costos y eficiencia es otro desempeño de la Guía 30, de octavo a noveno, y no trabaja la detección de fallas: reemplaza el sistema en lugar de diagnosticar qué le pasa."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La Guía 30 gradúa la detección de fallas por grupos de grados. En octavo a noveno, el estudiante detecta fallas en sistemas tecnológicos sencillos mediante prueba y descarte y propone soluciones. En décimo a undécimo se agrega un paso de razonamiento: describir la falla y formular hipótesis sobre ella, siguiendo un proceso de prueba y descarte, para proponer estrategias de reparación. Por eso, aunque ubicar la falla por descarte es valioso, solo la actividad que incluye describir y formular hipótesis responde a lo que pide el caso. En la CNSC, cuando el enunciado nombra un grupo de grados, compare los verbos del estándar: el nivel superior suele agregar análisis o explicación.",
+   "fuente": "Guía 30 MEN (2008), estándares de octavo a noveno y de décimo a undécimo",
+   "consejo": "Fallas: 8.°-9.° detecta por prueba y descarte; 10.°-11.° además describe y formula hipótesis.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Detecto, describo y formulo hipótesis sobre fallas en sistemas tecnológicos sencillos (siguiendo un proceso de prueba y descarte) y propongo estrategias para repararlas.",
+     "ubicacion": "Guía 30 MEN (2008), estándares de décimo a undécimo"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Detecto fallas en sistemas tecnológicos sencillos (mediante un proceso de prueba y descarte) y propongo soluciones.",
+     "ubicacion": "Guía 30 MEN (2008), estándares de octavo a noveno"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q900",
+   "caso": "C771",
+   "familia": "DIS-COMP",
+   "dificultad": 2,
+   "competencia": "Ubicación de evidencias en los componentes del área",
+   "enunciado": "Según las Orientaciones Curriculares, la ubicación adecuada de ambas evidencias es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el componente Tecnología, Informática y Sociedad, porque las dos evidencias evalúan productos y sus impactos.",
+     "j": "Es incorrecta. Ese componente se centra en las dimensiones ética, política y crítica frente a los productos tecnológicos y sus impactos. Las Orientaciones ubican la detección de fallas y las soluciones innovadoras en Solución de problemas."
+    },
+    {
+     "l": "B",
+     "t": "el componente Solución de problemas, como extremos de una progresión que va de las fallas a soluciones innovadoras.",
+     "j": "Es correcta. Las Orientaciones describen el componente Solución de problemas con Tecnología e Informática con una progresión interna que va desde la detección de fallas, como cuando un niño dice que un juguete no funciona, hasta las alternativas de solución novedosas e innovadoras."
+    },
+    {
+     "l": "C",
+     "t": "dos componentes distintos: la falla del juguete en Uso y apropiación, y las soluciones innovadoras en Solución de problemas.",
+     "j": "Es incorrecta. Acierta en una de las dos ubicaciones, pero separa lo que las Orientaciones presentan como una sola progresión interna del mismo componente: de la detección de fallas a las alternativas innovadoras, ambas en Solución de problemas."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las Orientaciones Curriculares de Tecnología e Informática (2022) organizan el área en cuatro componentes. El de Solución de problemas con Tecnología e Informática se centra en el diseño, la creación y la transformación de la realidad cotidiana en soluciones tecnológicas, y sus evidencias siguen una progresión interna: desde la detección de fallas en un producto tecnológico, por ejemplo cuando un niño dice que un juguete no funciona, hasta la presentación de alternativas de solución novedosas e innovadoras. Por eso ambas evidencias van en el mismo componente, en grados distintos. En la CNSC, una progresión dentro de un componente no se reparte entre componentes diferentes.",
+   "fuente": "Orientaciones Curriculares T&I (2022), 3.3.1.3. Solución de problemas con Tecnología e Informática",
+   "consejo": "Solución de problemas: progresión desde detectar fallas (el juguete no funciona) hasta proponer soluciones innovadoras.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Las evidencias de aprendizaje están organizadas según una progresión interna que van desde la detección de fallas en un producto tecnológico, por ejemplo, cuando un niño dice que un juguete no funciona, hasta la presentación de alternativas de solución novedosas e innovadoras",
+     "ubicacion": "Orientaciones Curriculares T&I (2022), 3.3.1.3. Solución de problemas con Tecnología e Informática"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Se centra en el estudio, reflexión, comprensión y manejo de los actos de diseño, descubrimiento, creación, proposición y transformación de la realidad cotidiana en soluciones tecnológicas",
+     "ubicacion": "Orientaciones Curriculares T&I (2022), 3.3.1.3. Solución de problemas con Tecnología e Informática"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q901",
+   "caso": "C772",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Funciones del comité escolar frente al comité municipal",
+   "enunciado": "De acuerdo con los artículos 10 y 13 de la Ley 1620 de 2013, la propuesta que corresponde al comité escolar de convivencia es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "garantizar que las entidades del Sistema en el municipio apropien e implementen adecuadamente la Ruta de Atención.",
+     "j": "Es incorrecta. Es la función 2 del artículo 10, propia de los comités municipales, distritales o departamentales: garantizar que la Ruta sea apropiada e implementada en su jurisdicción por las entidades del Sistema. El comité escolar activa la Ruta en casos concretos."
+    },
+    {
+     "l": "B",
+     "t": "formular recomendaciones para garantizar el buen funcionamiento del Sistema de convivencia en el municipio.",
+     "j": "Es incorrecta. Es la función 10 del artículo 10, que corresponde a los comités municipales, distritales o departamentales. El comité escolar actúa en el establecimiento y no formula recomendaciones sobre el Sistema en el nivel municipal."
+    },
+    {
+     "l": "C",
+     "t": "promover la vinculación de la institución a estrategias y programas de convivencia que se adelanten en la región.",
+     "j": "Es correcta. Es la función 3 del artículo 13: promover la vinculación de los establecimientos a estrategias, programas y actividades de convivencia que se adelanten en la región. La mención de «la región» no la convierte en función del comité municipal."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La Ley 1620 de 2013 reparte funciones por niveles. El artículo 10 asigna a los comités municipales, distritales o departamentales tareas sobre el territorio, como garantizar que las entidades del Sistema apropien e implementen la Ruta en su jurisdicción o formular recomendaciones para el funcionamiento del Sistema en ese nivel. El artículo 13 asigna al comité escolar tareas en el establecimiento, entre ellas promover que la institución se vincule a estrategias y programas de convivencia que se adelanten en la región. El error típico es pensar que toda mención a la región o al territorio es del comité municipal. En la CNSC, pregúntese sobre quién recae la acción: el establecimiento o las entidades del territorio.",
+   "fuente": "Ley 1620 de 2013, arts. 10 y 13",
+   "consejo": "Comité escolar: vincula el colegio a programas de la región. Comité municipal: garantiza la Ruta y recomienda sobre el Sistema en su territorio.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Promover la vinculación de los establecimientos educativos a estrategias, programas y actividades de convivencia y construcción de ciudadanía que se adelanten en la región y que respondan a las necesidades de su comunidad educativa.",
+     "ubicacion": "Ley 1620 de 2013, art. 13, numeral 3"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Garantizar que la Ruta de Atención Integral para la Convivencia Escolar sea apropiada e implementada adecuadamente en la jurisdicción respectiva, por las entidades que hacen parte del Sistema en el marco de sus responsabilidades.",
+     "ubicacion": "Ley 1620 de 2013, art. 10, numeral 2"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Formular recomendaciones para garantizar el adecuado funcionamiento del Sistema en el nivel municipal, distrital o departamental.",
+     "ubicacion": "Ley 1620 de 2013, art. 10, numeral 10"
+    }
+   ]
+  }
+ ]
+}
