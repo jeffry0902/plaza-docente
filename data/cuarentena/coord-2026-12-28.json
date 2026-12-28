@@ -1,0 +1,60 @@
+{
+ "id": "coord-2026-12-28",
+ "fecha": "2026-12-28",
+ "cargo": "coordinador",
+ "motivo": "Verificación ciega 2026-12-28: CO244 (GDI-COMPET) tuvo dos opciones defendibles; la evidencia de socializar metas y acordar aportes con los estamentos también puede leerse como gestión comunitaria (compromiso colectivo).",
+ "casos": [
+  {
+   "id": "CK205",
+   "titulo": "Dos evidencias para el portafolio",
+   "texto": "Al cierre del año, usted prepara su portafolio para la evaluación anual de desempeño como coordinador. Tiene dos evidencias por ubicar: 1) condujo con los estamentos una jornada para socializar las metas institucionales del PEI y acordó con cada uno sus aportes para alcanzarlas; 2) organizó, según el plan operativo, la distribución entre las sedes de los computadores portátiles recibidos y de los recursos para su mantenimiento."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "id": "CO244",
+   "tipo": "caso",
+   "caso": "CK205",
+   "familia": "GDI-COMPET",
+   "dificultad": 2,
+   "enunciado": "Según la Resolución 3842, las evidencias 1 y 2 corresponden, respectivamente, a las áreas de gestión",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "comunitaria y administrativa, porque la primera evidencia fomenta el compromiso colectivo de los estamentos con la institución.",
+     "j": "Es incorrecta. Acierta con la segunda evidencia, pero la primera no busca el clima institucional ni las redes con el entorno: guía a la comunidad educativa hacia las metas del PEI, que es lo que define la gestión directiva."
+    },
+    {
+     "l": "B",
+     "t": "directiva y administrativa, porque la primera evidencia guía a la comunidad hacia las metas y la segunda distribuye recursos.",
+     "j": "Es correcta. La gestión directiva involucra la capacidad para guiar a la comunidad educativa hacia el logro de las metas institucionales; la administrativa, la obtención, distribución y articulación de recursos físicos y financieros."
+    },
+    {
+     "l": "C",
+     "t": "directiva y académica, porque la segunda evidencia dota a las sedes de recursos para el aprendizaje en el aula.",
+     "j": "Es incorrecta. Acierta con la primera evidencia, pero distribuir equipos y recursos de mantenimiento según el plan operativo es gestión administrativa; la académica se ocupa de diseñar, implementar y evaluar el currículo."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Resolución 3842 agrupa las competencias funcionales del directivo en cuatro áreas de gestión. La directiva «involucra la capacidad para guiar a la comunidad educativa hacia el logro de las metas institucionales»; la administrativa involucra «la obtención, distribución y articulación de recursos humanos, físicos y financieros». La primera evidencia orienta a los estamentos hacia las metas del PEI y la segunda distribuye equipos y recursos según el plan operativo. Los distractores se apoyan en efectos secundarios (compromiso colectivo, uso en el aula); clasifique por el propósito central de la acción, que es lo que describe cada área.",
+   "fuente": "Resolución 3842 de 2022, numeral 1.1.2, competencias funcionales.",
+   "consejo": "Clasifique por el propósito central: guiar hacia las metas = directiva; obtener y distribuir recursos = administrativa.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Involucra la capacidad para guiar a la comunidad educativa hacia el logro de las metas institucionales.",
+     "ubicacion": "Resolución 3842, num. 1.1.2, Gestión Directiva"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Involucra la capacidad de implementar acciones para la obtención, distribución y articulación de recursos humanos, físicos y financieros",
+     "ubicacion": "Resolución 3842, num. 1.1.2, Gestión Administrativa"
+    }
+   ],
+   "competencia": "Áreas de las competencias funcionales",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  }
+ ]
+}

@@ -1,0 +1,565 @@
+{
+ "id": "coord-2026-12-28",
+ "fecha": "2026-12-28",
+ "cargo": "coordinador",
+ "nota": "Lectura K035 (Decreto 1965, arts. 14 a 16: presidente y secretaría técnica de los comités territoriales y designación de los rectores representantes) con cuatro ítems (NOR-SIST). Rota GDI-AUTON, GDI-GOB, GAC-SIEE, GAC-ACOMP, GAF-TALENTO, GCO-COMUN y PSI-LID. Formatos ingreso 2022 y ascenso 2024 (la correcta es la de nivel avanzado). CO244 (GDI-COMPET) quedó en cuarentena tras la verificación ciega.",
+ "casos": [
+  {
+   "id": "CK203",
+   "titulo": "El rector va al comité municipal",
+   "texto": "En la sesión de noviembre del comité escolar de convivencia, el rector cuenta que, según los resultados consolidados de las pruebas Saber 11 del año en curso, el colegio obtuvo el puntaje más alto entre los establecimientos oficiales del municipio. Espera ser designado como integrante del comité municipal de convivencia escolar y le pide a usted, como coordinador, revisar en el Decreto 1965 cómo y cuándo se hace esa designación."
+  },
+  {
+   "id": "CK204",
+   "titulo": "La primera sesión del comité municipal",
+   "texto": "En enero, ya instalado el comité municipal de convivencia escolar, el rector, ahora integrante del comité, le pide a usted apoyo para preparar la primera sesión. Le cuenta que algunos integrantes no tienen claro qué tareas le corresponden a la secretaría técnica del comité y quién hará el seguimiento de las recomendaciones que se aprueben durante el año."
+  },
+  {
+   "id": "CK206",
+   "titulo": "La oferta de la alcaldía",
+   "texto": "La alcaldía del municipio certificado en el que usted trabaja ofrece a la institución dos apoyos con recursos propios: cofinanciar la dotación del laboratorio de ciencias de la media y vincular tres docentes de inglés, cuyo pago, a partir del segundo año, pasaría a cubrirse con la participación para educación del Sistema General de Participaciones. El rector le pide a usted un concepto antes de la reunión del consejo directivo."
+  },
+  {
+   "id": "CK207",
+   "titulo": "La propuesta que no entra al consejo",
+   "texto": "Un grupo de estudiantes de séptimo, que no son voceros, preparó una propuesta para organizar juegos en los descansos y pidió presentarla al consejo de estudiantes. El consejo respondió que en sus reuniones solo pueden participar los voceros de grado. Además, dos docentes le sugieren a usted que redacte un reglamento interno para el consejo, «porque se organiza muy mal»."
+  },
+  {
+   "id": "CK208",
+   "titulo": "El 38 % de séptimo en bajo",
+   "texto": "Al cerrar el segundo periodo, el informe muestra que el 38 % de los estudiantes de séptimo tiene desempeño bajo en matemáticas, en los tres grupos y con dos docentes distintos. En la reunión de área, los docentes proponen como única medida aplicar más evaluaciones de recuperación al final del periodo. Usted coordina la gestión académica de la jornada."
+  },
+  {
+   "id": "CK209",
+   "titulo": "¿A quién se evalúa este año?",
+   "texto": "Se acerca el cierre del año escolar y el rector le pide a usted organizar la evaluación anual de desempeño de los docentes de la jornada. Entre ellos están una docente de sociales, que trabajó en la institución todo el año, y un docente de química que llegó trasladado desde otro colegio siete semanas antes del cierre. El rector le propone, además, que usted quede como responsable de la evaluación «porque es quien acompaña a los docentes»."
+  },
+  {
+   "id": "CK210",
+   "titulo": "Las tardes en el parque",
+   "texto": "En los últimos meses, varios estudiantes de sexto y séptimo pasan las tardes solos en un parque cercano y se han presentado riñas y daños. En la reunión de padres, varias familias dicen que «lo que pasa por la tarde le toca al colegio». La escuela de padres de la institución se limita a algunas charlas sin una programación clara."
+  },
+  {
+   "id": "CK211",
+   "titulo": "El descanso por turnos",
+   "texto": "Usted quiere reorganizar el descanso de la jornada de la mañana porque el patio es pequeño y se presentan choques y caídas. Tiene una propuesta de descansos por turnos, pero sabe que afecta a docentes, estudiantes y a las familias que venden en la tienda escolar. El PEI tiene como objetivo formar en participación y cuidado mutuo."
+  },
+  {
+   "id": "CK212",
+   "titulo": "Planes de clase solo en la sede principal",
+   "texto": "En la autoevaluación institucional, el equipo de gestión académica revisa el componente «Planeación de clases». En la sede principal, los planes de clase desarrollan el plan de estudios y definen contenidos, logros, rol del docente y del estudiante, recursos didácticos, criterios de evaluación y estándares de referencia. En las dos sedes rurales, los docentes no los aplican. Usted debe proponer hacia dónde orientar el acompañamiento a los docentes durante el próximo año."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "id": "CO240",
+   "tipo": "caso",
+   "caso": "CK203",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "enunciado": "Sobre la duración de esa representación, usted le informa al rector que, si es designado, su período",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "empezaría el día en que reciba la comunicación de la designación y duraría doce meses contados desde esa fecha.",
+     "j": "Es incorrecta. El período no se cuenta desde la comunicación: el decreto lo fija en un año calendario, del 1 de enero al 31 de diciembre, y la designación es para la anualidad siguiente, no para el resto del año en curso."
+    },
+    {
+     "l": "B",
+     "t": "empezaría el 1 de enero siguiente y duraría mientras su colegio conserve los más altos puntajes del municipio.",
+     "j": "Es incorrecta. Acierta en la fecha de inicio, pero el período no depende de conservar los puntajes: el decreto lo fija en un año, del 1 de enero al 31 de diciembre. Cada año se repite el procedimiento con los nuevos resultados."
+    },
+    {
+     "l": "C",
+     "t": "iría del 1 de enero al 31 de diciembre siguientes, porque la designación es para la anualidad siguiente.",
+     "j": "Es correcta. El numeral 2 del artículo 16 dice que la designación es «para la anualidad siguiente», y el numeral 3 fija el período en un año contado del 1 de enero al 31 de diciembre."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 16 del Decreto 1965 regula la designación de los rectores ante los comités municipales, distritales y departamentales de convivencia escolar. La secretaría técnica comunica al rector «su designación como integrante del Comité municipal, distrital o departamental de Convivencia para la anualidad siguiente», y el período de los representantes «será de un año contado a partir del primero (1) de enero al treinta y uno (31) de diciembre». Por eso la designación conocida en noviembre no produce efectos inmediatos ni se prolonga por conservar los puntajes. La palabra clave del enunciado es «período»: un año calendario, el siguiente.",
+   "fuente": "Decreto 1965 de 2013, art. 16, numerales 2 y 3.",
+   "consejo": "Rector representante ante el comité territorial: designado para la anualidad siguiente; período del 1 de enero al 31 de diciembre.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "sobre su designación como integrante del Comité municipal, distrital o departamental de Convivencia para la anualidad siguiente.",
+     "ubicacion": "Decreto 1965, art. 16, num. 2"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "3. El período de los representantes, de que trata el presente artículo, será de un año contado a partir del primero (1) de enero al treinta y uno (31) de diciembre.",
+     "ubicacion": "Decreto 1965, art. 16, num. 3"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO241",
+   "tipo": "caso",
+   "caso": "CK203",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "enunciado": "El rector pregunta quién debe comunicarle la designación y en qué plazo. Según el artículo 16 del Decreto 1965, usted le explica que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la secretaría técnica del comité municipal se la comunicará dentro de los cinco días hábiles siguientes al recibo del reporte del Comité Nacional.",
+     "j": "Es correcta. El Comité Nacional, por medio de su secretaría técnica, informa a las secretarías técnicas territoriales los establecimientos con los más altos puntajes; la del comité municipal comunica al rector dentro de los cinco días hábiles siguientes a ese reporte."
+    },
+    {
+     "l": "B",
+     "t": "la secretaría técnica del Comité Nacional se la comunicará directamente dentro de los cinco días hábiles siguientes a la publicación de los resultados.",
+     "j": "Es incorrecta. Confunde los dos pasos del procedimiento: la secretaría técnica del Comité Nacional informa a las secretarías técnicas territoriales, y es la del comité municipal la que comunica al rector, contando el plazo desde el recibo del reporte."
+    },
+    {
+     "l": "C",
+     "t": "el comité municipal se la comunicará después de elegirlo en votación entre los rectores de los colegios con los mejores puntajes del municipio.",
+     "j": "Es incorrecta. El decreto no prevé una votación entre rectores: el representante es el rector del establecimiento con los más altos puntajes consolidados, y su designación la comunica la secretaría técnica del comité municipal en un plazo fijo."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El procedimiento del artículo 16 del Decreto 1965 tiene dos pasos. Primero, la Secretaría Técnica del Comité Nacional informa anualmente a las secretarías técnicas territoriales el nombre de los establecimientos oficial y no oficial con los más altos puntajes de Saber 11 del año en curso. Segundo, la secretaría técnica del comité municipal comunica a esos rectores su designación «dentro de los cinco (5) días hábiles siguientes al recibo del reporte». El distractor más cercano conserva el plazo de cinco días, pero cambia quién comunica y desde cuándo se cuenta. Recuerde: el Nacional informa a los territoriales; el territorial comunica al rector.",
+   "fuente": "Decreto 1965 de 2013, art. 16, numerales 1 y 2.",
+   "consejo": "Designación del rector: el Comité Nacional informa a la secretaría técnica territorial, y esta comunica al rector en 5 días hábiles.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "1. La Secretaría Técnica del Comité Nacional de Convivencia Escolar informará anualmente a las Secretarías Técnicas de los Comités municipales, distritales y departamentales de Convivencia Escolar el nombre de los establecimientos educativos oficial y no oficial",
+     "ubicacion": "Decreto 1965, art. 16, num. 1"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "2. La Secretaría Técnica del Comité municipal, distrital y departamental de Convivencia Escolar comunicará a los rectores de dichos establecimientos educativos, dentro de los cinco (5) días hábiles siguientes al recibo del reporte de los resultados",
+     "ubicacion": "Decreto 1965, art. 16, num. 2"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO242",
+   "tipo": "caso",
+   "caso": "CK204",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "enunciado": "Según el artículo 15 del Decreto 1965, el grupo de tareas que corresponde a la secretaría técnica del comité municipal es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "convocar las sesiones extraordinarias, fijar la agenda de cada sesión y elegir al presidente del comité al iniciar cada año.",
+     "j": "Es incorrecta. Fijar y comunicar la agenda sí es función de la secretaría técnica, pero las sesiones las convoca el presidente y la secretaría solo cita a los integrantes; el presidente se elige según el acto de conformación del comité."
+    },
+    {
+     "l": "B",
+     "t": "citar a las sesiones que convoque el presidente, fijar y comunicar la agenda, y elaborar y suscribir las actas.",
+     "j": "Es correcta. Los numerales 2, 3 y 4 del artículo 15 asignan a la secretaría técnica citar a las sesiones convocadas por el presidente, fijar y comunicar la agenda y elaborar y suscribir las actas del comité."
+    },
+    {
+     "l": "C",
+     "t": "pedir cada año al ICFES los puntajes de Saber 11, designar a los rectores representantes y archivar las actas.",
+     "j": "Es incorrecta. Archivar las actas sí le corresponde, pero la información de puntajes se solicita a la Secretaría Técnica del Comité Nacional, no al ICFES, y la secretaría no designa: comunica la designación que resulta de los puntajes consolidados."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 15 del Decreto 1965 enumera las funciones de la secretaría técnica de los comités territoriales de convivencia escolar. Entre ellas: «Citar a los integrantes del Comité a las sesiones ordinarias y extraordinarias convocadas por el Presidente», «Fijar y comunicar la agenda» y «Elaborar y suscribir las actas». Los distractores mezclan una función real con otra que no le corresponde: convocar es del presidente, el presidente se elige según el acto de conformación (art. 14) y los puntajes se piden a la Secretaría Técnica del Comité Nacional. En este tipo de preguntas, revise cada tarea del grupo: basta una ajena para descartar la opción.",
+   "fuente": "Decreto 1965 de 2013, arts. 14 y 15.",
+   "consejo": "Secretaría técnica del comité territorial: cita (no convoca), fija y comunica la agenda, elabora y suscribe actas, archiva y hace seguimiento.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "2. Citar a los integrantes del Comité a las sesiones ordinarias y extraordinarias convocadas por el Presidente del Comité municipal, distrital o departamental de Convivencia Escolar.",
+     "ubicacion": "Decreto 1965, art. 15, num. 2"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "3. Fijar y comunicar la agenda de las sesiones programadas",
+     "ubicacion": "Decreto 1965, art. 15, num. 3"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "4. Elaborar y suscribir las actas de las sesiones del Comité municipal, distrital o departamental de Convivencia Escolar.",
+     "ubicacion": "Decreto 1965, art. 15, num. 4"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "será elegido en los términos fijados en el acto de conformación de los respectivos comités.",
+     "ubicacion": "Decreto 1965, art. 14"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO243",
+   "tipo": "caso",
+   "caso": "CK204",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "enunciado": "Un integrante propone que cada entidad haga por su cuenta el seguimiento de las recomendaciones aprobadas. Según el Decreto 1965, el rector puede aclarar que ese seguimiento",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "le corresponde al presidente del comité, que debe informar en cada sesión ordinaria el avance de las recomendaciones aprobadas.",
+     "j": "Es incorrecta. El artículo 15 no asigna el seguimiento al presidente, cuya tarea es convocar las sesiones. La norma deja el seguimiento continuo de las decisiones en cabeza de la secretaría técnica del comité."
+    },
+    {
+     "l": "B",
+     "t": "le corresponde al Comité Nacional de Convivencia Escolar, a partir de los informes que le envíe cada entidad del comité municipal.",
+     "j": "Es incorrecta. Confunde los niveles del sistema: el seguimiento de las decisiones del comité municipal es una función de su propia secretaría técnica, no del Comité Nacional, que actúa en el nivel nacional."
+    },
+    {
+     "l": "C",
+     "t": "le corresponde a la secretaría técnica del comité, que además debe comunicar a todos los miembros las decisiones adoptadas.",
+     "j": "Es correcta. Los numerales 6 y 9 del artículo 15 asignan a la secretaría técnica realizar seguimiento continuo a la implementación de las decisiones y recomendaciones y comunicar a todos los miembros las decisiones adoptadas."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Según el artículo 15 del Decreto 1965, la secretaría técnica de los comités municipales, distritales y departamentales debe «Realizar seguimiento continuo a la implementación de las decisiones y recomendaciones del Comité» y «Comunicar a todos los miembros del Comité las decisiones adoptadas». La propuesta de que cada entidad haga su propio seguimiento dispersa esa función, y los distractores la trasladan al presidente o al Comité Nacional. La lógica que se evalúa es reconocer qué instancia del Sistema Nacional de Convivencia Escolar hace cada tarea: el seguimiento de lo que decide un comité territorial queda en su propia secretaría técnica.",
+   "fuente": "Decreto 1965 de 2013, art. 15, numerales 6 y 9.",
+   "consejo": "Seguimiento a las decisiones de un comité territorial de convivencia: su secretaría técnica, que también las comunica a todos los miembros.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "6. Realizar seguimiento continuo a la implementación de las decisiones y recomendaciones del Comité.",
+     "ubicacion": "Decreto 1965, art. 15, num. 6"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "9. Comunicar a todos los miembros del Comité las decisiones adoptadas.",
+     "ubicacion": "Decreto 1965, art. 15, num. 9"
+    }
+   ],
+   "competencia": "Sistema Nacional de Convivencia Escolar",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO245",
+   "tipo": "caso",
+   "caso": "CK206",
+   "familia": "GDI-AUTON",
+   "dificultad": 3,
+   "enunciado": "Según el artículo 7 de la Ley 715 de 2001, el concepto que usted da es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ninguno de los dos apoyos es viable, porque la financiación de la educación oficial se hace solo con la participación del Sistema General de Participaciones.",
+     "j": "Es incorrecta. La Ley 715 permite a los municipios certificados participar con recursos propios en la financiación de los servicios educativos y en las inversiones de dotación, de modo que la cofinanciación del laboratorio sí es posible."
+    },
+    {
+     "l": "B",
+     "t": "los dos apoyos son viables, porque el municipio certificado administra y distribuye la participación del Sistema General como lo considere necesario.",
+     "j": "Es incorrecta. Aunque el municipio certificado administra esos recursos, debe hacerlo según los criterios de la ley, y los costos que cubre con recursos propios no pueden generar gastos permanentes a cargo del Sistema General de Participaciones."
+    },
+    {
+     "l": "C",
+     "t": "la dotación es viable, pero no la vinculación, porque esos costos no pueden generar gastos permanentes a cargo del Sistema General de Participaciones.",
+     "j": "Es correcta. El numeral 7.5 permite cofinanciar con recursos propios inversiones de dotación, pero prohíbe que los costos amparados con esos recursos generen gastos permanentes a cargo del Sistema General de Participaciones, como el pago de los docentes."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El numeral 7.5 de la Ley 715 dice que los distritos y municipios certificados «Podrán participar con recursos propios en la financiación de los servicios educativos a cargo del Estado y en la cofinanciación de programas y proyectos educativos y en las inversiones de infraestructura, calidad y dotación», con una condición: «Los costos amparados con estos recursos no podrán generar gastos permanentes a cargo al Sistema General de Participaciones». La dotación cabe en la primera parte; la vinculación que después se paga con el SGP viola la condición. El caso exige separar las dos propuestas y aplicar la regla a cada una, que es el razonamiento en dos pasos que busca la CNSC.",
+   "fuente": "Ley 715 de 2001, art. 7, numerales 7.2 y 7.5.",
+   "consejo": "Recursos propios del municipio certificado: sí para cofinanciar y dotar; nunca para crear gastos permanentes a cargo del SGP.",
+   "citas": [
+    {
+     "doc": "ley_715_2001",
+     "texto": "7.5. Podrán participar con recursos propios en la ﬁnanciación de los servicios educativos a cargo del Estado y en la coﬁnanciación de programas y proyectos educativos y en las inversiones de infraestructura, calidad y dotación.",
+     "ubicacion": "Ley 715, art. 7, num. 7.5"
+    },
+    {
+     "doc": "ley_715_2001",
+     "texto": "Los costos amparados con estos recursos no podrán generar gastos permanentes a cargo al Sistema General de Participaciones.",
+     "ubicacion": "Ley 715, art. 7, num. 7.5"
+    }
+   ],
+   "competencia": "Autonomía y competencias de la entidad territorial",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO246",
+   "tipo": "caso",
+   "caso": "CK207",
+   "familia": "GDI-GOB",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "orientar al consejo para que invite a sus deliberaciones a los estudiantes y acompañarlo, respetando que él se da su propia organización.",
+     "j": "Es correcta (nivel avanzado). Usa la función del consejo de invitar a estudiantes con iniciativas sobre la vida estudiantil y lo acompaña sin reemplazarlo, porque al consejo le corresponde darse su propia organización interna."
+    },
+    {
+     "l": "B",
+     "t": "recibir usted la propuesta de los estudiantes y llevarla al consejo directivo, para que la iniciativa no se pierda mientras el consejo se organiza.",
+     "j": "Es incorrecta (nivel mínimo). Evita que la propuesta se pierda, pero salta el órgano de participación estudiantil que puede invitar a esos estudiantes y no fortalece al consejo, que sigue sin saber cuáles son sus funciones."
+    },
+    {
+     "l": "C",
+     "t": "redactar el reglamento interno que piden los docentes y establecer en él que a las reuniones del consejo solo asistan los voceros elegidos.",
+     "j": "Es incorrecta (nivel inferior). Reemplaza al consejo en una decisión que le corresponde, porque él se da su propia organización interna, y además cierra la puerta a los estudiantes con iniciativas que la norma permite invitar."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 2.3.3.1.5.12 del Decreto 1075 define el consejo de estudiantes como «el máximo órgano colegiado que asegura y garantiza el continuo ejercicio de la participación por parte de los educandos». Le corresponde «Darse su propia organización interna» e «Invitar a sus deliberaciones a aquellos estudiantes que presenten iniciativas sobre el desarrollo de la vida estudiantil». El nivel avanzado activa esa función y acompaña al consejo sin sustituirlo. El nivel mínimo rescata la propuesta, pero por fuera del órgano estudiantil; el inferior le impone un reglamento y restringe la participación. En el formato de ascenso, el avanzado fortalece la instancia en lugar de reemplazarla.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.1.5.12, literales a y c.",
+   "consejo": "Consejo de estudiantes: se da su propia organización y puede invitar a estudiantes con iniciativas; el coordinador acompaña, no reemplaza.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "el Consejo de Estudiantes es el máximo órgano colegiado que asegura y garantiza el continuo ejercicio de la participación por parte de los educandos.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.1.5.12"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "a) Darse su propia organización interna;",
+     "ubicacion": "Decreto 1075, art. 2.3.3.1.5.12, lit. a"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "c) Invitar a sus deliberaciones a aquellos estudiantes que presenten iniciativas sobre el desarrollo de la vida estudiantil",
+     "ubicacion": "Decreto 1075, art. 2.3.3.1.5.12, lit. c"
+    }
+   ],
+   "competencia": "Gobierno escolar y participación",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO247",
+   "tipo": "caso",
+   "caso": "CK208",
+   "familia": "GAC-SIEE",
+   "dificultad": 3,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "pedir a los docentes que apliquen una nueva evaluación escrita a los estudiantes con desempeño bajo y que registren la nota que obtengan.",
+     "j": "Es incorrecta (nivel inferior). Reduce el problema a cambiar una nota y no analiza por qué un porcentaje tan alto de estudiantes no alcanza los desempeños, ni diseña apoyos para superar sus debilidades."
+    },
+    {
+     "l": "B",
+     "t": "reunir a docentes y directivos para analizar los informes, identificar prácticas que afecten el desempeño y diseñar estrategias de apoyo.",
+     "j": "Es correcta (nivel avanzado). Cumple las responsabilidades del establecimiento: reunir a docentes y directivos para diseñar estrategias de apoyo y analizar los informes para identificar prácticas escolares que afecten el desempeño e introducir cambios."
+    },
+    {
+     "l": "C",
+     "t": "organizar con los docentes de matemáticas un plan de actividades de apoyo para los estudiantes con desempeño bajo y presentarlo a sus familias.",
+     "j": "Es incorrecta (nivel satisfactorio). Diseña apoyos y vincula a las familias, lo cual es valioso, pero no revisa las prácticas escolares que pueden explicar que el bajo desempeño aparezca en los tres grupos."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 2.3.3.3.3.11 del Decreto 1075 (Decreto 1290) establece que el establecimiento debe «Realizar reuniones de docentes y directivos docentes para analizar, diseñar e implementar estrategias permanentes de evaluación y de apoyo» y «Analizar periódicamente los informes de evaluación con el fin de identificar prácticas escolares que puedan estar afectando el desempeño de los estudiantes». Cuando el bajo desempeño se repite en los tres grupos y con dos docentes, la causa puede estar en la práctica, no solo en los estudiantes. El nivel avanzado analiza y transforma; el satisfactorio apoya a los estudiantes sin revisar prácticas; el inferior solo repite evaluaciones.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.11, numerales 3 y 8.",
+   "consejo": "Bajo desempeño generalizado: analizar los informes para revisar prácticas escolares y diseñar con docentes estrategias de apoyo.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "3. Realizar reuniones de docentes y directivos docentes para analizar, diseñar e implementar estrategias permanentes de evaluación y de apoyo para la superación de debilidades de los estudiantes",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.11, num. 3"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "8. Analizar periódicamente los informes de evaluación con el fin de identificar prácticas escolares que puedan estar afectando el desempeño de los estudiantes, e introducir las modificaciones que sean necesarias para mejorar.",
+     "ubicacion": "Decreto 1075, art. 2.3.3.3.3.11, num. 8"
+    }
+   ],
+   "competencia": "Uso de resultados de evaluación",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO248",
+   "tipo": "caso",
+   "caso": "CK209",
+   "familia": "GAF-TALENTO",
+   "dificultad": 3,
+   "enunciado": "Según el artículo 32 del Decreto 1278, lo que corresponde es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "evaluar solo a la docente de sociales y que el rector siga siendo el responsable de la evaluación, con el apoyo de usted.",
+     "j": "Es correcta. Solo se evalúa a quien sirvió en el establecimiento más de tres meses en el año académico, y el responsable de la evaluación de los docentes es el rector; el coordinador puede apoyar el proceso."
+    },
+    {
+     "l": "B",
+     "t": "evaluar a los dos docentes, porque ambos están en la planta al cierre del año, y que el rector sea el responsable de la evaluación.",
+     "j": "Es incorrecta. Acierta en el responsable, pero el docente de química no sirvió en el establecimiento por un término superior a tres meses durante ese año académico, de modo que no se le aplica la evaluación anual allí."
+    },
+    {
+     "l": "C",
+     "t": "evaluar solo a la docente de sociales y que usted firme como responsable, porque coordina y acompaña el trabajo de los docentes.",
+     "j": "Es incorrecta. Acierta en quién se evalúa, pero el artículo 32 señala como responsable al rector o director de la institución; acompañar a los docentes no traslada esa responsabilidad al coordinador."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 32 del Decreto 1278 define la evaluación de desempeño como la ponderación del cumplimiento de las funciones y del logro de resultados, y fija dos reglas que el caso combina: se realiza al terminar cada año escolar a quienes «hayan servido en el establecimiento por un término superior a tres (3) meses durante el respectivo año académico», y «El responsable es el rector o director de la institución». Siete semanas no superan tres meses, y la cercanía del coordinador con los docentes no cambia al responsable. Cada distractor acierta en una de las dos condiciones: el ítem se resuelve verificando ambas.",
+   "fuente": "Decreto 1278 de 2002, art. 32.",
+   "consejo": "Evaluación anual de desempeño: a quienes sirvieron más de 3 meses en el establecimiento ese año; responsable, el rector.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "Será realizada al terminar cada año escolar a los docentes o directivos que hayan servido en el establecimiento por un término superior a tres (3) meses durante el respectivo año académico.",
+     "ubicacion": "Decreto 1278, art. 32"
+    },
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "El responsable es el rector o director de la institución y el superior jerárquico para el caso de los rectores o directores.",
+     "ubicacion": "Decreto 1278, art. 32"
+    }
+   ],
+   "competencia": "Evaluación de desempeño y formación",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO249",
+   "tipo": "caso",
+   "caso": "CK210",
+   "familia": "GCO-COMUN",
+   "dificultad": 2,
+   "enunciado": "La actuación del coordinador que corresponde al nivel avanzado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "enviar una circular que recuerde a las familias sus obligaciones legales y advierta que responderán por lo que hagan sus hijos por la tarde.",
+     "j": "Es incorrecta (nivel inferior). Se limita a advertir y trasladar la culpa, sin abrir espacios de participación ni construir con las familias una respuesta para el tiempo libre de los estudiantes."
+    },
+    {
+     "l": "B",
+     "t": "organizar desde la institución actividades deportivas por la tarde con docentes voluntarios e informar a las familias los horarios y las normas.",
+     "j": "Es incorrecta (nivel satisfactorio). Ofrece una alternativa útil a los estudiantes, pero la institución asume sola lo que la ley también le pide a la familia, que queda como simple receptora de la información."
+    },
+    {
+     "l": "C",
+     "t": "convocar a las familias, por las instancias del PEI, a formular estrategias para el tiempo libre y a asumir responsabilidades en ellas.",
+     "j": "Es correcta (nivel avanzado). La Ley 1620 le pide a la familia participar en la formulación de estrategias de convivencia y asumir responsabilidades en actividades para el aprovechamiento del tiempo libre de sus hijos."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 22 de la Ley 1620 dice que la familia, como parte de la comunidad educativa, debe «Participar en la formulación, planeación y desarrollo de estrategias que promuevan la convivencia escolar» y «Asumir responsabilidades en actividades para el aprovechamiento del tiempo libre de sus hijos para el desarrollo de competencias ciudadanas». Frente al «eso le toca al colegio», el nivel avanzado convoca a las familias a construir y asumir con la institución la respuesta. El satisfactorio resuelve desde la escuela sin corresponsabilidad, y el inferior solo advierte. La lógica de la CNSC: corresponsabilidad con participación real, no traslado de culpas.",
+   "fuente": "Ley 1620 de 2013, art. 22, numerales 2 y 5.",
+   "consejo": "Familia y tiempo libre: convocarla a formular estrategias y a asumir responsabilidades concretas, no solo informarla ni advertirla.",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "2. Participar en la formulación, planeación y desarrollo de estrategias que promuevan la convivencia escolar",
+     "ubicacion": "Ley 1620, art. 22, num. 2"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "5. Asumir responsabilidades en actividades para el aprovechamiento del tiempo libre de sus hijos para el desarrollo de competencias ciudadanas.",
+     "ubicacion": "Ley 1620, art. 22, num. 5"
+    }
+   ],
+   "competencia": "Participación de las familias",
+   "cargo": "coordinador",
+   "formato": "ascenso 2024"
+  },
+  {
+   "id": "CO250",
+   "tipo": "caso",
+   "caso": "CK211",
+   "familia": "PSI-LID",
+   "dificultad": 2,
+   "enunciado": "La actuación que mejor demuestra la competencia de liderazgo del directivo es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "presentar su propuesta a docentes, estudiantes y familias, ajustarla con sus aportes y ponerla en marcha como una acción de todos ligada al PEI.",
+     "j": "Es correcta. Busca una acción colectiva y comunicativa que favorece la colaboración y la participación, y la conecta con los objetivos del PEI, sin renunciar a orientar la decisión con su propuesta."
+    },
+    {
+     "l": "B",
+     "t": "definir los turnos con el rector, porque se trata de un asunto de seguridad, y comunicarlos por escrito a docentes, estudiantes y familias.",
+     "j": "Es incorrecta. Atiende el riesgo, pero decide sin la comunidad en un asunto que la afecta y que el PEI vincula con la participación; comunicar por escrito una decisión tomada no construye una acción colectiva."
+    },
+    {
+     "l": "C",
+     "t": "delegar el tema en una comisión de docentes y aceptar lo que esta decida, para que la decisión no parezca impuesta por la coordinación.",
+     "j": "Es incorrecta. Abre un espacio de participación, pero solo para un estamento y renuncia a orientar el proceso hacia los objetivos del PEI; liderar no es desentenderse de la decisión."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El Decreto 1075 (art. 2.4.6.3.6) describe la dimensión democrática del perfil directivo como «la habilidad del directivo docente para buscar acciones colectivas y comunicativas que favorezcan en la comunidad educativa la cultura de la colaboración, la participación y el desarrollo de los objetivos del Proyecto Educativo Institucional». La Resolución 3842 incluye el liderazgo entre las competencias comportamentales. La opción correcta propone, escucha, ajusta y vincula la decisión con el PEI. Decidir solo con el rector y delegar sin orientar son las dos trampas típicas: autoritarismo y ausencia de liderazgo.",
+   "fuente": "Decreto 1075 de 2015, art. 2.4.6.3.6, numeral 3; Resolución 3842 de 2022, numeral 1.1.3.",
+   "consejo": "Liderazgo directivo: propone, escucha y construye acciones colectivas ligadas al PEI; ni impone ni se desentiende.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Es la habilidad del directivo docente para buscar acciones colectivas y comunicativas que favorezcan en la comunidad educativa la cultura de la colaboración, la participación y el desarrollo de los objetivos del Proyecto Educativo Institucional",
+     "ubicacion": "Decreto 1075, art. 2.4.6.3.6, num. 3"
+    },
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales;",
+     "ubicacion": "Resolución 3842, num. 1.1.3"
+    }
+   ],
+   "competencia": "Liderazgo",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  },
+  {
+   "id": "CO251",
+   "tipo": "caso",
+   "caso": "CK212",
+   "familia": "GAC-ACOMP",
+   "dificultad": 3,
+   "enunciado": "Según la escala de la Guía 34, para que el componente avance al siguiente nivel, el acompañamiento debe lograr que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la institución revise y evalúe cada año su estrategia de planeación de clases y use esos resultados para introducir ajustes de mejora.",
+     "j": "Es incorrecta. Describe el nivel de mejoramiento continuo, que viene después de la apropiación; la institución todavía no ha logrado que la planeación sea una estrategia de todas las sedes, así que se saltaría un nivel."
+    },
+    {
+     "l": "B",
+     "t": "la planeación sea estrategia institucional y los planes establezcan sistemas didácticos accesibles a todo el estudiantado.",
+     "j": "Es correcta. El componente está en pertinencia porque los planes no se aplican en todas las sedes; el nivel de apropiación exige que la planeación sea estrategia institucional y que los planes sean accesibles a todos y minimicen barreras."
+    },
+    {
+     "l": "C",
+     "t": "los docentes de las sedes rurales cuenten con una herramienta de planeación que explicite los contenidos, los logros y los recursos.",
+     "j": "Es incorrecta. Describe el nivel de existencia, que la institución ya superó: en la sede principal los planes tienen todos los elementos de la pertinencia; el reto es extenderlos y hacerlos accesibles en toda la institución."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "En la escala de la Guía 34, el componente «Planeación de clases» está en pertinencia cuando los planes definen contenidos, logros, roles, recursos, evaluación y estándares, «Sin embargo, éstos no son aplicados en todas las sedes, niveles, áreas o grados». Es exactamente el caso. El siguiente nivel, apropiación, se alcanza cuando «La planeación de clases es reconocida como la estrategia institucional» y «Los planes de aula establecen sistemas didácticos accesibles a todo el estudiantado, que minimizan barreras al aprendizaje». Revisar y evaluar periódicamente la estrategia es mejoramiento continuo. La clave es ubicar primero el nivel actual y luego proponer solo el siguiente.",
+   "fuente": "Guía 34 (2008), Anexo 1, gestión académica, proceso gestión de aula, componente planeación de clases.",
+   "consejo": "Escala de la Guía 34: ubique el nivel actual y apunte al siguiente; no se salte niveles.",
+   "citas": [
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Sin embargo, éstos no son aplicados en todas las sedes, niveles, áreas o grados.",
+     "ubicacion": "Guía 34, Anexo 1, planeación de clases, pertinencia"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "La planeación de clases es reconocida como la estrategia institucional que posibilita establecer y aplicar el conjunto ordenado y articulado de actividades",
+     "ubicacion": "Guía 34, Anexo 1, planeación de clases, apropiación"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "Los planes de aula establecen sistemas didácticos accesibles a todo el estudiantado, que minimizan barreras al aprendizaje",
+     "ubicacion": "Guía 34, Anexo 1, planeación de clases, apropiación"
+    },
+    {
+     "doc": "guia34_mineducacion_2008",
+     "texto": "La institución revisa y evalúa periódicamente su estrategia de planeación de clases",
+     "ubicacion": "Guía 34, Anexo 1, planeación de clases, mejoramiento continuo"
+    }
+   ],
+   "competencia": "Acompañamiento curricular",
+   "cargo": "coordinador",
+   "formato": "ingreso 2022"
+  }
+ ]
+}
