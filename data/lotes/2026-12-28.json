@@ -1,0 +1,929 @@
+{
+ "id": "2026-12-28",
+ "fecha": "2026-12-28",
+ "casos": [
+  {
+   "id": "C791",
+   "titulo": "¿Quién debía reorganizarse en seis meses?",
+   "texto": "En el grupo de estudio para el concurso, la docente de Tecnología lee en voz alta el artículo 220 de la Ley 115 de 1994. Un compañero afirma que ese artículo ordenó a las secretarías de educación reorganizarse en seis meses; otro cree que se refería a que los colegios ajustaran su proyecto educativo institucional."
+  },
+  {
+   "id": "C792",
+   "titulo": "La infografía de la Ley General",
+   "texto": "Para la semana de la convivencia, la rectora pide a la docente de Tecnología que sus estudiantes de once diseñen una infografía digital sobre la Ley 115 de 1994. Un grupo debe resumir en una sola frase lo que ordenó el artículo 221 y pide a la docente revisar cuál de sus borradores es fiel al texto."
+  },
+  {
+   "id": "C793",
+   "titulo": "Dos normas viejas en el archivo",
+   "texto": "Al organizar el archivo digital del colegio, la docente de Tecnología encuentra dos normas anteriores a 1994 que aún se citan en algunos documentos institucionales: una dispone algo contrario a la Ley 115 de 1994 y la otra regula un asunto que la Ley 115 no contradice. Un colega sostiene que la Ley 115 dejó sin efecto todo lo anterior."
+  },
+  {
+   "id": "C794",
+   "titulo": "Promulgación y seis meses",
+   "texto": "En un taller sobre la Ley 115 de 1994, un estudiante de licenciatura afirma: «Como la ley rigió desde su promulgación, el Ministerio de Educación debió tener lista su nueva estructura ese mismo día». Otro responde: «No; la ley solo empezó a regir cuando el Ministerio terminó de adaptarse, seis meses después». La docente de Tecnología, que coordina el taller, pide revisar los artículos 220 y 222."
+  },
+  {
+   "id": "C795",
+   "titulo": "La afiliación de Tomás",
+   "texto": "Tomás, de nueve años, ingresa a grado cuarto. Hace dos semanas el Instituto Colombiano de Bienestar Familiar lo entregó a sus padres adoptantes, y el proceso de adopción sigue en el juzgado. Al diligenciar la ficha de matrícula, la madre adoptante comenta a la docente directora de grupo que no lo han afiliado a la EPS porque les dijeron que debían esperar la sentencia."
+  },
+  {
+   "id": "C796",
+   "titulo": "El torneo en Panamá",
+   "texto": "El semillero de robótica de la institución clasificó a un torneo internacional en Ciudad de Panamá. Una de sus integrantes, Valeria, está en proceso de adopción: el juez ya dictó la sentencia que decreta la adopción, pero todavía no está ejecutoriada. Los padres adoptantes firmaron el permiso de viaje y el rector lo avaló. La docente de Tecnología organiza los documentos del viaje."
+  },
+  {
+   "id": "C797",
+   "titulo": "«No tengo cómo probar ingresos»",
+   "texto": "La madre de un estudiante de séptimo cuenta a la orientadora y a la docente de Tecnología que demandó por alimentos al padre del niño. La paternidad está probada con el registro civil. En el juzgado, el padre alega que trabaja como independiente, que no tiene cómo probar sus ingresos y que, por eso, no se le puede fijar ninguna cuota."
+  },
+  {
+   "id": "C798",
+   "titulo": "El reajuste de la cuota",
+   "texto": "En una clase de hoja de cálculo, la docente de Tecnología propone un problema con datos hipotéticos: una cuota alimentaria quedó fijada en audiencia de conciliación en $400.000 mensuales y no se pactó otra fórmula de reajuste. En el año, el índice de precios al consumidor fue 5 % y el salario mínimo subió 9 %. Los estudiantes deben calcular la cuota que rige desde el primero de enero siguiente."
+  },
+  {
+   "id": "C799",
+   "titulo": "Las prestaciones de diciembre",
+   "texto": "El padre de un estudiante trabaja como técnico de soporte en una empresa de Yopal. El juez de familia ordenó a la empresa descontar el máximo que permite la ley para la cuota alimentaria. En diciembre, al padre le corresponden prestaciones sociales por $1.600.000 después de las deducciones de ley (valor hipotético). La docente usa el caso en un ejercicio de porcentajes."
+  },
+  {
+   "id": "C800",
+   "titulo": "La nómina que no descontó",
+   "texto": "Un colegio privado de Yopal recibió la orden judicial de descontar del salario de uno de sus docentes la cuota alimentaria de su hija y consignarla a órdenes del juzgado. Por un descuido de la oficina de nómina, durante tres meses no hizo los descuentos. La madre de la niña pregunta a la docente de Tecnología, que es su vecina, qué consecuencias tiene eso para el colegio."
+  },
+  {
+   "id": "C801",
+   "titulo": "«Ya no tengo obligaciones con él»",
+   "texto": "En una reunión con la orientadora y la docente directora de grupo, la abuela de un estudiante de octavo cuenta que, por decisión judicial, el padre del niño perdió la patria potestad. Desde entonces el padre dejó de pagar la cuota alimentaria, porque asegura que ya no tiene obligaciones con su hijo. La abuela pregunta si eso es cierto."
+  },
+  {
+   "id": "C802",
+   "titulo": "El documento firmado",
+   "texto": "La madre de una estudiante de quinto le muestra a la docente de Tecnología un documento que firmó con el padre de la niña: ella renuncia a pedir alimentos para su hija en el futuro y, a cambio, él le perdona una deuda personal que ella tenía con él. La madre pregunta si ese documento es válido, porque ahora necesita la cuota para los útiles escolares."
+  },
+  {
+   "id": "C803",
+   "titulo": "Tres acreedores y un hijo",
+   "texto": "El padre de un estudiante de noveno debe varios meses de cuota alimentaria y, además, tiene una deuda con un banco y otra con un proveedor de su taller de reparación de computadores. Un juez remató algunos bienes del padre y debe decidir en qué orden se pagan esas deudas con el dinero obtenido."
+  },
+  {
+   "id": "C804",
+   "titulo": "La verificación puede esperar",
+   "texto": "Siguiendo la ruta institucional, la docente de Tecnología reportó que un estudiante de sexto llega sin alimentarse y con señales de descuido grave. La comisaría de familia recibió el reporte el lunes. El funcionario que lo atendió dijo que hará la verificación de derechos cuando el colegio le envíe, en unos quince días, un informe completo del caso."
+  },
+  {
+   "id": "C805",
+   "titulo": "Samuel llega en agosto",
+   "texto": "En agosto se matricula en grado octavo Samuel, un estudiante con discapacidad auditiva que no estaba escolarizado. La docente de Tecnología, directora de grupo, propone al equipo esperar a enero para elaborar su PIAR, porque la norma dice que se elabora durante el primer trimestre del año escolar. La docente de apoyo no está de acuerdo."
+  },
+  {
+   "id": "C806",
+   "titulo": "Dos PIAR distintos en décimo",
+   "texto": "En grado décimo hay dos estudiantes con discapacidad. El PIAR de Laura incluye ajustes en la evaluación de los aprendizajes: lectura en voz alta de las pruebas y más tiempo para resolverlas. El PIAR de Andrés solo incluye ajustes de acceso físico al aula de informática, sin ajustes en la evaluación. Al cierre del año, la docente de Tecnología pregunta qué informes debe preparar para cada uno."
+  },
+  {
+   "id": "C807",
+   "titulo": "El acta del comité municipal",
+   "texto": "La docente de Tecnología fue invitada a una sesión extraordinaria del Comité Municipal de Convivencia Escolar de Yopal para presentar un proyecto de ciudadanía digital. En la sesión se analizaron casos de ciberacoso con nombres de estudiantes. Un integrante propone no elaborar acta porque la sesión fue extraordinaria; otro propone publicar el acta completa en la página de la Secretaría para que la comunidad la conozca."
+  },
+  {
+   "id": "C808",
+   "titulo": "El cargador milagroso",
+   "texto": "En grado décimo circula un video viral que promete que un cargador solar de bolsillo carga un celular en cinco minutos. La docente de Tecnología pide a los estudiantes buscar fuentes confiables sobre el producto, contrastar los datos técnicos con lo que afirma el anuncio, reconocer si su preferencia por la marca influye en su opinión y emitir un juicio prudente sobre la promesa."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F72",
+   "familia": "NOR-DERECHOS",
+   "titulo": "Garantías del crédito alimentario y restitución internacional (Ley 1098, arts. 134 a 137)",
+   "lectura": "Los artículos 134 a 137 de la Ley 1098 de 2006 cierran las reglas procesales sobre alimentos y otros asuntos de familia. El artículo 134 da a los créditos por alimentos de niños, niñas y adolescentes prelación sobre todos los demás créditos. El artículo 135 crea una legitimación especial: para hacer efectivo el pago de la cuota alimentaria, cualquiera de los representantes legales del niño o el defensor de familia pueden promover ante los jueces los procesos necesarios, incluso los que buscan revocar o declarar simulados los actos con los que el alimentante se deshace de sus bienes. El artículo 136 permite al juez, en el proceso para privar a alguien de la administración de los bienes del niño, suspender provisionalmente esas facultades y designar un tutor o un curador. El artículo 137 regula la restitución internacional: con el informe del defensor de familia sobre el desacuerdo, el juez de familia inicia el proceso, y el defensor interviene en representación del interés del niño retenido ilícitamente, sin perjuicio del apoderado de la parte interesada.",
+   "puntos": [
+    "Prelación (art. 134): los alimentos de los niños se pagan antes que cualquier otro crédito.",
+    "Legitimación (art. 135): cualquier representante legal o el defensor de familia promueven los procesos para cobrar la cuota.",
+    "Bienes del niño (art. 136): el juez puede suspender provisionalmente su administración y designar tutor o curador.",
+    "Restitución internacional (art. 137): el juez de familia inicia el proceso con el informe del defensor de familia."
+   ],
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los créditos por alimentos a favor de los niños, las niñas y los adolescentes gozan de prelación sobre todos los demás.",
+     "ubicacion": "Ley 1098 de 2006, art. 134"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Con el propósito de hacer efectivo el pago de la cuota alimentaria, cualquiera de los representantes legales del niño, niña o adolescente o el defensor de familia podrán promover, ante los jueces competentes, los procesos que sean necesarios, inclusive los encaminados a la revocación o declaración de la simulación de actos de disposición de bienes del alimentante.",
+     "ubicacion": "Ley 1098 de 2006, art. 135"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En el proceso para la privación de la administración de los bienes del niño, niña o adolescente, el juez podrá decretar la suspensión provisional de las facultades de disposición y de administración de los bienes y la designación de un tutor o un curador, según se trate.",
+     "ubicacion": "Ley 1098 de 2006, art. 136"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Con el informe del defensor de familia sobre el desacuerdo para la restitución internacional del niño, niña o adolescente, el juez de familia iniciará el proceso.",
+     "ubicacion": "Ley 1098 de 2006, art. 137, inciso 1"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "El defensor de familia intervendrá en representación del interés del niño, niña o adolescente retenido ilícitamente, sin perjuicio de la actuación del apoderado de la parte interesada.",
+     "ubicacion": "Ley 1098 de 2006, art. 137, inciso 2"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q920",
+   "caso": "C791",
+   "familia": "LC-LIT",
+   "dificultad": 1,
+   "competencia": "Ubicar el sujeto y el objeto de una disposición",
+   "enunciado": "Según el artículo 220 de la Ley 115 de 1994, en el plazo de seis meses a partir de la expedición de la ley",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "las secretarías de educación adaptarían su estructura y sus procedimientos administrativos a la nueva ley.",
+     "j": "Es incorrecta. Cambia el sujeto de la disposición. El artículo 220 no menciona a las secretarías de educación: la obligación es del Gobierno Nacional y recae sobre el Ministerio de Educación y sus entidades adscritas o vinculadas, que es la idea del primer compañero."
+    },
+    {
+     "l": "B",
+     "t": "los establecimientos educativos adaptarían su proyecto educativo institucional a lo dispuesto en la ley.",
+     "j": "Es incorrecta. Cambia el objeto de la disposición. El artículo 220 habla de la estructura administrativa del Ministerio y de modificaciones presupuestales, no del proyecto educativo de los colegios; esta es la lectura equivocada del segundo compañero."
+    },
+    {
+     "l": "C",
+     "t": "el Gobierno Nacional adaptaría la estructura y procedimientos del Ministerio y sus entidades adscritas.",
+     "j": "Es correcta. El artículo 220 dice que el Gobierno Nacional adaptará la estructura y procedimientos administrativos del Ministerio de Educación Nacional y de sus entidades adscritas o vinculadas. El sujeto es el Gobierno y el objeto es el Ministerio."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "En lectura literal, la CNSC pregunta quién hace qué. El artículo 220 de la Ley 115 de 1994 responde las dos cosas: el Gobierno Nacional, en el plazo de seis meses a partir de la expedición de la ley, adaptará la estructura y procedimientos administrativos del Ministerio de Educación Nacional y de sus entidades adscritas o vinculadas, y hará las modificaciones presupuestales necesarias. Las opciones incorrectas conservan el plazo de seis meses, que es el dato que más se recuerda, pero cambian el sujeto (secretarías) o el objeto (proyecto educativo institucional). Antes de elegir, subraye en la cita el sujeto, el verbo y el complemento, y compárelos uno por uno con cada opción.",
+   "fuente": "Ley 115 de 1994, art. 220",
+   "consejo": "Art. 220: el Gobierno adapta la estructura del Ministerio y sus entidades en seis meses.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "El Gobierno Nacional, en el plazo de seis (6) meses a partir de la expedición de la presente Ley, adaptará la estructura y procedimientos administrativos del Ministerio de Educación Nacional y de sus entidades adscritas o vinculadas y hará las modificaciones presupuestales necesarias para dar cumplimiento a lo dispuesto en esta Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 220"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q921",
+   "caso": "C792",
+   "familia": "LC-LIT",
+   "dificultad": 2,
+   "competencia": "Reconocer un resumen fiel de un artículo",
+   "enunciado": "Según el artículo 221 de la Ley 115 de 1994, el borrador que resume con fidelidad lo que ordenó es:",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "El Gobierno, a través del Ministerio, coordinaría foros y debates académicos para dar a conocer la ley.",
+     "j": "Es correcta. El artículo 221 dice que el Gobierno Nacional, a través del Ministerio de Educación Nacional, coordinará foros, seminarios, debates y encuentros de discusión académica que permitan dar a conocer a todo el país la naturaleza y alcances de la ley."
+    },
+    {
+     "l": "B",
+     "t": "Cada institución educativa del país organizaría foros y debates académicos para dar a conocer la ley.",
+     "j": "Es incorrecta. Conserva la finalidad, dar a conocer la ley, pero cambia el responsable. El artículo 221 asigna la coordinación al Gobierno Nacional a través del Ministerio de Educación, no a cada institución educativa, aunque estas puedan participar en esos espacios."
+    },
+    {
+     "l": "C",
+     "t": "El Gobierno, a través del Ministerio, coordinaría foros y debates académicos para reformar la ley.",
+     "j": "Es incorrecta. Conserva el responsable, pero cambia la finalidad. Los foros, seminarios y debates del artículo 221 son para dar a conocer la naturaleza y alcances de la ley, no para reformarla; la divulgación no es un procedimiento de reforma legal."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Un resumen fiel conserva el sujeto, la acción y la finalidad del texto original. El artículo 221 de la Ley 115 de 1994, titulado «Divulgación de esta Ley», dice que el Gobierno Nacional, a través del Ministerio de Educación Nacional, coordinará la realización de foros, seminarios, debates y encuentros de discusión académica que permitan dar a conocer a todo el país la naturaleza y alcances de la ley. Cada borrador incorrecto cambia un solo elemento: uno el responsable y otro la finalidad. Esa es una trampa frecuente en lectura crítica: una opción casi idéntica al texto con una palabra clave cambiada. Compare palabra por palabra el sujeto y el «para qué».",
+   "fuente": "Ley 115 de 1994, art. 221",
+   "consejo": "Art. 221: el Gobierno, por medio del Ministerio, coordina foros y debates para dar a conocer la ley.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "El Gobierno Nacional, a través del Ministerio de Educación Nacional coordinará la realización de foros, seminarios, debates y encuentros de discusión académica que permitan dar a conocer a todo el país, la naturaleza y alcances de la presente Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 221"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q922",
+   "caso": "C793",
+   "familia": "LC-INF",
+   "dificultad": 2,
+   "competencia": "Inferir el alcance de una cláusula de derogatoria",
+   "enunciado": "Según el artículo 222 de la Ley 115 de 1994, sobre esas dos normas anteriores se concluye que la Ley 115",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "derogó las dos normas, porque ambas eran anteriores a su promulgación.",
+     "j": "Es incorrecta. Es la idea del colega: confunde una derogatoria tácita de lo contrario con una derogatoria total. El artículo 222 no deroga todo lo anterior, sino solo las normas que le sean contrarias; ser anterior a la ley no basta."
+    },
+    {
+     "l": "B",
+     "t": "derogó la norma que le era contraria, pero no la compatible con ella.",
+     "j": "Es correcta. El artículo 222 dice que la ley deroga las normas que le sean contrarias. La derogatoria alcanza a la norma que la contradice; la que regula un asunto compatible no queda derogada por esa cláusula."
+    },
+    {
+     "l": "C",
+     "t": "no derogó ninguna, porque no las mencionó expresamente en su texto.",
+     "j": "Es incorrecta. El artículo 222 no exige mencionar cada norma: dice en forma general que la ley deroga las normas que le sean contrarias. Por eso la norma contraria sí quedó derogada aunque la ley no la nombre de manera expresa."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 222 de la Ley 115 de 1994 dice: «Esta Ley rige a partir de su promulgación y deroga las normas que le sean contrarias». La expresión «que le sean contrarias» limita el alcance de la derogatoria: solo cae lo que contradice a la ley. Por eso la norma contraria queda derogada y la compatible no se afecta por esta cláusula. Los distractores exageran en sentidos opuestos: uno amplía la derogatoria a todo lo anterior y el otro la niega por falta de mención expresa. En lectura crítica, una oración subordinada como «que le sean contrarias» restringe al sustantivo que acompaña; si se ignora, la conclusión se generaliza de más.",
+   "fuente": "Ley 115 de 1994, art. 222",
+   "consejo": "Art. 222: la ley rige desde su promulgación y deroga solo lo que le sea contrario.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Esta Ley rige a partir de su promulgación y deroga las normas que le sean contrarias.",
+     "ubicacion": "Ley 115 de 1994, art. 222"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q923",
+   "caso": "C794",
+   "familia": "LC-INF",
+   "dificultad": 3,
+   "competencia": "Relacionar dos disposiciones de un mismo texto",
+   "enunciado": "A partir de los artículos 220 y 222 de la Ley 115 de 1994, la lectura correcta es que la ley",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "rigió desde su promulgación, y el Gobierno tuvo seis meses para adaptar el Ministerio.",
+     "j": "Es correcta. El artículo 222 dice que la ley rige a partir de su promulgación, y el artículo 220 da al Gobierno Nacional un plazo de seis meses desde la expedición para adaptar la estructura del Ministerio. Son dos reglas compatibles: vigencia inmediata y plazo para adaptarse."
+    },
+    {
+     "l": "B",
+     "t": "rigió desde su promulgación, y el Ministerio debió adaptar su estructura ese mismo día.",
+     "j": "Es incorrecta. Acierta en la vigencia, pero ignora el artículo 220, que concede expresamente un plazo de seis meses para la adaptación. Es la conclusión del primer estudiante: deduce de la vigencia inmediata una obligación inmediata que la ley no impone."
+    },
+    {
+     "l": "C",
+     "t": "rigió seis meses después, cuando el Gobierno terminó de adaptar la estructura del Ministerio.",
+     "j": "Es incorrecta. Acierta en el plazo, pero lo convierte en condición de vigencia. El artículo 222 dice que la ley rige a partir de su promulgación; los seis meses del artículo 220 son para adaptar el Ministerio, no para que la ley empiece a regir."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Este ítem exige leer dos artículos a la vez. El artículo 222 de la Ley 115 de 1994 fija la vigencia: la ley rige a partir de su promulgación. El artículo 220 fija una tarea con plazo: el Gobierno Nacional, en seis meses a partir de la expedición de la ley, adaptará la estructura y procedimientos del Ministerio de Educación y de sus entidades. Una norma puede estar vigente y, al mismo tiempo, dar un plazo para que la administración se ajuste. Cada distractor toma bien uno de los dos artículos y descarta el otro. En la prueba, cuando el enunciado nombra dos disposiciones, la respuesta correcta suele ser la que las hace compatibles.",
+   "fuente": "Ley 115 de 1994, arts. 220 y 222",
+   "consejo": "Vigencia (art. 222): desde la promulgación. Adaptación del Ministerio (art. 220): seis meses.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "Esta Ley rige a partir de su promulgación y deroga las normas que le sean contrarias.",
+     "ubicacion": "Ley 115 de 1994, art. 222"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "El Gobierno Nacional, en el plazo de seis (6) meses a partir de la expedición de la presente Ley, adaptará la estructura y procedimientos administrativos del Ministerio de Educación Nacional y de sus entidades adscritas o vinculadas y hará las modificaciones presupuestales necesarias para dar cumplimiento a lo dispuesto en esta Ley.",
+     "ubicacion": "Ley 115 de 1994, art. 220"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q924",
+   "caso": "C795",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Seguridad social de niños adoptivos",
+   "enunciado": "Según el artículo 127 de la Ley 1098 de 2006, la docente puede orientar a la familia en que Tomás tiene derecho a ser afiliado a la EPS desde",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el día en que quede ejecutoriada la sentencia que decreta la adopción en el juzgado de familia.",
+     "j": "Es incorrecta. Traslada al caso la condición del artículo 128, que exige la sentencia ejecutoriada para que el niño salga del país. Para la afiliación a la EPS, el artículo 127 fija un momento anterior: la entrega a los padres adoptantes por parte del ICBF."
+    },
+    {
+     "l": "B",
+     "t": "su entrega a los padres adoptantes por parte del Instituto Colombiano de Bienestar Familiar.",
+     "j": "Es correcta. El artículo 127 dice que los menores adoptivos tendrán derecho a ser afiliados a la correspondiente EPS desde el momento mismo de su entrega a los padres adoptantes por parte del ICBF. Tomás ya fue entregado, así que no hay que esperar la sentencia."
+    },
+    {
+     "l": "C",
+     "t": "la inscripción de la sentencia de adopción en el registro civil de nacimiento del niño.",
+     "j": "Es incorrecta. La inscripción de la sentencia en el registro civil tiene otros efectos en el proceso de adopción, pero el artículo 127 no condiciona la afiliación a ese trámite: el derecho existe desde la entrega del niño a los padres adoptantes por el ICBF."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 127 de la Ley 1098 de 2006 protege la salud del niño adoptivo desde el primer momento: los menores adoptivos tendrán derecho a ser afiliados a la correspondiente EPS desde el momento mismo de su entrega a los padres adoptantes por parte del Instituto Colombiano de Bienestar Familiar. La trampa del caso es esperar la sentencia, porque el artículo siguiente, el 128, sí exige la sentencia ejecutoriada, pero para otra cosa: la salida del país. En la CNSC, cuando dos artículos vecinos fijan momentos distintos, pregunte a qué efecto se refiere cada uno. Orientar a la familia sobre un derecho del niño es coherente con el principio de interés superior.",
+   "fuente": "Ley 1098 de 2006, art. 127, inciso 2",
+   "consejo": "Niño adoptivo: afiliación a la EPS desde la entrega por el ICBF; salir del país, solo con sentencia ejecutoriada.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los menores adoptivos tendrán derecho a ser afiliados a la correspondiente EPS o ARS, desde el momento mismo de su entrega a los padres adoptantes por parte del Instituto Colombiano de Bienestar Familiar.",
+     "ubicacion": "Ley 1098 de 2006, art. 127, inciso 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q925",
+   "caso": "C796",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Requisito para la salida del país de un niño adoptado",
+   "enunciado": "De acuerdo con el artículo 128 de la Ley 1098 de 2006, la docente debe tener en cuenta que Valeria",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "podrá salir del país con el permiso firmado por sus padres adoptantes y el aval del rector.",
+     "j": "Es incorrecta. El permiso de los padres y el aval del rector son trámites razonables para un viaje escolar, pero no reemplazan la condición del artículo 128. Para un niño adoptado, la norma exige que la sentencia de adopción esté ejecutoriada."
+    },
+    {
+     "l": "B",
+     "t": "podrá salir del país porque el juez ya dictó la sentencia que decreta la adopción.",
+     "j": "Es incorrecta. Es una verdad a medias: la sentencia existe, pero el artículo 128 exige que esté ejecutoriada, y las autoridades de emigración pedirán la copia con la constancia de ejecutoria. Dictar la sentencia no es lo mismo que estar en firme."
+    },
+    {
+     "l": "C",
+     "t": "solo podrá salir del país cuando la sentencia que decreta la adopción esté ejecutoriada.",
+     "j": "Es correcta. El artículo 128 dice que el niño, la niña o el adolescente adoptado solo podrá salir del país cuando la sentencia que decrete la adopción esté ejecutoriada. Como la sentencia de Valeria aún no lo está, el viaje no puede hacerse todavía."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 128 de la Ley 1098 de 2006 fija un requisito preciso: el niño, la niña o el adolescente adoptado solo podrá salir del país cuando la sentencia que decrete la adopción esté ejecutoriada, y las autoridades de emigración exigirán copia de la providencia con la constancia de ejecutoria. En el caso hay dos tentaciones: dar por suficientes los permisos que normalmente pide un viaje escolar o creer que basta con que la sentencia se haya dictado. La palabra clave es «ejecutoriada», es decir, en firme. En la CNSC, el docente que organiza una salida verifica los requisitos legales del estudiante y no los sustituye con avales internos.",
+   "fuente": "Ley 1098 de 2006, art. 128",
+   "consejo": "Niño adoptado: sale del país solo con la sentencia de adopción ejecutoriada.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "El niño, la niña o el adolescente adoptado sólo podrá salir del país cuando la sentencia que decrete la adopción esté ejecutoriada.",
+     "ubicacion": "Ley 1098 de 2006, art. 128"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q926",
+   "caso": "C797",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Fijación de la cuota de alimentos sin prueba de ingresos",
+   "enunciado": "Según el artículo 129 de la Ley 1098 de 2006, frente a lo que alega el padre, el juez",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "puede evaluar su capacidad con sus antecedentes, y se presume que devenga al menos el salario mínimo.",
+     "j": "Es correcta. El artículo 129 dice que, sin prueba de la solvencia del alimentante, el juez podrá establecerla con su patrimonio, posición social, costumbres y demás antecedentes, y que en todo caso se presumirá que devenga al menos el salario mínimo legal."
+    },
+    {
+     "l": "B",
+     "t": "debe esperar a que el padre aporte una prueba de sus ingresos antes de fijar la cuota provisional.",
+     "j": "Es incorrecta. Acepta el argumento del padre. El artículo 129 prevé justamente el caso en que no hay prueba de la solvencia: el juez la establece por otros antecedentes y presume al menos el salario mínimo. La falta de certificados no paraliza la cuota."
+    },
+    {
+     "l": "C",
+     "t": "puede fijar la cuota solo si la madre prueba los ingresos del padre con certificados laborales.",
+     "j": "Es incorrecta. Traslada a la madre una carga que la norma no le impone. El artículo 129 permite al juez evaluar la capacidad económica con el patrimonio, la posición social y las costumbres del alimentante, además de presumir que devenga al menos el salario mínimo."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 129 de la Ley 1098 de 2006 evita que la falta de pruebas deje sin alimentos al niño. Primero, el juez fija una cuota provisional siempre que haya prueba del vínculo, y aquí la paternidad está probada. Segundo, si no hay prueba de la solvencia del alimentante, el juez puede establecerla con su patrimonio, posición social, costumbres y demás antecedentes. Tercero, en todo caso se presume que devenga al menos el salario mínimo legal. Los distractores aceptan el argumento del padre o trasladan la carga a la madre. En la CNSC, ante un caso de derechos del niño, desconfíe de las opciones en las que un obstáculo formal deja sin protección al menor.",
+   "fuente": "Ley 1098 de 2006, art. 129",
+   "consejo": "Sin prueba de ingresos: el juez evalúa antecedentes y presume al menos el salario mínimo.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Si no tiene la prueba sobre la solvencia económica del alimentante, el juez podrá establecerlo tomando en cuenta su patrimonio, posición social, costumbres y en general todos los antecedentes y circunstancias que sirvan para evaluar su capacidad económica. En todo caso se presumirá que devenga al menos el salario mínimo legal.",
+     "ubicacion": "Ley 1098 de 2006, art. 129, inciso 1"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En el auto que corre traslado de la demanda o del informe del defensor de familia, el juez fijará cuota provisional de alimentos, siempre que haya prueba del vínculo que origina la obligación alimentaria.",
+     "ubicacion": "Ley 1098 de 2006, art. 129, inciso 1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q927",
+   "caso": "C798",
+   "familia": "RC-FORM",
+   "dificultad": 2,
+   "competencia": "Aplicar un porcentaje de reajuste definido por una norma",
+   "enunciado": "Con base en el artículo 129 de la Ley 1098 de 2006 y los datos hipotéticos, desde el primero de enero la cuota es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "$400.000, porque las cuotas conciliadas solo se reajustan cuando el juez lo ordena.",
+     "j": "Es incorrecta. El reajuste es automático: la cuota fijada en providencia judicial, en conciliación o en acuerdo privado «se entenderá reajustada» cada primero de enero. El juez o las partes pueden pactar otra fórmula, pero aquí no se pactó ninguna."
+    },
+    {
+     "l": "B",
+     "t": "$436.000, porque se reajusta en el mismo porcentaje en que aumentó el salario mínimo.",
+     "j": "Es incorrecta. El 9 % de $400.000 es $36.000, y el cálculo está bien hecho, pero con el indicador equivocado. El artículo 129 usa el índice de precios al consumidor, no el aumento del salario mínimo, salvo que el juez o las partes fijen otra fórmula."
+    },
+    {
+     "l": "C",
+     "t": "$420.000, porque se reajusta en un porcentaje igual al índice de precios al consumidor.",
+     "j": "Es correcta. El artículo 129 dice que la cuota fijada en audiencia de conciliación se entenderá reajustada desde el primero de enero siguiente en porcentaje igual al índice de precios al consumidor. El 5 % de $400.000 es $20.000, y la cuota pasa a $420.000."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El problema tiene dos pasos. Primero se identifica el indicador que fija la norma: el artículo 129 de la Ley 1098 de 2006 dice que la cuota fijada en providencia judicial, en audiencia de conciliación o en acuerdo privado se entenderá reajustada desde el primero de enero siguiente en porcentaje igual al índice de precios al consumidor, salvo que el juez o las partes establezcan otra fórmula. Después se calcula: el 5 % de $400.000 es $20.000, y la nueva cuota es $420.000. El dato del salario mínimo es un distractor deliberado. En razonamiento cuantitativo, antes de operar, decida qué dato del enunciado pide la regla y descarte los demás.",
+   "fuente": "Ley 1098 de 2006, art. 129",
+   "consejo": "Cuota alimentaria: se reajusta cada 1 de enero con el IPC, salvo otra fórmula pactada.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "La cuota alimentaria fijada en providencia judicial, en audiencia de conciliación o en acuerdo privado se entenderá reajustada a partir del primero de enero siguiente y anualmente en la misma fecha, en porcentaje igual al índice de precios al consumidor, sin perjuicio de que el juez, o las partes de común acuerdo, establezcan otra fórmula de reajuste periódico.",
+     "ubicacion": "Ley 1098 de 2006, art. 129"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q928",
+   "caso": "C799",
+   "familia": "RC-FORM",
+   "dificultad": 2,
+   "competencia": "Calcular un límite porcentual fijado por una norma",
+   "enunciado": "Según el artículo 130 de la Ley 1098 de 2006, sobre esas prestaciones sociales el juez puede ordenar descontar",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "nada, porque el límite del 50 % se aplica al salario mensual y no a las prestaciones.",
+     "j": "Es incorrecta. Lee solo la primera parte del numeral. El artículo 130 agrega expresamente «y hasta el mismo porcentaje de sus prestaciones sociales», de modo que las prestaciones también pueden descontarse, con el mismo tope del cincuenta por ciento."
+    },
+    {
+     "l": "B",
+     "t": "hasta $800.000, porque el límite del 50 % se aplica también a las prestaciones sociales.",
+     "j": "Es correcta. El numeral 1 del artículo 130 permite descontar hasta el cincuenta por ciento del salario mensual y hasta el mismo porcentaje de las prestaciones sociales, luego de las deducciones de ley. El 50 % de $1.600.000 es $800.000."
+    },
+    {
+     "l": "C",
+     "t": "hasta $1.600.000, porque las prestaciones sociales pueden descontarse completas para alimentos.",
+     "j": "Es incorrecta. Ignora el tope. El artículo 130 fija para las prestaciones sociales el mismo porcentaje del salario: hasta el cincuenta por ciento. Descontar el total excedería el límite que la norma establece para proteger también al trabajador."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El numeral 1 del artículo 130 de la Ley 1098 de 2006 dice que, si el obligado a dar alimentos es asalariado, el juez puede ordenar al pagador o al patrono descontar y consignar hasta el cincuenta por ciento de lo que legalmente compone el salario mensual, y hasta el mismo porcentaje de sus prestaciones sociales, luego de las deducciones de ley. El cálculo es directo: 50 % de $1.600.000 = $800.000. Los distractores cometen errores de lectura: uno omite la parte de las prestaciones y el otro omite el tope. En razonamiento cuantitativo con normas, lea la frase completa antes de operar: las expresiones «y hasta el mismo porcentaje» extienden la regla a otro valor.",
+   "fuente": "Ley 1098 de 2006, art. 130, num. 1",
+   "consejo": "Descuento por alimentos: hasta 50 % del salario y hasta 50 % de las prestaciones, luego de deducciones.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Cuando el obligado a suministrar alimentos fuere asalariado, el Juez podrá ordenar al respectivo pagador o al patrono descontar y consignar a órdenes del juzgado, hasta el cincuenta por ciento (50%) de lo que legalmente compone el salario mensual del demandado, y hasta el mismo porcentaje de sus prestaciones sociales, luego de las deducciones de ley.",
+     "ubicacion": "Ley 1098 de 2006, art. 130, num. 1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q929",
+   "caso": "C800",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Responsabilidad del empleador ante la orden de descuento",
+   "enunciado": "De acuerdo con el artículo 130 de la Ley 1098 de 2006, por no cumplir la orden de descuento el colegio",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "responde solidariamente por las cantidades que dejó de descontar en esos tres meses.",
+     "j": "Es correcta. El artículo 130 dice que el incumplimiento de la orden de descuento hace al empleador o al pagador responsable solidario de las cantidades no descontadas. El colegio, como empleador, responde junto con el docente por esos tres meses."
+    },
+    {
+     "l": "B",
+     "t": "no tiene responsabilidad, porque la obligación alimentaria es solo del docente demandado.",
+     "j": "Es incorrecta. Antes de la orden de descuento, la obligación era solo del padre; pero el artículo 130 hace responsable solidario al empleador que incumple la orden. El descuido de la nómina no excusa al colegio frente a las cantidades no descontadas."
+    },
+    {
+     "l": "C",
+     "t": "asume toda la deuda alimentaria, y el docente queda liberado de pagar esos tres meses.",
+     "j": "Es incorrecta. «Responsable solidario» no significa que la deuda cambie de dueño: el colegio responde junto con el docente, no en su lugar. El padre sigue obligado a pagar los alimentos de su hija; la ley suma un responsable, no libera al primero."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El inciso final del numeral 1 del artículo 130 de la Ley 1098 de 2006 dice que el incumplimiento de la orden de descuento hace al empleador o al pagador responsable solidario de las cantidades no descontadas, y que, previo incidente dentro del mismo proceso, se extenderá contra él la orden de pago. La responsabilidad solidaria suma un deudor: el colegio responde por lo que dejó de descontar, pero el padre no queda liberado. Los distractores van a los extremos: uno elimina la responsabilidad del empleador y el otro le traslada toda la deuda. En la CNSC, cuando la norma usa un término técnico como «solidario», la respuesta correcta conserva su sentido exacto.",
+   "fuente": "Ley 1098 de 2006, art. 130",
+   "consejo": "Empleador que no descuenta: responsable solidario de lo no descontado; el padre sigue obligado.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "El incumplimiento de la orden anterior, hace al empleador o al pagador en su caso, responsable solidario de las cantidades no descontadas.",
+     "ubicacion": "Ley 1098 de 2006, art. 130, num. 1, inciso 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q930",
+   "caso": "C801",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Continuidad de la obligación alimentaria",
+   "enunciado": "Según el artículo 132 de la Ley 1098 de 2006, la obligación alimentaria de ese padre",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "terminó con la pérdida de la patria potestad, porque el padre perdió sus derechos sobre el hijo.",
+     "j": "Es incorrecta. Es justamente el argumento del padre, y el artículo 132 lo descarta: «no por ello cesará la obligación alimentaria». Perder derechos como la patria potestad no libera de los deberes con el hijo, entre ellos dar alimentos."
+    },
+    {
+     "l": "B",
+     "t": "continúa pese a la pérdida de la patria potestad y sigue aunque el niño sea entregado en adopción.",
+     "j": "Es incorrecta. Acierta en la primera parte, pero falla en la segunda. El artículo 132 fija un momento en que la obligación termina: cuando el niño es entregado en adopción. Desde ese momento, el deber de alimentos corresponde a los padres adoptantes."
+    },
+    {
+     "l": "C",
+     "t": "continúa pese a la pérdida de la patria potestad y termina si el niño es entregado en adopción.",
+     "j": "Es correcta. El artículo 132 dice que la suspensión o pérdida de la patria potestad no hace cesar la obligación alimentaria, y que esta termina cuando el niño, la niña o el adolescente es entregado en adopción. Las dos partes de la opción coinciden con la norma."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 132 de la Ley 1098 de 2006 contiene dos reglas. La primera: cuando a los padres se imponga la sanción de suspensión o pérdida de la patria potestad, no por ello cesará la obligación alimentaria. La segunda: esa obligación termina cuando el niño, la niña o el adolescente es entregado en adopción. Las dos opciones que comienzan igual, «continúa pese a la pérdida», solo se distinguen por la segunda regla, y ahí está la clave. Es un ítem de nivel 3 porque exige verificar todas las partes de la opción, no solo la primera. En la CNSC, cuando dos opciones arrancan igual, la diferencia está al final: léalas completas.",
+   "fuente": "Ley 1098 de 2006, art. 132",
+   "consejo": "Perder la patria potestad no acaba los alimentos; la adopción del niño sí los termina.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Cuando a los padres se imponga la sanción de suspensión o pérdida de",
+     "ubicacion": "Ley 1098 de 2006, art. 132"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "la patria potestad, no por ello cesará la obligación alimentaria. Esta obligación termina cuando el niño, la niña o el adolescente es entregado en adopción.",
+     "ubicacion": "Ley 1098 de 2006, art. 132"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q931",
+   "caso": "C802",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 3,
+   "competencia": "Prohibiciones sobre el derecho de alimentos",
+   "enunciado": "Según el artículo 133 de la Ley 1098 de 2006, sobre ese documento se debe concluir que la renuncia",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "vale, porque ambos padres la firmaron de manera libre y voluntaria en un mismo documento.",
+     "j": "Es incorrecta. La voluntad de las partes no basta cuando la ley prohíbe el acto. El artículo 133 dice que el derecho de pedir alimentos no puede renunciarse, y ese derecho protege a la niña, no a los padres que firmaron el documento."
+    },
+    {
+     "l": "B",
+     "t": "no vale, porque el derecho a pedir alimentos futuros no se renuncia ni se compensa con deudas.",
+     "j": "Es correcta. El artículo 133 dice que el derecho de pedir alimentos no puede renunciarse, y que quien debe alimentos no puede oponer en compensación lo que el demandante le deba. El acuerdo intenta ambas cosas con las cuotas futuras de la niña."
+    },
+    {
+     "l": "C",
+     "t": "vale para las cuotas futuras, porque la ley solo prohíbe renunciar a las cuotas atrasadas.",
+     "j": "Es incorrecta. Invierte la regla. El artículo 133 permite renunciar o compensar las pensiones alimentarias atrasadas; lo que prohíbe es renunciar al derecho de pedir alimentos, que es lo que busca el documento respecto de las cuotas futuras."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 133 de la Ley 1098 de 2006 protege el derecho de alimentos con varias prohibiciones: no puede transmitirse por causa de muerte, ni venderse, cederse ni renunciarse, y quien debe alimentos no puede oponer en compensación lo que el demandante le deba. Como excepción, las pensiones alimentarias atrasadas sí pueden renunciarse o compensarse. El documento del caso renuncia a las cuotas futuras a cambio de perdonar una deuda: choca con las dos prohibiciones. El distractor más peligroso invierte la regla y la excepción. En la CNSC, cuando una norma tiene regla y excepción, identifique cuál se aplica a lo futuro y cuál a lo ya causado.",
+   "fuente": "Ley 1098 de 2006, art. 133",
+   "consejo": "El derecho a pedir alimentos no se renuncia ni se compensa; solo las cuotas atrasadas admiten renuncia.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "El derecho de pedir alimentos no puede transmitirse por causa de muerte, ni venderse o cederse de modo alguno, ni renunciarse. El que debe alimentos no puede oponer al demandante en compensación lo que el demandante le deba a él.",
+     "ubicacion": "Ley 1098 de 2006, art. 133, inciso 1"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "No obstante lo anterior, las pensiones alimentarias atrasadas podrán renunciarse o compensarse",
+     "ubicacion": "Ley 1098 de 2006, art. 133, inciso 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q932",
+   "caso": "C803",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Prelación de los créditos por alimentos",
+   "enunciado": "Según el artículo 134 de la Ley 1098 de 2006, la deuda que se paga primero es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la de alimentos del hijo, porque ese crédito tiene prelación sobre todos los demás créditos.",
+     "j": "Es correcta. El artículo 134 dice que los créditos por alimentos a favor de los niños, las niñas y los adolescentes gozan de prelación sobre todos los demás. Por eso la cuota alimentaria del estudiante se paga antes que las deudas con el banco y el proveedor."
+    },
+    {
+     "l": "B",
+     "t": "la del banco, porque es la deuda más antigua y suele estar respaldada con una garantía.",
+     "j": "Es incorrecta. La antigüedad o las garantías ordenan créditos entre adultos en otras normas, pero el artículo 134 pone por encima de todos los créditos por alimentos a favor de los niños. Es un criterio razonable aplicado donde la ley fijó otro."
+    },
+    {
+     "l": "C",
+     "t": "ninguna en especial, porque todas las deudas se pagan en proporción a su valor total.",
+     "j": "Es incorrecta. Pagar a prorrata trataría igual a todos los acreedores, y el artículo 134 dice lo contrario: los créditos por alimentos de niños, niñas y adolescentes gozan de prelación sobre todos los demás, así que se pagan primero."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 134 de la Ley 1098 de 2006 es corto y contundente: los créditos por alimentos a favor de los niños, las niñas y los adolescentes gozan de prelación sobre todos los demás. «Prelación» significa que se pagan primero. En el caso, el dinero del remate cubre antes la cuota alimentaria del estudiante y después las deudas con el banco y con el proveedor. Los distractores proponen criterios que existen en otros contextos, como la antigüedad, las garantías o el pago proporcional, pero la ley de infancia los desplaza cuando hay alimentos de un niño. Esta norma concreta el principio de prevalencia de los derechos de los niños, que la CNSC evalúa con frecuencia.",
+   "fuente": "Ley 1098 de 2006, art. 134",
+   "consejo": "Alimentos de niños: prelación sobre todos los demás créditos.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Los créditos por alimentos a favor de los niños, las niñas y los adolescentes gozan de prelación sobre todos los demás.",
+     "ubicacion": "Ley 1098 de 2006, art. 134"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q933",
+   "caso": "C804",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Oportunidad de la verificación de la garantía de derechos",
+   "enunciado": "De acuerdo con el artículo 138 de la Ley 1098 de 2006, la verificación de la garantía de derechos debe hacerse",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "cuando el colegio entregue el informe completo, para contar con toda la información del caso.",
+     "j": "Es incorrecta. Es la postura del funcionario. Contar con más información es útil, pero el artículo 138 fija el momento: de manera inmediata a su conocimiento. El informe del colegio puede complementar el proceso, no aplazar la verificación."
+    },
+    {
+     "l": "B",
+     "t": "solo si un dictamen médico confirma el descuido, para no actuar sin una prueba suficiente.",
+     "j": "Es incorrecta. Agrega una condición que la norma no exige. El artículo 138 ordena la verificación «en todos los casos» y de manera inmediata; justamente la verificación sirve para establecer si los derechos del niño están garantizados."
+    },
+    {
+     "l": "C",
+     "t": "de manera inmediata al conocimiento del caso, sin esperar el informe completo del colegio.",
+     "j": "Es correcta. El artículo 138 dice que, en todos los casos y de manera inmediata a su conocimiento, la autoridad competente deberá realizar la verificación de la garantía de derechos. La autoridad ya conoce el caso desde el lunes; no debe esperar quince días."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 138 de la Ley 1098 de 2006 usa dos expresiones que no dejan margen: «en todos los casos» y «de manera inmediata a su conocimiento». Por eso la autoridad competente, en este caso la comisaría de familia, debe verificar la garantía de derechos del estudiante en cuanto conoce el reporte, sin esperar informes adicionales ni dictámenes. Los distractores proponen condiciones que suenan prudentes, pero aplazan la protección de un niño que llega sin alimentarse. Para la docente, la lógica es la misma: activa la ruta sin esperar certezas. En la CNSC, toda opción que aplace la protección de un menor mientras se reúne información es sospechosa.",
+   "fuente": "Ley 1098 de 2006, art. 138",
+   "consejo": "Verificación de derechos: en todos los casos y de manera inmediata al conocimiento.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "En todos los casos y de manera inmediata a su conocimiento, la autoridad competente",
+     "ubicacion": "Ley 1098 de 2006, art. 138"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "realizar la verificación de la garantía de derechos ordenada en el artículo 51 de esta ley.",
+     "ubicacion": "Ley 1098 de 2006, art. 138"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K143",
+   "ficha": "F72",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 1,
+   "competencia": "Legitimación para cobrar la cuota alimentaria",
+   "enunciado": "Según el artículo 135 de la Ley 1098 de 2006, para hacer efectivo el pago de la cuota alimentaria pueden promover los procesos necesarios",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "solo el defensor de familia, en representación del interés superior del niño.",
+     "j": "Es incorrecta. El defensor de familia sí está legitimado, pero no es el único. El artículo 135 usa la conjunción «o» para sumar a cualquiera de los representantes legales del niño; la palabra «solo» excluye a quienes la norma incluye."
+    },
+    {
+     "l": "B",
+     "t": "cualquiera de los representantes legales del niño o el defensor de familia.",
+     "j": "Es correcta. El artículo 135 dice que cualquiera de los representantes legales del niño, niña o adolescente o el defensor de familia podrán promover ante los jueces competentes los procesos necesarios para hacer efectivo el pago de la cuota alimentaria."
+    },
+    {
+     "l": "C",
+     "t": "solo el representante legal que tenga el cuidado personal del niño.",
+     "j": "Es incorrecta. El artículo 135 habla de «cualquiera de los representantes legales», sin exigir que tenga el cuidado personal, y además legitima al defensor de familia. Restringir la acción a un solo representante va contra el propósito de facilitar el cobro."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 135 de la Ley 1098 de 2006 se titula «Legitimación especial» porque amplía quiénes pueden actuar para cobrar la cuota alimentaria: cualquiera de los representantes legales del niño, niña o adolescente o el defensor de familia. Pueden promover ante los jueces competentes los procesos necesarios, incluso los que buscan revocar o declarar la simulación de actos con los que el alimentante dispone de sus bienes para evadir el pago. Los dos distractores comparten la misma trampa: la palabra «solo», que reduce una lista abierta a un único actor. En la prueba, cuando la norma dice «cualquiera de… o…», desconfíe de las opciones que restringen con «solo».",
+   "fuente": "Ley 1098 de 2006, art. 135",
+   "consejo": "Cobrar la cuota: cualquier representante legal o el defensor de familia.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Con el propósito de hacer efectivo el pago de la cuota alimentaria, cualquiera de los representantes legales del niño, niña o adolescente o el defensor de familia podrán promover, ante los jueces competentes, los procesos que sean necesarios, inclusive los encaminados a la revocación o declaración de la simulación de actos de disposición de bienes del alimentante.",
+     "ubicacion": "Ley 1098 de 2006, art. 135"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K144",
+   "ficha": "F72",
+   "familia": "NOR-DERECHOS",
+   "dificultad": 2,
+   "competencia": "Inicio del proceso de restitución internacional",
+   "enunciado": "De acuerdo con el artículo 137 de la Ley 1098 de 2006, en la restitución internacional de un niño retenido ilícitamente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el juez de familia inicia el proceso con el informe del defensor de familia sobre el desacuerdo.",
+     "j": "Es correcta. El artículo 137 dice que, con el informe del defensor de familia sobre el desacuerdo para la restitución internacional, el juez de familia iniciará el proceso. Después, el defensor interviene en representación del interés del niño retenido ilícitamente."
+    },
+    {
+     "l": "B",
+     "t": "el defensor de familia inicia el proceso con el informe del juez de familia sobre el desacuerdo.",
+     "j": "Es incorrecta. Invierte los papeles. Quien inicia el proceso es el juez de familia; el defensor de familia aporta el informe sobre el desacuerdo y luego interviene en representación del interés del niño retenido ilícitamente."
+    },
+    {
+     "l": "C",
+     "t": "el juez de familia inicia el proceso solo cuando el apoderado de la parte interesada lo pide.",
+     "j": "Es incorrecta. El artículo 137 menciona al apoderado de la parte interesada, pero no como condición para iniciar: el proceso empieza con el informe del defensor de familia, y la actuación del apoderado se da sin perjuicio de la intervención del defensor."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 137 de la Ley 1098 de 2006 distribuye funciones en la restitución internacional de niños. El defensor de familia rinde un informe sobre el desacuerdo para la restitución; con ese informe, el juez de familia inicia el proceso. Luego, el defensor de familia interviene en representación del interés del niño, niña o adolescente retenido ilícitamente, sin perjuicio de la actuación del apoderado de la parte interesada. Un distractor invierte los papeles del juez y del defensor; el otro convierte al apoderado en condición para iniciar. En la CNSC son frecuentes estas preguntas de «quién hace qué»: identifique el verbo de cada actor en la norma (informa, inicia, interviene).",
+   "fuente": "Ley 1098 de 2006, art. 137",
+   "consejo": "Restitución internacional: el defensor informa, el juez de familia inicia, el defensor interviene por el niño.",
+   "citas": [
+    {
+     "doc": "ley_1098_2006",
+     "texto": "Con el informe del defensor de familia sobre el desacuerdo para la restitución internacional del niño, niña o adolescente, el juez de familia iniciará el proceso.",
+     "ubicacion": "Ley 1098 de 2006, art. 137, inciso 1"
+    },
+    {
+     "doc": "ley_1098_2006",
+     "texto": "El defensor de familia intervendrá en representación del interés del niño, niña o adolescente retenido ilícitamente, sin perjuicio de la actuación del apoderado de la parte interesada.",
+     "ubicacion": "Ley 1098 de 2006, art. 137, inciso 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q934",
+   "caso": "C805",
+   "familia": "PED-INCL",
+   "dificultad": 3,
+   "competencia": "Plazo del PIAR para vinculación extemporánea",
+   "enunciado": "Según el Decreto 1421 de 2017 (art. 2.3.3.5.2.3.5 del Decreto 1075 de 2015), con Samuel lo que corresponde es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "elaborar el PIAR durante el primer trimestre del próximo año escolar, como dice la regla general.",
+     "j": "Es incorrecta. Es la propuesta de la directora de grupo: aplica la regla general del primer trimestre a un caso que tiene regla especial. Esperar a enero dejaría a Samuel casi medio año sin apoyos ni ajustes, y el parágrafo 1 fija treinta días."
+    },
+    {
+     "l": "B",
+     "t": "elaborar el PIAR en un término no mayor a treinta días y firmar el acta al terminar el año escolar.",
+     "j": "Es incorrecta. Acierta en el plazo del PIAR, pero separa la firma del acta. El parágrafo 1 incluye en el mismo término de treinta días la elaboración del PIAR y la firma del acta de acuerdo entre la institución educativa y la familia."
+    },
+    {
+     "l": "C",
+     "t": "elaborar el PIAR y firmar el acta de acuerdo con la familia en un término no mayor a treinta días.",
+     "j": "Es correcta. El parágrafo 1 del artículo dice que, si un estudiante se vincula de manera extemporánea, se contemplará un término no mayor a treinta días para elaborar el PIAR y firmar el acta de acuerdo entre la institución y la familia."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El Decreto 1421 de 2017 fija dos momentos para el PIAR. La regla general dice que se elabora durante el primer trimestre del año escolar y se actualiza anualmente. La regla especial, del parágrafo 1, dice que si el estudiante se vincula al sistema educativo de manera extemporánea, como Samuel en agosto, hay un término no mayor a treinta días para elaborar el PIAR y firmar el acta de acuerdo con la familia. La CNSC suele construir este caso con un docente que aplica la regla general de buena fe. Cuando el caso trae un dato atípico, como una matrícula a mitad de año, busque si la norma tiene una regla especial para él.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 1 (Decreto 1421 de 2017)",
+   "consejo": "Matrícula extemporánea: PIAR y acta de acuerdo en máximo 30 días, no hasta el siguiente año.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "En el evento en que un estudiante se vincule al sistema educativo de manera extemporánea, se contemplará un término no mayor a treinta (30) días para la elaboración de los PIAR y la firma del acta de acuerdo en la institución educativa y la familia",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.5, parágrafo 1 (Decreto 1421 de 2017)"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Se deberá elaborar durante el primer trimestre del año escolar, se actualizará anualmente y facilitará la entrega pedagógica entre grados.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 (Decreto 1421 de 2017)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q935",
+   "caso": "C806",
+   "familia": "PED-INCL",
+   "dificultad": 3,
+   "competencia": "Informe anual de competencias",
+   "enunciado": "De acuerdo con el Decreto 1421 de 2017 (art. 2.3.3.5.2.3.7 del Decreto 1075 de 2015), al finalizar el año académico",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "ambos reciben los informes del SIEE, y los dos llevan el anexo del informe anual de competencias.",
+     "j": "Es incorrecta. Acierta en la primera parte, pero generaliza el anexo. El informe anual de competencias es para los estudiantes en cuyo PIAR se identificaron ajustes particulares en el proceso de evaluación; el PIAR de Andrés solo tiene ajustes de acceso."
+    },
+    {
+     "l": "B",
+     "t": "ambos reciben los informes del SIEE, y solo Laura lleva el anexo del informe anual de competencias.",
+     "j": "Es correcta. El artículo dice que los estudiantes con discapacidad reciben los mismos informes del sistema institucional de evaluación, y que el informe anual de competencias se anexa para quienes tengan en el PIAR ajustes particulares en la evaluación, como Laura."
+    },
+    {
+     "l": "C",
+     "t": "solo Laura recibe los informes del SIEE con el anexo, y Andrés recibe un informe cualitativo aparte.",
+     "j": "Es incorrecta. Excluye a Andrés de los informes comunes. El artículo dice que los estudiantes con discapacidad reciben los mismos informes de seguimiento y retroalimentación que el SIEE fije para todos; el anexo se suma, no reemplaza esos informes."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El Decreto 1421 de 2017 combina igualdad y ajuste. Igualdad: los estudiantes con discapacidad reciben los mismos informes de seguimiento y retroalimentación que el sistema institucional de evaluación fije para todos. Ajuste: solo para aquellos en cuyo PIAR se identificaron ajustes particulares en la evaluación de los aprendizajes, al finalizar el año se anexa un informe anual de competencias (o de proceso pedagógico en preescolar). Laura cumple la condición; Andrés no, porque sus ajustes son de acceso. Es nivel 3 porque hay que aplicar la condición a dos estudiantes distintos. En la CNSC, el anexo se suma al informe común; nunca lo reemplaza.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.7 (Decreto 1421 de 2017)",
+   "consejo": "Informe anual de competencias: solo si el PIAR tiene ajustes en la evaluación; se suma al informe del SIEE.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Los estudiantes con discapacidad recibirán los mismos informes de seguimiento y retroalimentación que el establecimiento educativo fije en el sistema institucional de evaluación de todos los estudiantes.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, inciso 1 (Decreto 1421 de 2017)"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Para aquellos estudiantes en cuyo PIAR se hayan identificado ajustes particulares en el proceso de evaluación de los aprendizajes, al finalizar cada año académico se anexará un informe anual de proceso pedagógico para los estudiantes de preescolar, o de competencias para los estudiantes de básica y media.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.7, inciso 2 (Decreto 1421 de 2017)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q936",
+   "caso": "C807",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Actas y confidencialidad en los comités territoriales de convivencia",
+   "enunciado": "Según el artículo 19 del Decreto 1965 de 2013, lo que corresponde es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "elaborar el acta de la sesión y garantizar la confidencialidad de los datos personales de los estudiantes.",
+     "j": "Es correcta. El artículo 19 exige elaborar un acta de todas las sesiones de los comités municipales, y su parágrafo les ordena garantizar la intimidad y la confidencialidad de los datos personales tratados. Las dos propuestas del caso desconocen una de estas reglas."
+    },
+    {
+     "l": "B",
+     "t": "omitir el acta por tratarse de una sesión extraordinaria y proteger los datos personales de los estudiantes.",
+     "j": "Es incorrecta. Acierta en proteger los datos, pero omite el acta. El artículo 19 dice «de todas las sesiones», sin distinguir entre ordinarias y extraordinarias; la confidencialidad se garantiza dentro del acta, no eliminándola."
+    },
+    {
+     "l": "C",
+     "t": "elaborar el acta de la sesión y publicarla completa para garantizar la transparencia ante la comunidad.",
+     "j": "Es incorrecta. Acierta en elaborar el acta, pero publicarla completa expondría los nombres de estudiantes en casos de ciberacoso. El parágrafo del artículo 19 obliga al comité a garantizar la intimidad y la confidencialidad de los datos personales."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 19 del Decreto 1965 de 2013 fija dos deberes para los comités municipales, distritales y departamentales de convivencia escolar. Primero, de todas sus sesiones se debe elaborar un acta con, como mínimo, los requisitos del artículo 10 del mismo decreto. Segundo, su parágrafo los obliga a garantizar el derecho a la intimidad y a la confidencialidad de los datos personales tratados en sus actuaciones. Cada propuesta del caso cumple un deber y viola el otro; por eso es nivel 3. La palabra «todas» descarta la excepción de la sesión extraordinaria. En la CNSC, la transparencia nunca justifica exponer datos de estudiantes involucrados en situaciones de convivencia.",
+   "fuente": "Decreto 1965 de 2013, art. 19",
+   "consejo": "Comités territoriales: acta de todas las sesiones y confidencialidad de los datos personales.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "De todas las sesiones que adelanten los Comités municipales, distritales y departamentales de Convivencia Escolar se deberá elaborar un acta, la cual deberá contener como mínimo los requisitos establecidos en el artículo 10 del presente Decreto.",
+     "ubicacion": "Decreto 1965 de 2013, art. 19"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Los Comités municipales, distritales y departamentales de Convivencia Escolar deberán garantizar el derecho a la intimidad y a la confidencialidad de los datos personales que sean tratados en el marco de las actuaciones que éstos adelanten",
+     "ubicacion": "Decreto 1965 de 2013, art. 19, parágrafo"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q937",
+   "caso": "C808",
+   "familia": "DIS-CTS",
+   "dificultad": 2,
+   "competencia": "Formas de pensar en Tecnología e Informática",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), la actividad desarrolla principalmente el",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "pensamiento de diseño, porque los estudiantes se ponen en la piel del usuario final del cargador.",
+     "j": "Es incorrecta. Empatizar con el usuario final es la primera fase del pensamiento de diseño, que sigue con definir, idear, prototipar y evaluar una solución. En la actividad no se diseña ni se prototipa nada: se evalúa la veracidad de una afirmación."
+    },
+    {
+     "l": "B",
+     "t": "pensamiento sistémico, porque los estudiantes analizan el cargador como sistema de entradas y salidas.",
+     "j": "Es incorrecta. El pensamiento sistémico analiza las partes de un todo y sus relaciones, como entradas, procesos y salidas. Sería la respuesta si la actividad pidiera explicar cómo funciona el cargador, pero aquí el foco es juzgar con objetividad una promesa publicitaria."
+    },
+    {
+     "l": "C",
+     "t": "pensamiento crítico, porque los estudiantes evalúan la promesa bien informados y confrontan sus sesgos.",
+     "j": "Es correcta. Las Orientaciones describen el pensamiento crítico como un juicio intencional y autorregulado que busca la verdad y la objetividad, y piden desarrollar habilidades para estar bien informado, confrontar los sesgos personales y emitir juicios con prudencia, como en la actividad."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022) proponen cinco formas de pensar: tecnológico, de diseño, computacional, crítico y sistémico. El pensamiento crítico se entiende como un proceso de juicio intencional y autorregulado que busca la verdad, la objetividad, la integridad y la imparcialidad; en el área implica estar bien informado, ser inquisitivo, confrontar los sesgos personales con honestidad y emitir juicios con prudencia. La actividad reúne esos rasgos: buscar fuentes, contrastar datos, reconocer la preferencia por la marca y juzgar con prudencia. Para la prueba, identifique el verbo central de la actividad: evaluar una afirmación es crítico; diseñar una solución es diseño; explicar un funcionamiento es sistémico.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 3.2.1, formas de pensar en T&I",
+   "consejo": "Evaluar una promesa con fuentes y controlando los propios sesgos = pensamiento crítico.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "El pensamiento crítico entendido como un proceso de juicio intencional, autorregulado que tiene como propósito la búsqueda de la verdad, la objetividad, la integridad y la imparcialidad",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), formas de pensar en T&I: pensamiento crítico"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "desarrollar habilidades para confiar en la razón y estar bien informado, pero a la vez, ser inquisitivo, de mente abierta y flexible, justo a la hora de evaluar, confrontar los sesgos personales con honestidad, emitir juicios con prudencia",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), formas de pensar en T&I: pensamiento crítico"
+    }
+   ]
+  }
+ ]
+}
