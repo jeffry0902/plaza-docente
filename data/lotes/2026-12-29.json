@@ -1,0 +1,913 @@
+{
+ "id": "2026-12-29",
+ "fecha": "2026-12-29",
+ "casos": [
+  {
+   "id": "C809",
+   "titulo": "¿La cooperativa también es tecnología?",
+   "texto": "En sexto grado, los estudiantes de una sede rural de Yopal hacen una lista de las tecnologías de su vereda: el tractor, el celular y la ordeñadora mecánica. La docente de Tecnología agrega dos ejemplos: la aplicación con la que la cooperativa lechera registra los litros que entrega cada finca y la propia cooperativa como forma de organizar a los productores. Un estudiante protesta: «Eso no es tecnología, porque no se puede tocar»."
+  },
+  {
+   "id": "C810",
+   "titulo": "Un celular viejo vigila el gallinero",
+   "texto": "En noveno grado, los estudiantes de una vereda de Yopal trabajan un problema real: de noche entra un zorro al gallinero de una familia. Un equipo instala un celular viejo que nadie usaba, con una aplicación gratuita, para que funcione como cámara y envíe una alerta al teléfono de la familia cuando detecta movimiento. La docente pide identificar qué capacidad del conocimiento tecnológico mostró el equipo."
+  },
+  {
+   "id": "C811",
+   "titulo": "¿Qué proyecto para décimo?",
+   "texto": "El área de Tecnología e Informática de un colegio de Yopal debe escoger el proyecto anual de décimo grado. Hay tres propuestas: diseñar con la junta de acción comunal un filtro de agua de bajo costo para las veredas que no tienen agua potable; reproducir paso a paso un reto internacional de robots de sumo con un kit importado, porque desarrolla habilidades de la cuarta revolución industrial; o imprimir en 3D figuras descargadas de internet para conocer la impresora del colegio."
+  },
+  {
+   "id": "C812",
+   "titulo": "Dos clases con Scratch",
+   "texto": "En séptimo grado, dos docentes usan Scratch. El primero proyecta un código ya terminado y pide a los estudiantes copiarlo bloque por bloque hasta que el juego funcione. La segunda pide a cada equipo definir primero el problema (cómo debe moverse un personaje para recoger basura sin chocar), diseñar el algoritmo en papel, convertirlo en un programa, probarlo y corregir los errores que encuentren."
+  },
+  {
+   "id": "C813",
+   "titulo": "Fuentes de energía sin interés",
+   "texto": "En séptimo grado, la unidad sobre fuentes de energía no despierta interés: los estudiantes copian definiciones y no participan. La docente de Tecnología piensa en tres cambios: partir de cómo se obtiene y usa la energía en las fincas y casas de la región para cocinar, bombear agua o refrigerar; aumentar el porcentaje de la nota de las tareas de la unidad; o proyectar videos de las centrales de energía más avanzadas del mundo para despertar asombro."
+  },
+  {
+   "id": "C814",
+   "titulo": "La silla del talabartero",
+   "texto": "Para la feria de la ciencia, un grupo de octavo entrevista a un talabartero de Yopal que aprendió de su padre a fabricar sillas de montar a fuerza de práctica, ensayo y error. También entrevista a una estudiante de ingeniería que analiza los materiales y la distribución del peso para explicar por qué algunas sillas lastiman al caballo, y con esa explicación propone un nuevo diseño."
+  },
+  {
+   "id": "C815",
+   "titulo": "Vacaciones de mitad de año",
+   "texto": "Julián cursa sexto grado, tiene discapacidad intelectual y cuenta con PIAR. En junio, antes del receso escolar de mitad de año, su madre le dice a la docente de Tecnología que teme que Julián olvide lo que ha avanzado en el manejo del teclado y en la lectura de instrucciones, y pregunta qué puede hacer en casa durante las vacaciones."
+  },
+  {
+   "id": "C816",
+   "titulo": "El mismo ajuste en siete PIAR",
+   "texto": "Al revisar los PIAR de fin de año, el equipo de inclusión nota que siete estudiantes con discapacidad, de distintos grados, tienen el mismo ajuste razonable: guías en formato digital compatibles con lectores de pantalla y videos subtitulados. La docente de Tecnología, que hace parte del equipo, debe explicar al rector qué dice la norma sobre estos ajustes repetidos."
+  },
+  {
+   "id": "C817",
+   "titulo": "¿Qué significa «básico»?",
+   "texto": "En la reunión del área de Tecnología e Informática, un docente afirma que el desempeño básico es sacar la nota mínima aprobatoria que el Ministerio fija para todos los colegios del país. Otra docente responde que básico es cumplir lo que diga el PEI del colegio, sin importar los referentes nacionales. La jefa de área pide revisar el decreto antes de ajustar los criterios de la escala."
+  },
+  {
+   "id": "C818",
+   "titulo": "La docente que llegó en el tercer período",
+   "texto": "Una docente de Tecnología nombrada por concurso se posesiona en agosto, durante el tercer período académico. Pregunta en coordinación por el sistema institucional de evaluación para saber cómo calificar a sus grupos. El coordinador le responde que el SIEE se socializa solo en la jornada pedagógica de enero y que, mientras tanto, evalúe como le parezca."
+  },
+  {
+   "id": "C819",
+   "titulo": "Lo sabe hacer, pero no lo sabe escribir",
+   "texto": "En octavo grado, la unidad de electricidad termina con el montaje de un circuito en serie con interruptor. La docente de Tecnología planea evaluar solo con una prueba escrita en la que los estudiantes describan los pasos del montaje. Durante las clases, Camilo armó varios circuitos sin errores y ayudó a sus compañeros, pero escribe con dificultad y en la prueba de práctica dejó los pasos incompletos."
+  },
+  {
+   "id": "C820",
+   "titulo": "Lo que apareció en el comité",
+   "texto": "El Comité Escolar de Convivencia atiende una situación tipo II: Kevin, de séptimo, agredió varias veces a un compañero en el descanso. En la reunión con las familias se conoce que Kevin pasa días solo en su casa sin alimentación, porque su acudiente trabaja fuera de Yopal. La docente de Tecnología, directora de grupo, asiste a la sesión."
+  },
+  {
+   "id": "C821",
+   "titulo": "Después de la Policía de Infancia",
+   "texto": "En un colegio de Yopal, un estudiante de noveno lesionó con un arma blanca a un compañero. El presidente del Comité Escolar de Convivencia informó de inmediato a la Policía de Infancia y Adolescencia, que asumió el conocimiento del caso. En la siguiente reunión de profesores, el rector dice que, como la Policía ya tiene el caso, el comité lo da por cerrado."
+  },
+  {
+   "id": "C822",
+   "titulo": "Volver a concursar",
+   "texto": "Un docente de Tecnología regido por el Decreto 1278 de 2002, inscrito en el grado 2, fue excluido del Escalafón Docente y retirado del servicio por obtener calificación no satisfactoria en la evaluación de desempeño. En el grupo de estudio para el concurso pregunta si puede presentarse en la siguiente convocatoria y en qué condiciones volvería a la carrera."
+  },
+  {
+   "id": "C823",
+   "titulo": "Una discusión en la sala de profesores",
+   "texto": "Dos docentes discuten a gritos en la sala de profesores por el uso del aula de informática, y uno insulta al otro. Una colega propone llevar el caso al Comité Escolar de Convivencia para aplicar el protocolo de situaciones tipo II. La docente de Tecnología lee el parágrafo del artículo 41 del Decreto 1965 de 2013: «La aplicación de los protocolos tendrá lugar frente a las situaciones que se presenten de estudiantes hacia otros miembros de la comunidad educativa, o de otros miembros de la comunidad educativa hacia estudiantes»."
+  },
+  {
+   "id": "C824",
+   "titulo": "Computador sí, internet no",
+   "texto": "Para planear tareas en casa, la docente de Tecnología encuestó a los 200 estudiantes de la jornada de la tarde. El 60 % respondió que tiene computador en casa. De los estudiantes que tienen computador, el 25 % dijo que no tiene conexión a internet en el hogar."
+  },
+  {
+   "id": "C825",
+   "titulo": "El kit de regalo",
+   "texto": "La docente de Tecnología hace parte del comité que recomendará al rector qué kits de robótica comprar con recursos del colegio. Un vendedor le ofrece un kit gratis para su uso personal si recomienda su marca. Los kits de esa marca son conocidos, pero el comité aún no ha comparado precios, garantías ni ajuste a los planes del área."
+  },
+  {
+   "id": "C826",
+   "titulo": "La meta de las páginas web",
+   "texto": "Al inicio del tercer período, la docente de Tecnología fijó con noveno una meta: que todos publiquen una página web funcional sobre un emprendimiento de su barrio. A mitad del período, el seguimiento muestra que el 40 % del grupo no ha empezado, porque la conexión de la sala de informática falló durante tres semanas. Los estudiantes atrasados le preguntan qué va a pasar con la meta."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F73",
+   "familia": "DIS-CONC",
+   "titulo": "Saber y conocimiento tecnológico (Orientaciones Curriculares, 2.1.1)",
+   "lectura": "Las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022) definen la tecnología como un cuerpo de conocimientos, de naturaleza fáctica y lógica, que a través del diseño, la planeación y la elaboración de sistemas materializa la actividad cognitiva de una persona o de una comunidad para establecer soluciones que mejoran la calidad de vida. Sus productos no se limitan a componentes físicos o lógicos: detrás de cada producto hay un saber de orden práctico (cómo y con qué hacer, qué hace y para qué sirve), un conocimiento declarativo (qué es, qué hace y por qué lo hace, cómo lograrlo) y un conocimiento valorativo (para qué lo hacemos y qué impactos conlleva hacerlo). El documento agrega que ese saber y ese conocimiento tecnológico son productos tecnológicos en sí mismos, porque generan algo que no estaba presente en el mundo. Finalmente, el conocimiento tecnológico habilita para adoptar una tecnología sobre otra, adaptar productos a tareas para las que no fueron pensados, generar nueva tecnología y evaluar y administrar sus usos e impactos.",
+   "puntos": [
+    "Tecnología: cuerpo de conocimientos que materializa la actividad cognitiva en soluciones que mejoran la calidad de vida.",
+    "Saber práctico: cómo y con qué hacer, qué hace y para qué sirve.",
+    "Conocimiento declarativo: qué es, qué hace y por qué lo hace; valorativo: para qué lo hacemos y qué impactos conlleva.",
+    "El saber y el conocimiento tecnológico son productos tecnológicos en sí: generan algo que no estaba en el mundo."
+   ],
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La tecnología representa un cuerpo de conocimientos, de naturaleza fáctica y lógica, que a través del diseño, planeación y elaboración de sistemas materializa la actividad cognitiva de la persona o de una comunidad en procura de establecer soluciones que mejoran la calidad de vida",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1. ¿Qué es tecnología?"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "un tipo de saber de orden tanto práctico (cómo y con qué hacer, qué hace y para qué sirve), como un conocimiento de naturaleza declarativa (qué es, qué hace y por qué lo hace, cómo lograrlo) y valorativo (para qué lo hacemos y qué impactos conlleva hacerlo)",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, productos de la tecnología"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Es importante, señalar que este saber y conocimiento tecnológico son productos tecnológicos en sí, pues generan algo que no estaba presente en el mundo.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, productos de la tecnología"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "El conocimiento tecnológico nos habilita para adoptar una tecnología sobre otra, adaptar productos tecnológicos a tareas para las que nos estaban pensados, generar nueva tecnología, evaluar y administrar sus usos e impactos con criterios claros sobre sus límites, usos y beneficios",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, conocimiento tecnológico"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q938",
+   "caso": "C809",
+   "familia": "DIS-CONC",
+   "dificultad": 2,
+   "competencia": "Productos tangibles e intangibles de la tecnología",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), la docente debe explicar que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "solo la aplicación es tecnología, porque es un artefacto digital, y la cooperativa es un hecho social.",
+     "j": "Es incorrecta. Acierta con la aplicación, pero deja por fuera a la cooperativa. El documento nombra expresamente a las organizaciones como artefactos intangibles; una cooperativa organiza personas y procesos para resolver una necesidad de los productores."
+    },
+    {
+     "l": "B",
+     "t": "ninguna de las dos es tecnología, porque la tecnología se limita a los artefactos tangibles.",
+     "j": "Es incorrecta. Es la idea del estudiante y una concepción común pero restringida. Las Orientaciones dicen que la tecnología incluye artefactos tangibles, como una jarra, y también intangibles, como los programas de computador o las organizaciones."
+    },
+    {
+     "l": "C",
+     "t": "la aplicación y la cooperativa son tecnología, porque esta incluye artefactos intangibles y organizaciones.",
+     "j": "Es correcta. Las Orientaciones dicen que la tecnología incluye tanto artefactos tangibles como artefactos digitales e intangibles, y ponen como ejemplo los programas de computador y las organizaciones. La aplicación y la cooperativa entran en esa definición."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares (MEN, 2022) amplían la idea de tecnología más allá de los objetos que se tocan. La tecnología incluye artefactos analógicos tangibles, como una jarra o una nave espacial, y artefactos digitales e intangibles, como los programas de computador o las organizaciones. Además, involucra a las personas, la infraestructura y los procesos para diseñar, operar, reparar y optimizar esos artefactos. Por eso tanto la aplicación de registro como la cooperativa lechera son tecnología. La CNSC suele poner en boca de un estudiante la concepción restringida, «tecnología = aparatos», para ver si el docente la corrige con el referente oficial.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1. ¿Qué es tecnología?",
+   "consejo": "Tecnología no es solo lo que se toca: programas y organizaciones también son artefactos.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La tecnología incluye, tanto los artefactos analógicos tangibles como una jarra o una nave espacial, como artefactos digitales e intangibles como los programas de computador o las organizaciones.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "También involucra a las personas, la infraestructura y los procesos requeridos para diseñar, manufacturar, operar, reparar y optimizar estos.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q939",
+   "caso": "C810",
+   "familia": "DIS-CTS",
+   "dificultad": 2,
+   "competencia": "Capacidades que habilita el conocimiento tecnológico",
+   "enunciado": "De acuerdo con las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), la solución del equipo muestra principalmente la capacidad de",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "adaptar un producto tecnológico a una tarea para la que no estaba pensado.",
+     "j": "Es correcta. Las Orientaciones dicen que el conocimiento tecnológico habilita para adaptar productos tecnológicos a tareas para las que no estaban pensados. Un celular fabricado para comunicarse pasa a funcionar como cámara de vigilancia del gallinero."
+    },
+    {
+     "l": "B",
+     "t": "adoptar una tecnología sobre otra después de comparar sus ventajas.",
+     "j": "Es incorrecta. Adoptar una tecnología sobre otra es otra capacidad que nombra el mismo texto, pero implica elegir entre opciones comparadas. En el caso no se comparan alternativas: el equipo reutiliza un aparato existente para una función nueva."
+    },
+    {
+     "l": "C",
+     "t": "generar una tecnología nueva que antes no existía en ningún lugar del mundo.",
+     "j": "Es incorrecta. Generar nueva tecnología también es una capacidad del conocimiento tecnológico, pero el equipo no creó un artefacto ni una aplicación nuevos. Usó un celular y una aplicación que ya existían y los puso al servicio de otra tarea."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las Orientaciones Curriculares dicen que el conocimiento tecnológico habilita para varias acciones: adoptar una tecnología sobre otra, adaptar productos tecnológicos a tareas para las que no estaban pensados, generar nueva tecnología y evaluar y administrar sus usos e impactos. El equipo de noveno toma un celular viejo, pensado para comunicarse, y lo convierte en cámara de vigilancia con alertas: eso es adaptar. Los distractores son capacidades reales del mismo listado, por eso hay que fijarse en la acción concreta del caso. En la CNSC, cuando las opciones vienen de una misma lista oficial, gana la que describe exactamente lo que hicieron los protagonistas.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1 (conocimiento tecnológico)",
+   "consejo": "Usar un producto para algo distinto de su función original = adaptar.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "El conocimiento tecnológico nos habilita para adoptar una tecnología sobre otra, adaptar productos tecnológicos a tareas para las que nos estaban pensados, generar nueva tecnología, evaluar y administrar sus usos e impactos con criterios claros sobre sus límites, usos y beneficios",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, conocimiento tecnológico"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q940",
+   "caso": "C811",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Proyectos de aula y Objetivos de Desarrollo Sostenible",
+   "enunciado": "La propuesta más coherente con la prospectiva de las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022) es la del",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reto de robots, porque prepara a los estudiantes para los cambios que trae la cuarta revolución industrial.",
+     "j": "Es incorrecta. Es el distractor más atractivo: las Orientaciones sí mencionan la cuarta revolución industrial. Pero reproducir paso a paso un reto importado no responde a un problema del territorio ni implica invención; sería mejor si los robots resolvieran una necesidad local."
+    },
+    {
+     "l": "B",
+     "t": "filtro de agua, porque estimula la invención de productos que resuelven un ODS cercano a la región.",
+     "j": "Es correcta. Las Orientaciones esperan un estímulo para la innovación e invención de productos tecnológicos que resuelvan los ODS más cercanos a la realidad del territorio, y señalan la urgencia de reducir las desigualdades entre lo rural y lo urbano."
+    },
+    {
+     "l": "C",
+     "t": "taller de impresión 3D, porque acerca a los estudiantes a una tecnología de fabricación digital.",
+     "j": "Es incorrecta. Conocer la impresora puede ser una actividad útil de apropiación, pero imprimir figuras descargadas no implica innovar ni inventar, ni responde a un ODS de la región. La impresora sería pertinente como herramienta dentro de un proyecto con propósito."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las Orientaciones Curriculares (MEN, 2022) vinculan el área con los Objetivos de Desarrollo Sostenible: esperan que los estudiantes reciban un estímulo para la innovación e invención de productos tecnológicos que resuelvan los ODS más cercanos a la realidad del territorio, en un país que requiere con apremio reducir las desigualdades entre los centros rurales y urbanos. El filtro de agua cumple las dos condiciones: inventa una solución y atiende una necesidad de las veredas. Es nivel 3 porque el reto de robots también usa un argumento del documento, la cuarta revolución industrial. En la CNSC, entre dos opciones «modernas», gana la que resuelve un problema real del contexto de los estudiantes.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 1.3. Prospectiva a 2030",
+   "consejo": "Proyecto pertinente = invención que resuelve un ODS cercano al territorio.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La actualización aquí realizada vislumbra para las niñas, niños y adolescentes que cursan la educación básica y media un estímulo para la innovación e invención de productos tecnológicos que resuelven algunos de los ODS más cercanos con la realidad de nuestro territorio nacional",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 1.3. Prospectiva a 2030"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "requiere con apremio la reducción de desigualdades sociales entre los centros rurales y urbanos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 1.3. Prospectiva a 2030"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q941",
+   "caso": "C812",
+   "familia": "DIS-ALGO",
+   "dificultad": 2,
+   "competencia": "Qué es desarrollar pensamiento computacional",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), desarrolla el pensamiento computacional la clase",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "del primer docente, porque los estudiantes terminan con un programa que funciona en un lenguaje real.",
+     "j": "Es incorrecta. Tener un programa funcionando no basta: los estudiantes copiaron una solución ajena, sin formular el problema ni diseñar el algoritmo. Sería una buena actividad para conocer la interfaz de Scratch, pero no desarrolla las formas de pensar que pide el documento."
+    },
+    {
+     "l": "B",
+     "t": "de los dos docentes por igual, porque ambos usan un entorno de programación por bloques.",
+     "j": "Es incorrecta. El pensamiento computacional no depende de la herramienta, sino de los procesos de pensamiento que se ponen en juego. Usar el mismo software no hace equivalentes una clase de copiado y una de formulación, diseño y prueba de soluciones."
+    },
+    {
+     "l": "C",
+     "t": "de la segunda docente, porque el equipo formula el problema y lo resuelve con un algoritmo propio.",
+     "j": "Es correcta. Las Orientaciones asocian el pensamiento computacional con la formulación de problemas y sus soluciones mediante pensamiento lógico, sistémico y algorítmico que se materializa en instrucciones y programas. La segunda clase recorre todo ese proceso."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares dicen que la informática escolar favorece el desarrollo del pensamiento computacional, necesario para las prácticas tecnológicas asociadas con la formulación de problemas y sus soluciones, mediante procesos de pensamiento lógico, sistémico y algorítmico que se materializan en secuencias de instrucciones y programas informáticos. La clave está en el proceso completo: formular el problema, diseñar la solución y llevarla a un programa. Copiar un código ajeno produce un programa, pero no desarrolla ese pensamiento. En la CNSC, cuando dos actividades usan la misma herramienta, la diferencia está en quién piensa la solución: el estudiante o el docente.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1, la informática en el contexto escolar",
+   "consejo": "Pensamiento computacional = formular el problema y diseñar la solución, no copiar código.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Favorece el desarrollo del Pensamiento computacional necesario para la realización de las prácticas tecnológicas asociadas con la formulación de problemas y sus soluciones, mediante la generación de procesos de pensamiento lógico, sistémico y algorítmico que se materializan en secuencias de instrucciones y programas informáticos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1, estudio de la informática en el contexto escolar"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q942",
+   "caso": "C813",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Motivación y pertinencia local en la enseñanza de la tecnología",
+   "enunciado": "De acuerdo con la Guía 30 del MEN (2008), el cambio más adecuado es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "partir del uso de la energía en la región, porque muestra su pertinencia local y su relación con necesidades básicas.",
+     "j": "Es correcta. La Guía 30 sugiere trabajar la motivación estimulando la curiosidad científica y tecnológica para mostrar la pertinencia de la tecnología en la realidad local y su contribución a satisfacer necesidades básicas, como cocinar, bombear agua o refrigerar."
+    },
+    {
+     "l": "B",
+     "t": "aumentar el porcentaje de la nota de las tareas, porque un mayor peso en la calificación obliga a participar.",
+     "j": "Es incorrecta. Puede aumentar la entrega de tareas, pero no el interés por la tecnología. La Guía 30 propone motivar desde la curiosidad y la pertinencia local; usar la nota como presión confunde cumplimiento con motivación."
+    },
+    {
+     "l": "C",
+     "t": "proyectar videos de centrales avanzadas, porque el asombro ante lo nuevo estimula la curiosidad tecnológica.",
+     "j": "Es incorrecta. Es el distractor cercano: sí estimula la curiosidad, pero deja por fuera la otra mitad de la sugerencia, la pertinencia en la realidad local y las necesidades básicas. Sería útil como complemento después de partir del contexto de los estudiantes."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La Guía 30 (MEN, 2008) plantea que mantener e incrementar el interés de los estudiantes exige flexibilidad y creatividad en la enseñanza, y sugiere trabajar la motivación con dos elementos juntos: el estímulo de la curiosidad científica y tecnológica y la demostración de su pertinencia en la realidad local y su contribución a la satisfacción de necesidades básicas. Partir de cómo se usa la energía en las fincas y casas de la región reúne ambos. Los videos de centrales avanzadas cumplen solo la curiosidad; la nota no cumple ninguno. En la CNSC, la opción correcta suele conectar el contenido con el contexto cercano del estudiante.",
+   "fuente": "Guía 30 MEN (2008), 2. La alfabetización en tecnología",
+   "consejo": "Motivar = curiosidad + pertinencia en la realidad local y las necesidades básicas.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Se sugiere trabajar la motivación a través del estímulo de la curiosidad científica y tecnológica, para mostrar su pertinencia en la realidad local y su contribución a la satisfacción de necesidades básicas.",
+     "ubicacion": "Guía 30 MEN (2008), La alfabetización en tecnología"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Por ello es indispensable generar flexibilidad y creatividad en su enseñanza, a lo largo de todos los niveles educativos.",
+     "ubicacion": "Guía 30 MEN (2008), La alfabetización en tecnología"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q943",
+   "caso": "C814",
+   "familia": "DIS-INNOV",
+   "dificultad": 2,
+   "competencia": "Diferencia entre técnica y tecnología",
+   "enunciado": "Según la Guía 30 del MEN (2008), los dos testimonios ilustran respectivamente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la tecnología, por fabricar un artefacto útil, y la ciencia, por analizar los materiales y las fuerzas.",
+     "j": "Es incorrecta. Fabricar un artefacto útil no convierte un saber empírico en tecnología, y la estudiante no busca solo entender el mundo natural: usa su explicación para rediseñar la silla. Según la Guía 30, eso es tecnología, más vinculada con la ciencia."
+    },
+    {
+     "l": "B",
+     "t": "la técnica, por un saber-hacer empírico, y la tecnología, por un saber cómo hacer y por qué.",
+     "j": "Es correcta. La Guía 30 rescata la idea de la técnica como el saber-hacer que surge en forma empírica o artesanal, como el del talabartero, y dice que la tecnología responde al saber cómo hacer y por qué, como el análisis de la estudiante."
+    },
+    {
+     "l": "C",
+     "t": "la técnica en los dos casos, porque ambos fabrican sillas con materiales y herramientas.",
+     "j": "Es incorrecta. Ignora la diferencia que hace la Guía 30. El talabartero sabe hacer por experiencia; la estudiante además sabe por qué una silla lastima y usa ese conocimiento para diseñar. Ese «por qué» es lo que la Guía asocia con la tecnología."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 30 distingue técnica y tecnología por el tipo de saber. La técnica, heredera de la «techne» antigua, es el saber-hacer que surge en forma empírica o artesanal: el talabartero aprendió a hacer sillas por práctica, ensayo y error. La tecnología involucra el conocimiento, o «logos»: responde al saber cómo hacer y por qué, y por eso está más vinculada con la ciencia. La estudiante explica por qué algunas sillas lastiman y rediseña con base en esa explicación. En la CNSC, la palabra clave para reconocer la tecnología es el «por qué»; el producto fabricado no basta para distinguirlas.",
+   "fuente": "Guía 30 MEN (2008), 1. La tecnología: conceptos básicos (tecnología y técnica)",
+   "consejo": "Técnica = saber-hacer empírico; tecnología = saber cómo hacer y por qué.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "De este origen se rescata la idea de la técnica como el saber-hacer, que surge en forma empírica o artesanal.",
+     "ubicacion": "Guía 30 MEN (2008), Tecnología y técnica"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "La tecnología, en cambio, involucra el conocimiento, o “logos”, es decir, responde al saber cómo hacer y por qué, y, debido a ello, está más vinculada con la ciencia.",
+     "ubicacion": "Guía 30 MEN (2008), Tecnología y técnica"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K145",
+   "ficha": "F73",
+   "familia": "DIS-CONC",
+   "dificultad": 2,
+   "competencia": "Tipos de saber detrás de un producto tecnológico",
+   "enunciado": "Una docente pide a sus estudiantes que, frente a un dron fumigador, respondan para qué lo usamos en los cultivos y qué impactos conlleva usarlo. Según las Orientaciones Curriculares (MEN, 2022), esas preguntas trabajan el conocimiento de naturaleza",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "declarativa, porque se pregunta qué es el dron y por qué funciona como funciona.",
+     "j": "Es incorrecta. El conocimiento declarativo responde qué es, qué hace y por qué lo hace, cómo lograrlo. Las preguntas de la docente no piden explicar el funcionamiento del dron, sino su finalidad y sus consecuencias, que el documento ubica en otro tipo de conocimiento."
+    },
+    {
+     "l": "B",
+     "t": "valorativa, porque se pregunta para qué se hace algo y qué impactos conlleva hacerlo.",
+     "j": "Es correcta. Las Orientaciones dicen que el conocimiento valorativo responde para qué lo hacemos y qué impactos conlleva hacerlo. Preguntar para qué se usa el dron en los cultivos y qué impactos tiene es exactamente esa dimensión."
+    },
+    {
+     "l": "C",
+     "t": "práctica, porque se pregunta cómo y con qué se opera el dron durante la fumigación.",
+     "j": "Es incorrecta. El saber práctico responde cómo y con qué hacer, qué hace y para qué sirve. Aunque incluye «para qué sirve», no incluye los impactos; además, la docente no pregunta cómo se opera el dron, sino qué consecuencias trae su uso."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las Orientaciones Curriculares dicen que detrás de cada producto tecnológico hay tres tipos de saber. El práctico responde cómo y con qué hacer, qué hace y para qué sirve. El declarativo responde qué es, qué hace y por qué lo hace, cómo lograrlo. El valorativo responde para qué lo hacemos y qué impactos conlleva hacerlo. Las preguntas sobre el dron fumigador combinan la finalidad y los impactos de su uso: por eso son valorativas. La trampa está en que «para qué sirve» también aparece en el saber práctico; la palabra que decide es «impactos». En la CNSC, busque siempre el elemento que solo una de las opciones puede explicar.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, productos de la tecnología",
+   "consejo": "Valorativo = para qué lo hacemos y qué impactos conlleva.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "un tipo de saber de orden tanto práctico (cómo y con qué hacer, qué hace y para qué sirve), como un conocimiento de naturaleza declarativa (qué es, qué hace y por qué lo hace, cómo lograrlo) y valorativo (para qué lo hacemos y qué impactos conlleva hacerlo)",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, productos de la tecnología"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K146",
+   "ficha": "F73",
+   "familia": "DIS-CONC",
+   "dificultad": 1,
+   "competencia": "El conocimiento tecnológico como producto",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), el saber y el conocimiento tecnológico",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "son productos tecnológicos en sí, porque generan algo que no estaba presente en el mundo.",
+     "j": "Es correcta. El documento señala expresamente que el saber y el conocimiento tecnológico son productos tecnológicos en sí, pues generan algo que no estaba presente en el mundo, igual que los artefactos, procesos, sistemas y servicios."
+    },
+    {
+     "l": "B",
+     "t": "son insumos previos a la tecnología, porque solo los artefactos y los sistemas son productos.",
+     "j": "Es incorrecta. Reduce los productos de la tecnología a lo material. Las Orientaciones incluyen entre los productos de la tecnología el conocimiento tecnológico nuevo y afirman que el saber y el conocimiento tecnológico son productos tecnológicos en sí."
+    },
+    {
+     "l": "C",
+     "t": "son aplicaciones de la ciencia, porque todo conocimiento tecnológico depende de ella.",
+     "j": "Es incorrecta. Las Orientaciones reconocen una relación potente entre el conocimiento tecnológico y los avances tecnocientíficos, pero aclaran que no es necesariamente dependiente de ellos. Además, la opción no responde a lo que el documento dice que son."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las Orientaciones Curriculares (MEN, 2022) explican que los productos tecnológicos no se limitan a componentes físicos o lógicos: detrás de cada uno hay un saber práctico, declarativo y valorativo. Luego señalan que ese saber y ese conocimiento tecnológico son productos tecnológicos en sí, pues generan algo que no estaba presente en el mundo. Por eso, cuando un estudiante comprende y explica cómo funciona un sistema, también está produciendo tecnología. Los distractores reproducen dos ideas frecuentes: que solo lo material es producto y que la tecnología es simple ciencia aplicada. En la CNSC, desconfíe de las opciones que reducen la tecnología a aparatos o la subordinan a la ciencia.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, productos de la tecnología",
+   "consejo": "El saber y el conocimiento tecnológico también son productos tecnológicos.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Es importante, señalar que este saber y conocimiento tecnológico son productos tecnológicos en sí, pues generan algo que no estaba presente en el mundo.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1, productos de la tecnología"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q944",
+   "caso": "C815",
+   "familia": "PED-INCL",
+   "dificultad": 2,
+   "competencia": "Estrategias para las familias durante los recesos escolares",
+   "enunciado": "Según el Decreto 1421 de 2017 (art. 2.3.3.5.2.3.6 del Decreto 1075 de 2015), lo que corresponde es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "suspender los apoyos del PIAR durante el receso, porque sus ajustes rigen solo en las semanas de clase.",
+     "j": "Es incorrecta. Supone que el PIAR se detiene con el calendario escolar. El decreto dice lo contrario: el PIAR definirá estrategias de trabajo para las familias durante los recesos escolares, justamente para que los avances del estudiante no se pierdan."
+    },
+    {
+     "l": "B",
+     "t": "encargar al docente de apoyo de visitar a Julián en su casa durante todo el receso escolar.",
+     "j": "Es incorrecta. Traslada al docente de apoyo una tarea que la norma no le asigna. El decreto pone el trabajo durante los recesos en cabeza de las familias, con estrategias definidas en el PIAR, en el marco del principio de corresponsabilidad."
+    },
+    {
+     "l": "C",
+     "t": "incluir en el PIAR estrategias de trabajo para la familia en el receso, en el marco de la corresponsabilidad.",
+     "j": "Es correcta. El artículo dice que el PIAR definirá estrategias de trabajo para las familias durante los recesos escolares, en el marco del principio de corresponsabilidad. La madre de Julián recibe así orientaciones concretas para acompañarlo en casa."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El Decreto 1421 de 2017, en el artículo sobre el acta de acuerdo, añade una regla poco conocida: el PIAR definirá estrategias de trabajo para las familias durante los recesos escolares, en el marco del principio de corresponsabilidad, y para facilitar las transiciones entre grados y niveles. La preocupación de la madre de Julián se resuelve con esas estrategias, construidas por el colegio y asumidas por la familia. Un distractor detiene los apoyos en vacaciones; el otro traslada la tarea al docente de apoyo. En la CNSC, la educación inclusiva se entiende como corresponsabilidad: el colegio orienta y la familia acompaña, también fuera del calendario escolar.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.6 (Decreto 1421 de 2017)",
+   "consejo": "Receso escolar: el PIAR define estrategias de trabajo para la familia (corresponsabilidad).",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "El PIAR definirá estrategias de trabajo para las familias durante los recesos escolares, en el marco del principio de corresponsabilidad, y para facilitar las transiciones entre grados y niveles.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.6, inciso 2 (Decreto 1421 de 2017)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q945",
+   "caso": "C816",
+   "familia": "PED-INCL",
+   "dificultad": 3,
+   "competencia": "Ajustes de los PIAR en el plan de mejoramiento institucional",
+   "enunciado": "Según el Decreto 1421 de 2017 (art. 2.3.3.5.2.3.9 del Decreto 1075 de 2015), lo que corresponde es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el rector articule esos ajustes en el plan de mejoramiento institucional y los generalice como diseños universales.",
+     "j": "Es correcta. El artículo ordena al directivo articular en los planes de mejoramiento institucional los ajustes razonables incluidos en los PIAR, para garantizar su gestión efectiva y generalizar los ajustes que puedan hacerse como diseños universales para todos los estudiantes."
+    },
+    {
+     "l": "B",
+     "t": "cada docente mantenga esos ajustes solo en los PIAR, porque los ajustes razonables son siempre individuales.",
+     "j": "Es incorrecta. Es una verdad a medias: el ajuste razonable nace de las necesidades de cada estudiante y se registra en su PIAR. Pero el decreto pide además llevarlo al plan de mejoramiento institucional y, cuando sea posible, generalizarlo como diseño universal."
+    },
+    {
+     "l": "C",
+     "t": "el rector retire esos ajustes de los PIAR, porque al ser comunes ya no se consideran ajustes razonables.",
+     "j": "Es incorrecta. Generalizar un ajuste como diseño universal no autoriza a quitarlo de los PIAR. El artículo dice que el directivo articula en el plan de mejoramiento los ajustes incluidos en los PIAR, no que los elimine de ellos."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El Decreto 1421 de 2017 conecta lo individual con lo institucional. El directivo del establecimiento debe articular en los planes de mejoramiento institucional los ajustes razonables incluidos en los PIAR, con dos propósitos: garantizar su gestión efectiva y generalizar los ajustes que se puedan realizar como diseños universales para todos los estudiantes. Que siete PIAR repitan el mismo ajuste es una señal para hacerlo: guías accesibles y videos subtitulados benefician a todo el grupo. Es nivel 3 porque un distractor parte de una idea verdadera, el carácter individual del ajuste. En la CNSC, lo que se repite en muchos PIAR pasa al plan de mejoramiento y al diseño universal.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.9 (Decreto 1421 de 2017)",
+   "consejo": "Ajustes de los PIAR → plan de mejoramiento institucional → diseños universales.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "El directivo del establecimiento educativo deberá articular en los planes de mejoramiento institucional aquellos ajustes razonables que requieran los estudiantes con discapacidad y que han sido incluidos en los PIAR, con el propósito de garantizar la gestión efectiva de los mismos y generalizar los ajustes que se podrán realizar a manera de diseños universales para todos los estudiantes",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.9 (Decreto 1421 de 2017)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q946",
+   "caso": "C817",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 2,
+   "competencia": "Definición de desempeño básico",
+   "enunciado": "Según el Decreto 1290 de 2009 (art. 2.3.3.3.3.5 del Decreto 1075 de 2015), el desempeño básico se entiende como",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "obtener la nota mínima aprobatoria que el Ministerio fija para todos los colegios del país.",
+     "j": "Es incorrecta. Es la postura del primer docente. El decreto dice que cada establecimiento define y adopta su escala de valoración; el Ministerio no fija una nota mínima nacional. La escala nacional solo sirve de equivalencia para la movilidad de los estudiantes."
+    },
+    {
+     "l": "B",
+     "t": "la superación de los desempeños necesarios en las áreas, con referentes nacionales y el PEI.",
+     "j": "Es correcta. El decreto define el desempeño básico como la superación de los desempeños necesarios en las áreas obligatorias y fundamentales, con referentes en los estándares básicos, las orientaciones del Ministerio y lo establecido en el proyecto educativo institucional."
+    },
+    {
+     "l": "C",
+     "t": "cumplir únicamente lo que defina el PEI, sin tener en cuenta los referentes nacionales del área.",
+     "j": "Es incorrecta. Es la postura de la segunda docente y acierta solo en parte. El PEI es uno de los referentes, pero el decreto también exige tener en cuenta los estándares básicos y las orientaciones y lineamientos expedidos por el Ministerio."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El Decreto 1290 de 2009 deja a cada establecimiento definir y adoptar su escala de valoración, con su equivalencia en la escala nacional: superior, alto, básico y bajo. Además define qué significa básico: la superación de los desempeños necesarios en relación con las áreas obligatorias y fundamentales, con referentes en los estándares básicos, las orientaciones y lineamientos del Ministerio y lo establecido en el PEI. El desempeño bajo es la no superación de esos desempeños. Los distractores toman solo una parte: una nota nacional que no existe o el PEI aislado. En la CNSC, la definición de básico combina referentes nacionales e institucionales; no es una cifra.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.5 (Decreto 1290 de 2009, art. 5)",
+   "consejo": "Básico = superar los desempeños necesarios con referentes nacionales (estándares, orientaciones) y el PEI.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "La denominación desempeño básico se entiende como la superación de los desempeños necesarios en relación con las áreas obligatorias y fundamentales, teniendo como referentes los estándares básicos, las orientaciones y lineamientos expedidos por el Ministerio de Educación Nacional y lo establecido en el proyecto educativo institucional.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.5 (Decreto 1290 de 2009, art. 5)"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Cada establecimiento educativo definirá y adoptará su escala de valoración de los desempeños de los estudiantes en su sistema de evaluación.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.5 (Decreto 1290 de 2009, art. 5)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q947",
+   "caso": "C818",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 2,
+   "competencia": "Información del SIEE a quienes ingresan durante el año",
+   "enunciado": "Según el Decreto 1290 de 2009 (art. 2.3.3.3.3.8 del Decreto 1075 de 2015), lo que corresponde es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la docente espere la jornada de enero, porque el SIEE se socializa una sola vez al inicio del año escolar.",
+     "j": "Es incorrecta. Es la respuesta del coordinador. El procedimiento del decreto no se agota en la socialización inicial: incluye informar sobre el sistema de evaluación a los docentes que ingresen durante cada período escolar, como esta docente en agosto."
+    },
+    {
+     "l": "B",
+     "t": "la docente evalúe con sus propios criterios mientras conoce el SIEE, porque llegó a mitad del año escolar.",
+     "j": "Es incorrecta. Evaluar con criterios propios rompería la coherencia del sistema institucional que comparten todos los docentes. La norma resuelve el problema de otra forma: el establecimiento debe informar el SIEE a quienes ingresan durante el período."
+    },
+    {
+     "l": "C",
+     "t": "el establecimiento le informe sobre el SIEE, porque debe hacerlo con los docentes que ingresen en cada período.",
+     "j": "Es correcta. Entre los pasos mínimos del SIEE, el decreto incluye informar sobre el sistema de evaluación a los nuevos estudiantes, padres de familia y docentes que ingresen durante cada período escolar. La docente tiene derecho a conocerlo desde su llegada."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El Decreto 1290 de 2009 fija un procedimiento mínimo para el sistema institucional de evaluación: definirlo, socializarlo, aprobarlo en el consejo directivo, incorporarlo al PEI, divulgarlo, divulgar los mecanismos de reclamación e informar sobre él a los nuevos estudiantes, padres de familia y docentes que ingresen durante cada período escolar. Ese último paso responde al caso: la docente que llega en agosto debe recibir la información del SIEE en ese momento, no en enero. Evaluar con criterios propios tampoco es solución, porque el SIEE es común a todos. En la CNSC, la divulgación del SIEE es permanente y alcanza a quien llega a mitad de año.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.8 (Decreto 1290 de 2009, art. 8)",
+   "consejo": "SIEE: se informa también a estudiantes, familias y docentes que ingresan durante cada período.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Informar sobre el sistema de evaluación a los nuevos estudiantes, padres de familia y docentes que ingresen durante cada período escolar.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.8, num. 7 (Decreto 1290 de 2009, art. 8)"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "Divulgar el sistema institucional de evaluación de los estudiantes a la comunidad educativa.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.8, num. 5 (Decreto 1290 de 2009, art. 8)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q948",
+   "caso": "C819",
+   "familia": "PED-EVAL",
+   "dificultad": 3,
+   "competencia": "Evaluar las prácticas tecnológicas",
+   "enunciado": "De acuerdo con las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), para evaluar este aprendizaje la docente debería",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "observar de manera objetiva la secuencia de acciones que cada estudiante realiza al montar el circuito.",
+     "j": "Es correcta. Las Orientaciones dicen que los conceptos procedimentales a veces no pueden enunciarse de forma declarativa y que su evaluación implica la observación objetiva de la secuencia de acciones sistemáticas y organizadas que el estudiante realiza para alcanzar un fin."
+    },
+    {
+     "l": "B",
+     "t": "mantener la prueba escrita y dar a Camilo más tiempo para que describa mejor los pasos del montaje.",
+     "j": "Es incorrecta. Dar más tiempo puede ser un ajuste útil en otras situaciones, pero no corrige el problema de fondo: una prueba escrita mide la capacidad de describir, no la de proceder. El documento pide privilegiar prácticas en que el estudiante demuestra cómo proceder."
+    },
+    {
+     "l": "C",
+     "t": "valorar únicamente si el circuito final enciende, sin detenerse en el procedimiento que siguió cada uno.",
+     "j": "Es incorrecta. Es el distractor cercano: evalúa con la práctica, pero solo mira el resultado. Las Orientaciones piden observar la secuencia de acciones sistemáticas y organizadas, desde el diseño y el proceso hasta la funcionalidad, no solo si el producto funciona."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las Orientaciones Curriculares reconocen una dificultad: los conceptos procedimentales en ocasiones no pueden enunciarse en conceptos declarativos, sino solo expresarse mediante acciones directas sobre el mundo. Por eso piden privilegiar la evaluación a través de prácticas en que el estudiante demuestra cómo proceder, y precisan que esa evaluación implica la observación objetiva de la secuencia de acciones sistemáticas y organizadas que realiza para alcanzar un fin. El caso de Camilo muestra el riesgo de la prueba escrita. Es nivel 3 porque la opción del circuito que enciende también es práctica, pero ignora el proceso. En la CNSC, evaluar un saber hacer exige observar el hacer, no solo su resultado.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1. Evaluación a través del dominio de principios y prácticas",
+   "consejo": "Saber procedimental: se evalúa observando la secuencia de acciones, no describiéndola por escrito.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Las prácticas encarnan una dificultad, ya que estos conceptos procedimentales en ocasiones no puede ser enunciados en conceptos declarativos sino solamente expresados mediante diversas formas de acción directa sobre el mundo",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "debe privilegiarse su evaluación a través de prácticas en que el estudiante demuestra y enuncia cómo proceder, realizar un procedimiento, desarrollar un producto, diseñar un artefacto, programar un aplicativo",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Su evaluación, implica la observación objetiva de la secuencia de acciones sistemáticas y organizadas que la niña, niño o adolescente realiza para alcanzar un fin",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 5.2.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q949",
+   "caso": "C820",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Vulneración de derechos detectada en una situación de convivencia",
+   "enunciado": "Según el parágrafo 1 del artículo 44 del Decreto 1965 de 2013, frente a lo que se conoció sobre Kevin lo que corresponde es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el colegio suspenda su procedimiento y entregue todo el caso a la autoridad administrativa competente.",
+     "j": "Es incorrecta. Acierta en acudir a la autoridad, pero suspende el procedimiento escolar. El parágrafo 1 del artículo 44 dice que el reporte se hace sin perjuicio de que el establecimiento continúe con el procedimiento necesario para restablecer el clima escolar."
+    },
+    {
+     "l": "B",
+     "t": "el presidente del comité informe a la autoridad competente con los soportes y el colegio siga su procedimiento.",
+     "j": "Es correcta. El parágrafo 1 del artículo 44 ordena al presidente del Comité Escolar de Convivencia poner la vulneración en conocimiento de la autoridad administrativa competente con los soportes de las acciones previas, sin perjuicio de que el colegio continúe su procedimiento."
+    },
+    {
+     "l": "C",
+     "t": "la directora de grupo informe a la autoridad competente sin soportes, para no demorar el reporte del caso.",
+     "j": "Es incorrecta. Cambia el responsable y omite los soportes. El parágrafo 1 del artículo 44 asigna el reporte al presidente del Comité Escolar de Convivencia y exige acompañarlo de los soportes de las acciones previas adelantadas, para que la autoridad verifique y actúe."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El parágrafo 1 del artículo 44 del Decreto 1965 de 2013 regula qué pasa cuando, en cualquier situación de convivencia (tipo I, II o III), se evidencia una vulneración de los derechos de los niños involucrados. El presidente del Comité Escolar de Convivencia debe poner la situación en conocimiento de la autoridad administrativa competente, con los soportes de las acciones previas, para que esta verifique y adopte las medidas. Y eso ocurre sin perjuicio de que el colegio continúe su procedimiento para restablecer el clima escolar. Es nivel 3 porque cada distractor acierta en una parte. En la CNSC, el reporte a la autoridad no reemplaza la gestión pedagógica del colegio: las dos van juntas.",
+   "fuente": "Decreto 1965 de 2013, art. 44, parágrafo 1",
+   "consejo": "Vulneración detectada: el presidente del comité reporta con soportes y el colegio sigue su procedimiento.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Si en cualquiera de las situaciones a las que hace referencia el artículo 40 del presente Decreto se evidencia una vulneración de los derechos de los niños, niñas y adolescentes involucrados en el hecho, el Presidente del Comité Escolar de Convivencia deberá poner la situación en conocimiento de la autoridad administrativa competente con los soportes de las acciones previas adelantadas",
+     "ubicacion": "Decreto 1965 de 2013, art. 44, parágrafo 1"
+    },
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Lo anterior, sin perjuicio de que el establecimiento educativo continúe con el procedimiento necesario para restablecer el clima escolar.",
+     "ubicacion": "Decreto 1965 de 2013, art. 44, parágrafo 1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q950",
+   "caso": "C821",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Seguimiento de las situaciones tipo III",
+   "enunciado": "Según el artículo 44 del Decreto 1965 de 2013, el seguimiento de este caso corresponde",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "solo a la Policía de Infancia y Adolescencia, porque es la autoridad que asumió el conocimiento del caso.",
+     "j": "Es incorrecta. Es la idea del rector. Que una autoridad asuma el conocimiento no cierra el caso en el colegio: el artículo 44 mantiene el seguimiento del Comité Escolar de Convivencia y suma al comité municipal de convivencia escolar."
+    },
+    {
+     "l": "B",
+     "t": "al Comité Escolar de Convivencia y a la Policía de Infancia, que son quienes conocen el caso de cerca.",
+     "j": "Es incorrecta. Es el distractor más cercano: acierta con dos de los tres responsables, pero omite al comité municipal, distrital o departamental de convivencia escolar que ejerce jurisdicción sobre el colegio, que el artículo 44 también incluye en el seguimiento."
+    },
+    {
+     "l": "C",
+     "t": "al Comité Escolar de Convivencia, a la autoridad que asumió el caso y al comité municipal de convivencia.",
+     "j": "Es correcta. El artículo 44 dice que los casos sometidos al protocolo tipo III serán objeto de seguimiento por parte del Comité Escolar de Convivencia, de la autoridad que asuma el conocimiento y del comité municipal, distrital o departamental que tenga jurisdicción."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 44 del Decreto 1965 de 2013 regula el protocolo para las situaciones tipo III, que incluyen presuntos delitos como una lesión con arma blanca. Al final del protocolo, la norma fija un seguimiento a tres bandas: el Comité Escolar de Convivencia, la autoridad que asuma el conocimiento del caso y el comité municipal, distrital o departamental de convivencia escolar con jurisdicción sobre el establecimiento. El rector se equivoca al cerrar el caso: el colegio sigue siendo responsable. Es nivel 3 porque una opción nombra a dos de los tres actores. En la CNSC, recuerde que un caso tipo III no se «entrega y olvida»: el comité escolar lo sigue y el sistema territorial lo acompaña.",
+   "fuente": "Decreto 1965 de 2013, art. 44",
+   "consejo": "Tipo III: seguimiento del comité escolar, la autoridad competente y el comité territorial.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "Los casos sometidos a este protocolo serán objeto de seguimiento por parte del Comité Escolar de Convivencia, de la autoridad que asuma el conocimiento y del Comité municipal, distrital o departamental de Convivencia Escolar que ejerza jurisdicción sobre el establecimiento educativo en el cual se presentó el hecho.",
+     "ubicacion": "Decreto 1965 de 2013, art. 44, num. 8"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q951",
+   "caso": "C822",
+   "familia": "NOR-ESTATUTO",
+   "dificultad": 3,
+   "competencia": "Reingreso después de la exclusión del escalafón",
+   "enunciado": "Según el artículo 25 del Decreto 1278 de 2002, lo que corresponde responderle es que",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "puede concursar en la siguiente convocatoria y, si supera el período de prueba, inicia en el Nivel Salarial A.",
+     "j": "Es correcta. El decreto dice que el docente excluido por evaluación de desempeño no satisfactoria podrá concursar en la siguiente convocatoria, deberá someterse de nuevo a período de prueba y, si lo supera, será inscrito según su título, iniciando en el Nivel Salarial A."
+    },
+    {
+     "l": "B",
+     "t": "puede concursar en la siguiente convocatoria y, si es nombrado, recupera el grado y el nivel que tenía.",
+     "j": "Es incorrecta. Acierta en que puede concursar, pero no recupera la situación anterior. El decreto ordena inscribirlo en el grado que corresponda a su título académico y, además, iniciando en el Nivel Salarial A, después de superar un nuevo período de prueba."
+    },
+    {
+     "l": "C",
+     "t": "puede volver sin nuevo concurso, porque ya fue de carrera, y solo debe repetir la evaluación del período de prueba.",
+     "j": "Es incorrecta. Omite el concurso. El decreto dice que podrá concursar en la siguiente convocatoria; haber pertenecido a la carrera no lo exime del concurso de méritos, y el período de prueba se cumple después de ser nombrado por concurso."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El Decreto 1278 de 2002 regula qué pasa con el docente excluido del Escalafón y retirado del servicio por calificación no satisfactoria en la evaluación de desempeño. Tiene tres condiciones para volver: concursar en la siguiente convocatoria, someterse de nuevo a período de prueba y, si lo supera, ser inscrito en el grado que corresponda a su título académico, iniciando en el Nivel Salarial A. Los distractores fallan en un solo detalle: uno le devuelve el nivel anterior y el otro le ahorra el concurso. Es nivel 3 porque exige recordar la secuencia completa. En la CNSC, el mérito se acredita de nuevo: concurso, período de prueba y nivel salarial inicial.",
+   "fuente": "Decreto 1278 de 2002, art. 25 (reingreso al servicio y al Escalafón Docente)",
+   "consejo": "Excluido por desempeño: nuevo concurso, nuevo período de prueba y Nivel Salarial A.",
+   "citas": [
+    {
+     "doc": "decreto_1278_2002",
+     "texto": "El docente que sea excluido del Escalafón Docente y retirado del servicio por obtener calificación no satisfactoria en evaluación de desempeño, podrá concursar en la siguiente convocatoria, debiendo someterse de nuevo a período de prueba, y en caso de que la supere, será inscrito nuevamente en el Escalafón Docente, en el grado que le corresponda de acuerdo con el título académico que acredite, pero iniciando en el Nivel Salarial A.",
+     "ubicacion": "Decreto 1278 de 2002, art. 25"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q952",
+   "caso": "C823",
+   "familia": "LC-LIT",
+   "dificultad": 2,
+   "competencia": "Identificar el alcance de una disposición",
+   "enunciado": "Según el texto citado, los protocolos se aplican a las situaciones",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "entre cualquier miembro de la comunidad educativa, incluidos los docentes entre sí.",
+     "j": "Es incorrecta. Generaliza más allá del texto. La frase delimita las situaciones por la presencia de estudiantes: de estudiantes hacia otros, o de otros hacia estudiantes. Una discusión entre dos docentes no está descrita en ninguna de las dos posibilidades."
+    },
+    {
+     "l": "B",
+     "t": "en las que un estudiante aparece como quien la causa o como quien la recibe.",
+     "j": "Es correcta. El texto nombra dos posibilidades: situaciones de estudiantes hacia otros miembros de la comunidad educativa, o de otros miembros hacia estudiantes. En ambas un estudiante está involucrado, como quien actúa o como quien recibe la acción."
+    },
+    {
+     "l": "C",
+     "t": "que se presentan solo de estudiantes hacia otros estudiantes del mismo colegio.",
+     "j": "Es incorrecta. Restringe el texto. La frase incluye situaciones de estudiantes hacia cualquier miembro de la comunidad educativa, por ejemplo hacia un docente, y también las de otros miembros hacia estudiantes, no solo las que ocurren entre estudiantes."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "En lectura literal se pide identificar exactamente lo que dice el texto, sin ampliarlo ni recortarlo. La frase del Decreto 1965 de 2013 describe dos direcciones: situaciones de estudiantes hacia otros miembros de la comunidad educativa, y de otros miembros de la comunidad educativa hacia estudiantes. El elemento común es que siempre hay un estudiante involucrado. Por eso la discusión entre dos docentes queda por fuera de los protocolos de la ruta, aunque deba atenderse por otra vía. Un distractor amplía el texto a todos los miembros; el otro lo recorta a estudiantes entre sí. En la CNSC, las opciones de lectura literal suelen fallar por generalizar o por restringir.",
+   "fuente": "Decreto 1965 de 2013, art. 41, parágrafo",
+   "consejo": "Lectura literal: ni ampliar ni recortar lo que dice el texto.",
+   "citas": [
+    {
+     "doc": "decreto_1965_2013",
+     "texto": "La aplicación de los protocolos tendrá lugar frente a las situaciones que se presenten de estudiantes hacia otros miembros de la comunidad educativa, o de otros miembros de la comunidad educativa hacia estudiantes.",
+     "ubicacion": "Decreto 1965 de 2013, art. 41, parágrafo"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q953",
+   "caso": "C824",
+   "familia": "RC-INT",
+   "dificultad": 3,
+   "competencia": "Porcentajes de un subconjunto",
+   "enunciado": "Según la encuesta, el número de estudiantes que tienen computador en casa pero no tienen internet es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "50 estudiantes, que equivalen al 25 % del total de encuestados.",
+     "j": "Es incorrecta. Aplica el 25 % a los 200 estudiantes. Pero ese porcentaje se refiere solo a quienes tienen computador; sería correcta si la encuesta dijera que el 25 % de todos los estudiantes no tiene internet."
+    },
+    {
+     "l": "B",
+     "t": "90 estudiantes, que equivalen al 45 % del total de encuestados.",
+     "j": "Es incorrecta. Calcula el grupo contrario: 120 estudiantes con computador menos los 30 que no tienen internet da 90, que son quienes tienen computador y sí tienen conexión. Es un error de lectura de la pregunta."
+    },
+    {
+     "l": "C",
+     "t": "30 estudiantes, que equivalen al 15 % del total de encuestados.",
+     "j": "Es correcta. Primero se calcula el 60 % de 200, que da 120 estudiantes con computador. Luego, el 25 % de esos 120 da 30 estudiantes sin internet. Y 30 de 200 equivale al 15 % del total encuestado."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El problema exige dos pasos y cuidar a qué total se refiere cada porcentaje. Primero, el 60 % de 200 estudiantes da 120 que tienen computador. Segundo, el 25 % se calcula sobre esos 120, no sobre los 200: 120 × 0,25 = 30 estudiantes con computador y sin internet, que equivalen al 15 % del total. El primer distractor aplica el 25 % al total; el segundo calcula a quienes sí tienen internet. Es nivel 3 porque combina dos operaciones y la interpretación de un subconjunto. En la prueba, pregúntese siempre «¿el porcentaje de quiénes?»: la frase «de los estudiantes que tienen computador» cambia la base del cálculo.",
+   "fuente": "Razonamiento cuantitativo: porcentajes sobre un subconjunto en datos escolares.",
+   "consejo": "Antes de calcular, identifique sobre qué total se aplica cada porcentaje.",
+   "citas": []
+  },
+  {
+   "tipo": "caso",
+   "id": "Q954",
+   "caso": "C825",
+   "familia": "CB-ETICA",
+   "dificultad": 2,
+   "competencia": "Conflicto de intereses en decisiones institucionales",
+   "enunciado": "La actuación de la docente más coherente con la ética profesional es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "rechazar el obsequio, informar la oferta al comité y evaluar los kits con criterios técnicos.",
+     "j": "Es correcta. Rechazar el regalo evita el conflicto de intereses; informar la oferta al comité hace transparente la situación, y evaluar los kits con criterios técnicos protege los recursos públicos y la calidad de lo que se compre para los estudiantes."
+    },
+    {
+     "l": "B",
+     "t": "aceptar el kit para probarlo en casa y así recomendar la marca con más conocimiento técnico.",
+     "j": "Es incorrecta. La intención de probar el producto parece razonable, pero aceptar un beneficio personal condicionado a una recomendación compromete la imparcialidad de la docente frente a una compra con recursos del colegio, aunque la marca sea buena."
+    },
+    {
+     "l": "C",
+     "t": "rechazar el obsequio en privado y recomendar de todos modos esa marca, porque es conocida.",
+     "j": "Es incorrecta. Rechazar el regalo es un buen paso, pero callar la oferta resta transparencia y recomendar la marca por ser conocida, sin comparar precios ni garantías, deja de lado los criterios técnicos que el comité todavía no ha aplicado."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La ética profesional del docente, que el Anexo Técnico 2026 incluye entre las competencias blandas valoradas, se pone a prueba cuando hay intereses personales en una decisión institucional. Un obsequio condicionado a una recomendación crea un conflicto de intereses, aunque el producto sea bueno. La actuación ética tiene tres partes: rechazar el beneficio, informar la situación a quienes deciden y sostener la decisión en criterios técnicos verificables. Los distractores fallan en una parte: uno acepta el beneficio y el otro omite la transparencia y los criterios. En la CNSC, la respuesta ética suele combinar integridad personal, transparencia ante la institución y cuidado de los recursos públicos.",
+   "fuente": "Anexo Técnico 2026 (competencias blandas: ética)",
+   "consejo": "Ante un beneficio personal: rechazar, informar y decidir con criterios técnicos.",
+   "citas": [
+    {
+     "doc": "anexo_tecnico_2026",
+     "texto": "Valoración de competencias blandas como liderazgo, ética, trabajo en equipo y ciudadanía",
+     "ubicacion": "Anexo Técnico 2026, prueba de competencias"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q955",
+   "caso": "C826",
+   "familia": "PSI-LOGRO",
+   "dificultad": 2,
+   "competencia": "Orientación al logro ante un obstáculo",
+   "enunciado": "La actuación que mejor demuestra la competencia de orientación al logro es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "reducir la meta a la mitad del grupo, porque la falla de conexión no dependía de la docente.",
+     "j": "Es incorrecta. Reconoce una causa externa real, pero renuncia al resultado sin buscar alternativas. La orientación al logro implica sostener metas exigentes y ajustar los medios cuando aparecen obstáculos, no rebajar la meta ante la primera dificultad."
+    },
+    {
+     "l": "B",
+     "t": "analizar quiénes van atrasados, ajustar la estrategia sin conexión y revisar el avance cada semana.",
+     "j": "Es correcta. Mantiene la meta, identifica a quienes necesitan apoyo, cambia la estrategia para sortear el obstáculo, por ejemplo diseñando sin conexión y publicando después, y fija revisiones frecuentes para verificar el avance antes de que termine el período."
+    },
+    {
+     "l": "C",
+     "t": "mantener la meta y la estrategia sin cambios, y verificar al final del período quiénes la cumplieron.",
+     "j": "Es incorrecta. Mantener la meta es positivo, pero sin ajustar la estrategia ni hacer seguimiento intermedio es muy probable que el 40 % atrasado no la alcance. La orientación al logro combina metas exigentes con seguimiento y ajustes oportunos."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Resolución 3842 de 2022 incluye la orientación al logro entre las competencias comportamentales del docente. En los casos de la CNSC, esta competencia se reconoce en la opción que mantiene una meta exigente y, al mismo tiempo, cambia los medios cuando aparecen obstáculos y verifica el avance con frecuencia. En el caso, la falla de conexión es real, pero no justifica rebajar la meta ni esperar al final del período. Analizar quiénes van atrasados, trabajar sin conexión y revisar cada semana es la actuación completa. Los distractores representan dos errores típicos: resignarse ante el obstáculo y persistir sin ajustar. En la prueba, desconfíe de las opciones que no hacen seguimiento.",
+   "fuente": "Res. 3842 de 2022 (competencias comportamentales del docente: orientación al logro)",
+   "consejo": "Orientación al logro: mantener la meta, ajustar la estrategia y hacer seguimiento frecuente.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales; trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; y orientación al logro.",
+     "ubicacion": "Resolución 3842 de 2022, competencias comportamentales"
+    }
+   ]
+  }
+ ]
+}
