@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-31",
+ "fecha": "2026-12-31",
+ "motivo": "Verificación ciega: Q980 con dos opciones defendibles (A: el producto también apoya la gestión escolar; C: capacidad de adaptar un producto digital).",
+ "casos": [
+  {
+   "id": "C851",
+   "titulo": "Un formulario que no era para eso",
+   "texto": "En grado noveno, los estudiantes notan que el préstamo de las tabletas del colegio se anota en un cuaderno que se pierde con frecuencia. Con una herramienta de formularios en línea, pensada para encuestas, construyen un sistema de préstamo: el formulario registra quién se lleva cada tableta y una hoja de cálculo vinculada muestra cuáles faltan por devolver. La docente debe escribir en su planeación qué capacidad desarrolla esta actividad."
+  }
+ ],
+ "fichas": [],
+ "items": [
+  {
+   "tipo": "caso",
+   "id": "Q980",
+   "caso": "C851",
+   "familia": "DIS-DATOS",
+   "dificultad": 2,
+   "competencia": "Capacidades que habilita el conocimiento informático",
+   "enunciado": "Según las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), la capacidad que mejor describe la actividad es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "usar las TIC como herramienta de apoyo para la gestión escolar, en este caso el préstamo de tabletas.",
+     "j": "Es incorrecta. Es cierto que el sistema apoya la gestión escolar, pero eso describe el uso de las TIC como recurso. Lo que hacen los estudiantes va más allá: toman una herramienta pensada para encuestas y la adaptan a una tarea distinta, lo que el documento atribuye al conocimiento informático."
+    },
+    {
+     "l": "B",
+     "t": "seguir correctamente las instrucciones del fabricante para crear formularios y hojas de cálculo.",
+     "j": "Es incorrecta. Seguir instrucciones es un uso instrumental de la herramienta. Los estudiantes no se limitaron a hacer lo que el fabricante previó: usaron el formulario para una tarea para la que no estaba pensado, que es lo que el documento destaca."
+    },
+    {
+     "l": "C",
+     "t": "adaptar un producto digital a una tarea para la que no estaba pensado y generar una aplicación nueva.",
+     "j": "Es correcta. Las Orientaciones dicen que el conocimiento informático nos habilita para adoptar un producto digital sobre otro, adaptarlo a tareas para las que no estaba pensado y generar nuevas aplicaciones. El formulario de encuestas se convirtió en un sistema de préstamo."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares (MEN, 2022) explican que el conocimiento informático nos habilita para adoptar un producto digital sobre otro, adaptarlo a tareas para las que no estaba pensado y generar nuevas aplicaciones informáticas, además de evaluar sus usos e impactos con criterios claros sobre sus límites y beneficios. En el caso, la herramienta estaba pensada para encuestas y los estudiantes la convirtieron en un sistema de préstamo: esa es la palabra clave del enunciado. El distractor de la gestión escolar es tentador porque el resultado sí apoya la gestión, pero describe el uso de las TIC como recurso, no la capacidad que desarrollan los estudiantes. En la CNSC, fíjese en qué hace el estudiante, no solo en para qué sirve el producto.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.2. ¿Qué es la informática?",
+   "consejo": "Conocimiento informático: adoptar, adaptar a tareas no previstas y generar nuevas aplicaciones.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Este conocimiento informático nos habilita para adoptar un producto digital sobre otro, adaptarlo a tareas para las que no estaba pensado, y generar nuevas aplicaciones informáticas y computacionales",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.2"
+    }
+   ]
+  }
+ ]
+}
