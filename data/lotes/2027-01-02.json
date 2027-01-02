@@ -1,0 +1,949 @@
+{
+ "id": "2027-01-02",
+ "fecha": "2027-01-02",
+ "casos": [
+  {
+   "id": "C881",
+   "titulo": "Las ventas de la tienda escolar",
+   "texto": "En grado décimo, la docente de Tecnología trabaja la estrategia de diseño y rediseño. Plantea a los grupos un problema que formuló junto con ellos: mejorar la forma como la tienda escolar registra sus ventas. El problema está definido de manera parcial y los estudiantes conocen solo algunas de sus restricciones. Ya han usado la hoja de cálculo, pero tendrán que aprender a crear formularios en línea, algo nuevo para ellos. No tienen una solución a la vista; la docente dará pistas durante el proceso."
+  },
+  {
+   "id": "C882",
+   "titulo": "Un soporte para el celular",
+   "texto": "En grado sexto, el docente de Tecnología plantea un reto de diseño: construir en cartón un soporte para celular. Entrega una definición clara y completa del problema, con medidas, materiales y tiempo disponible. Los estudiantes ya conocen los temas necesarios y los procesos de medición, corte, unión y plegado. Un colega le pregunta cuál debe ser su papel durante los procesos de transformación."
+  },
+  {
+   "id": "C883",
+   "titulo": "¿Drones para vigilar el colegio?",
+   "texto": "En una institución de Yopal se propone comprar drones con cámara para vigilar los patios durante los descansos. La docente de Tecnología de grado once quiere aprovechar el tema para que sus estudiantes reflexionen de manera crítica, construyan argumentos propios y tomen posición, como lo plantea la estrategia didáctica de enfoque CTS de las Orientaciones Curriculares."
+  },
+  {
+   "id": "C884",
+   "titulo": "El club de los viernes",
+   "texto": "En el club de tecnología de los viernes, los estudiantes de octavo aprenden jugando y experimentando. Construyen objetos casi artesanales y usan programas abiertos para diseñar modelos tridimensionales que luego editan, comparten e imprimen en el laboratorio de fabricación digital que se instaló en la institución."
+  },
+  {
+   "id": "C885",
+   "titulo": "Paneles solares en la vereda",
+   "texto": "En una sede rural de Yopal, la docente planea para grado séptimo una unidad sobre fuentes de energía a partir de los paneles solares que se instalaron en la vereda. Su plan incluye el concepto de energía, los materiales de los paneles y el proceso de instalación. Al revisarlo con la Guía 30, la coordinadora le señala que al plan le falta un elemento que ese documento considera parte esencial de la enseñanza de la tecnología."
+  },
+  {
+   "id": "C886",
+   "titulo": "¿Qué es tecnología?",
+   "texto": "En la primera clase de grado sexto, la docente pide a los estudiantes definir la palabra tecnología. La mayoría responde: «son los aparatos modernos, como los celulares y los computadores». La docente quiere ampliar esa idea con lo que dicen las Orientaciones Curriculares sobre la tecnología como actividad humana."
+  },
+  {
+   "id": "C887",
+   "titulo": "Datos del consumo de agua",
+   "texto": "La docente de Tecnología, ingeniera de sistemas, planea con el docente de Matemáticas de grado noveno un proyecto: los estudiantes registran el consumo diario de agua del colegio, analizan los datos y escriben un programa que avisa cuando el consumo se sale de lo esperado. El coordinador les pide justificar, desde las Orientaciones Curriculares, el papel de las matemáticas en el estudio de la informática."
+  },
+  {
+   "id": "C888",
+   "titulo": "El seguimiento al PIAR de Samuel",
+   "texto": "Samuel, estudiante de grado octavo con discapacidad, tiene un PIAR con ajustes en Tecnología e Informática. En la reunión de área, un docente propone revisar esos ajustes una sola vez, al finalizar el año, cuando la comisión defina la promoción. La docente de Tecnología considera que esa propuesta no se ajusta al Decreto 1421 de 2017."
+  },
+  {
+   "id": "C889",
+   "titulo": "La veeduría de la familia",
+   "texto": "La madre de Valentina, estudiante de grado sexto con discapacidad auditiva, participó en el diseño del PIAR de su hija y firmó los compromisos con la institución. Ahora le pregunta a la docente de Tecnología con qué instrumento puede hacer seguimiento, control y veeduría a que se cumpla el derecho de Valentina a una educación inclusiva."
+  },
+  {
+   "id": "C890",
+   "titulo": "El ambiente en todas las áreas",
+   "texto": "En la revisión del plan de estudios, la docente de Tecnología propone que sus proyectos de grado séptimo incluyan la protección del ambiente y el manejo de los residuos electrónicos. Un colega responde que eso no le corresponde al área, porque la Ley 115 de 1994 exige una asignatura específica de educación ambiental y solo allí debe enseñarse."
+  },
+  {
+   "id": "C891",
+   "titulo": "Ajustes al sistema de evaluación",
+   "texto": "El consejo académico de una institución de Yopal va a ajustar el sistema institucional de evaluación de los estudiantes. Para avanzar rápido, el coordinador propone que solo los directivos y los jefes de área redacten el nuevo texto y que luego se publique en la página web. La docente de Tecnología, que integra el consejo, recuerda lo que el sistema debe contener según el Decreto 1075 de 2015."
+  },
+  {
+   "id": "C892",
+   "titulo": "¿Quién integra el comité municipal?",
+   "texto": "En la instalación del comité municipal de convivencia escolar de Yopal, un asistente afirma que el comandante de la Policía de Infancia y Adolescencia no debe tener asiento, porque se trata de un comité educativo y no de seguridad. La secretaría de educación revisa la Ley 1620 de 2013 antes de responder."
+  },
+  {
+   "id": "C893",
+   "titulo": "La cátedra de educación emocional",
+   "texto": "En una jornada pedagógica, los docentes de una institución de Yopal discuten cuál instancia del Sistema Nacional de Convivencia Escolar debe emitir conceptos técnicos sobre el desarrollo y el impacto de la cátedra de educación emocional en las instituciones educativas del país. Unos dicen que el comité escolar de convivencia; otros, que el comité municipal."
+  },
+  {
+   "id": "C894",
+   "titulo": "Colegios privados en Yopal",
+   "texto": "En una reunión de padres, un acudiente afirma que solo el Estado puede prestar el servicio educativo y que, por eso, los colegios privados de Yopal funcionan por fuera de la ley. La docente de Tecnología, que conoce la Ley 115 de 1994, aclara la situación."
+  },
+  {
+   "id": "C895",
+   "titulo": "Un fragmento de las Orientaciones Curriculares",
+   "texto": "Lea este fragmento de las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022): «En suma, saber y conocimiento tecnológico nos permiten ejercer la práctica tecnológica, como actividad humana, como forma de conocimiento o como modo de ser y estar en el mundo. La tecnología, como forma de conocimiento, invita a repensar el hecho tecnológico y su naturaleza, para renovarlo y reinventarlo con el fin de mejorar, usar, manipular, estudiar, y generar nuevas creaciones tecnológicas; todo esto, orientado a la solución de las necesidades del ser humano y el mejoramiento de sus condiciones de vida en armonía con la sociedad, naturaleza y la responsabilidad de la protección y conservación del planeta.»"
+  },
+  {
+   "id": "C896",
+   "titulo": "Internet en casa",
+   "texto": "La docente de Tecnología encuestó a los 160 estudiantes de grado noveno sobre su acceso a internet en casa. Resultados: 48 tienen computador con internet; 32 tienen computador sin internet; 56 no tienen computador, pero sí celular con internet; 24 no tienen ningún dispositivo. El celular con internet cuenta como acceso a internet en casa. Quiere planear una tarea en línea para un grupo de 40 estudiantes que tiene la misma distribución porcentual."
+  },
+  {
+   "id": "C897",
+   "titulo": "La huerta con sensores",
+   "texto": "La institución aprueba un proyecto transversal para grado décimo: una huerta escolar con sensores de humedad. Participan los docentes de Tecnología, Ciencias Naturales y Matemáticas. En la primera reunión, cada docente propone trabajar el proyecto por su cuenta en sus clases y reunirse solo al final del año para presentar los resultados."
+  },
+  {
+   "id": "C898",
+   "titulo": "La prueba diagnóstica de octavo",
+   "texto": "Al iniciar el año, la prueba diagnóstica de Tecnología muestra que el 60 % de los estudiantes de grado octavo no logra representar un algoritmo sencillo en un diagrama de flujo. La docente tiene el primer periodo para mejorar ese resultado antes de avanzar a la programación por bloques."
+  }
+ ],
+ "fichas": [
+  {
+   "id": "F77",
+   "familia": "DIS-DIDAC",
+   "titulo": "La estrategia de construcción-fabricación (Orientaciones Curriculares, 4.2.1)",
+   "lectura": "Las Orientaciones Curriculares de Tecnología e Informática (MEN, 2022) presentan la construcción-fabricación como una estrategia didáctica que centra su interés en el paso del mundo de las ideas y los diseños al mundo de las realizaciones: gráficas, modelos, simulaciones, algoritmos, diagramas de procesos, programas computacionales y prototipos. La estrategia genera un dominio en las formas de pensar, actuar y hacer del área, que se ve en varios aspectos: la resolución de problemas, las formas de representación, la elección y transformación de insumos (que pueden ser materiales como la madera o el metal, pero también información: datos, señales, diagramas, algoritmos), el manejo seguro de los sistemas de transformación (herramientas como la segueta o el cautín, o lenguajes de programación y el computador) y el seguimiento seguro de procesos como cortar, unir, programar, compilar o testear. Su resultado no es solo un objeto: construir-fabricar siempre debe dejar un conocimiento nuevo sobre los productos y su origen, y sobre el diseño y sus posibilidades.",
+   "puntos": [
+    "Construcción-fabricación: paso de las ideas y los diseños a realizaciones concretas (modelos, algoritmos, programas, prototipos).",
+    "Insumos: materiales (madera, metal, polímeros) o información (datos, señales, diagramas, algoritmos).",
+    "Sistemas de transformación: herramientas (segueta, cautín, multímetro) o lenguajes de programación y computador.",
+    "Procesos: técnico-instrumentales como cortar, unir, programar, compilar y testear.",
+    "Resultado obligatorio: un conocimiento nuevo sobre los productos, su origen y el diseño."
+   ],
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La construcción-fabricación como estrategia didáctica para la enseñanza y el aprendizaje de la tecnología y la informática centra su interés en el paso del mundo de las ideas y los diseños, al mundo de las realizaciones gráficas, modelos, simulaciones, algoritmos, diagramas de procesos, programas computacionales",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "el dominio sobre la elección y transformación de insumos (que pueden ser materiales como la cerámica, madera, fibras, metal, polímeros, entre otros; como puede ser información (datos, señales, diagramas, algoritmos) o procesos, medios y sistemas tecno-sociales existentes",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "el manejo seguro y adecuado de los sistemas de transformación de la idea al producto, estos pueden ser herramientas como el bisturí, segueta, cautín, multímetro, o como los lenguajes de programación, computador y sus periféricos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "construir-fabricar siempre deberá dar como resultado un conocimiento nuevo sobre los productos y su origen, sobre el diseño y sus posibilidades.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "tipo": "conocimiento",
+   "id": "K153",
+   "ficha": "F77",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Reconocer el resultado esperado de la construcción-fabricación",
+   "enunciado": "Al cerrar una unidad en la que sus estudiantes de noveno construyeron un carro impulsado por un globo, la docente revisa qué debe quedar como resultado de la estrategia de construcción-fabricación. Según las Orientaciones Curriculares (MEN, 2022), construir-fabricar siempre debe dar como resultado",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "un prototipo terminado que funcione y que pueda exhibirse en la feria de la institución.",
+     "j": "Es incorrecta. Es una verdad a medias: la estrategia sí lleva de las ideas a realizaciones como prototipos, pero el documento no pone el objeto terminado como resultado obligatorio. Lo que siempre debe quedar es un conocimiento nuevo."
+    },
+    {
+     "l": "B",
+     "t": "un conocimiento nuevo sobre los productos y su origen, y sobre el diseño y sus posibilidades.",
+     "j": "Es correcta. El documento lo dice de forma expresa: construir-fabricar siempre deberá dar como resultado un conocimiento nuevo sobre los productos y su origen, sobre el diseño y sus posibilidades. El carro es el medio; el aprendizaje es el resultado."
+    },
+    {
+     "l": "C",
+     "t": "la destreza manual de cada estudiante en el uso de herramientas como la segueta, el cautín y el multímetro.",
+     "j": "Es incorrecta. El manejo seguro de herramientas es uno de los aspectos que la estrategia desarrolla, pero no es el resultado que el documento exige. Confunde un medio del proceso con lo que construir-fabricar siempre debe dejar."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "Las Orientaciones Curriculares describen la construcción-fabricación como el paso del mundo de las ideas y los diseños al de las realizaciones: modelos, algoritmos, programas o prototipos. En ese camino se desarrollan varios dominios, como la elección de insumos o el manejo seguro de herramientas. Pero el documento fija con claridad cuál debe ser el resultado: construir-fabricar siempre deberá dar como resultado un conocimiento nuevo sobre los productos y su origen, sobre el diseño y sus posibilidades. Los distractores toman elementos reales de la estrategia (el prototipo, las herramientas) y los presentan como el resultado. En la CNSC, recuerde que en T&I el objeto construido es el medio y el conocimiento nuevo es la meta.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1",
+   "consejo": "Construir-fabricar siempre debe dejar conocimiento nuevo sobre los productos, su origen y el diseño.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "construir-fabricar siempre deberá dar como resultado un conocimiento nuevo sobre los productos y su origen, sobre el diseño y sus posibilidades.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La construcción-fabricación como estrategia didáctica para la enseñanza y el aprendizaje de la tecnología y la informática centra su interés en el paso del mundo de las ideas y los diseños, al mundo de las realizaciones gráficas, modelos, simulaciones, algoritmos, diagramas de procesos, programas computacionales",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    }
+   ]
+  },
+  {
+   "tipo": "conocimiento",
+   "id": "K154",
+   "ficha": "F77",
+   "familia": "DIS-DIDAC",
+   "dificultad": 2,
+   "competencia": "Distinguir insumos, sistemas de transformación y procesos",
+   "enunciado": "En grado octavo, un estudiante afirma que en la construcción-fabricación «los insumos son solo materiales como la madera y el metal, así que cuando programamos no hay insumos». Según las Orientaciones Curriculares (MEN, 2022), lo más fiel al documento es responderle que en programación",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "los insumos son el computador y sus periféricos, que transforman la idea en programa.",
+     "j": "Es incorrecta. El documento ubica el computador, sus periféricos y los lenguajes de programación entre los sistemas de transformación de la idea al producto, no entre los insumos. Confunde la herramienta con aquello que se transforma."
+    },
+    {
+     "l": "B",
+     "t": "los insumos son los procesos de compilar y testear, que se siguen de forma segura.",
+     "j": "Es incorrecta. Compilar y testear aparecen en el documento como procesos técnico-instrumentales que se siguen de forma segura y adecuada, no como insumos. Confunde la acción que se realiza con aquello sobre lo que se actúa."
+    },
+    {
+     "l": "C",
+     "t": "los insumos pueden ser información, como datos, señales, diagramas y algoritmos.",
+     "j": "Es correcta. El documento dice que los insumos pueden ser materiales como la cerámica, la madera o el metal, pero también información: datos, señales, diagramas, algoritmos. Por eso al programar sí se eligen y transforman insumos."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La ficha distingue tres elementos de la construcción-fabricación. Los insumos son lo que se elige y transforma: materiales como la madera o el metal, o información como datos, señales, diagramas y algoritmos. Los sistemas de transformación son aquello con lo que se transforma: herramientas como la segueta o el cautín, o lenguajes de programación, el computador y sus periféricos. Los procesos son las acciones: cortar, unir, programar, compilar, testear. El estudiante cree que programar no tiene insumos porque solo piensa en materiales físicos. La respuesta fiel es que la información también es insumo. En la CNSC, ubique cada elemento en su categoría: insumo, sistema de transformación o proceso.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1",
+   "consejo": "Insumo = lo que se transforma (materiales o información); sistema = con qué; proceso = qué acción.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "el dominio sobre la elección y transformación de insumos (que pueden ser materiales como la cerámica, madera, fibras, metal, polímeros, entre otros; como puede ser información (datos, señales, diagramas, algoritmos) o procesos, medios y sistemas tecno-sociales existentes",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "el manejo seguro y adecuado de los sistemas de transformación de la idea al producto, estos pueden ser herramientas como el bisturí, segueta, cautín, multímetro, o como los lenguajes de programación, computador y sus periféricos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "el seguimiento seguro y adecuado de los procesos que pueden ser técnico-instrumentales como sujetar, cortar, unir, programar, compilar, testear, entre otros",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1010",
+   "caso": "C881",
+   "familia": "DIS-DIDAC",
+   "dificultad": 3,
+   "competencia": "Clasificar un problema de diseño según su estructuración",
+   "enunciado": "Según las recomendaciones de las Orientaciones Curriculares para estructurar problemas de diseño, el problema que planteó la docente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "medianamente estructurado, porque su definición es parcial y se conocen solo algunas restricciones.",
+     "j": "Es correcta. La Tabla 2 describe así estos problemas: definición difusa y parcial, propuestos por los docentes con participación de los estudiantes, condiciones y restricciones conocidas de manera incompleta, y el docente puede dar pistas. Todo coincide con el caso."
+    },
+    {
+     "l": "B",
+     "t": "fuertemente estructurado, porque la docente lo propone y orienta los procesos de transformación.",
+     "j": "Es incorrecta. En los problemas fuertemente estructurados la definición es clara y completa y los estudiantes conocen las restricciones. Aquí la definición es parcial y el problema se formuló con los estudiantes, así que no cumple esas condiciones."
+    },
+    {
+     "l": "C",
+     "t": "débilmente estructurado, porque no se conoce la solución y el grupo aprenderá procesos nuevos.",
+     "j": "Es incorrecta. Es una verdad a medias: en los problemas débilmente estructurados tampoco hay solución conocida, pero no hay definición del problema y suele ser el propio estudiante quien lo propone. Aquí hay una definición parcial y la docente participa."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las Orientaciones Curriculares recomiendan, siguiendo a Goel y Pirolli, tres tipos de problemas de diseño. Los fuertemente estructurados tienen una definición clara y completa, los proponen los docentes y las restricciones son conocidas. Los medianamente estructurados tienen una definición difusa y parcial, los proponen los docentes con participación de los estudiantes, las restricciones se conocen de manera incompleta, se conoce parte de los procesos y el docente puede dar pistas. Los débilmente estructurados no tienen definición y los propone el estudiante. El caso reúne las condiciones del tipo intermedio. En la CNSC, compare cada detalle del caso con los criterios: quién propone, qué tan definido está y qué se conoce.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2",
+   "consejo": "Fuerte: definición completa, la propone el docente. Media: parcial, con estudiantes, hay pistas. Débil: sin definición, la propone el estudiante.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Medianamente estructurados Definición difusa y parcial del problema. Los problemas los proponen los docentes con participación de los estudiantes. Se conocen de manera incompleta las condiciones y restricciones del problema.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Se conocen parte de los procesos de transformación. El docente orientará en la apropiación y uso de procesos previamente usados y en procesos completamente nuevos. No se conocen soluciones o alternativas de solución, pero el docente puede dar pistas para su desarrollo.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Débilmente estructurados No hay definición del problema. Suele ser el propio estudiante quien identifica la necesidad y propone los problemas.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1011",
+   "caso": "C882",
+   "familia": "DIS-DISENO",
+   "dificultad": 3,
+   "competencia": "Reconocer el papel docente según el tipo de problema de diseño",
+   "enunciado": "De acuerdo con la Tabla 2 de las Orientaciones Curriculares, en este tipo de problema de diseño el docente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "acompaña esos procesos como parte de lo que se aprende, y cada grupo genera soluciones propias.",
+     "j": "Es incorrecta. Esa descripción corresponde a los problemas débilmente estructurados, en los que no hay definición del problema y los procesos de apropiación y uso hacen parte de los aprendizajes. El caso tiene una definición clara y completa."
+    },
+    {
+     "l": "B",
+     "t": "aborda la orientación de todos los procesos de transformación y el estudio de los temas implicados.",
+     "j": "Es correcta. El problema del caso es fuertemente estructurado: definición clara y completa, propuesto por el docente y con procesos que los estudiantes conocen. Para ese tipo, la Tabla 2 indica que el docente aborda la orientación de la totalidad de los procesos de transformación."
+    },
+    {
+     "l": "C",
+     "t": "orienta el uso de procesos ya usados y de otros nuevos, y da pistas porque no hay soluciones previas.",
+     "j": "Es incorrecta. Ese papel corresponde a los problemas medianamente estructurados, en los que se conoce solo parte de los procesos y no hay soluciones conocidas. En el caso los estudiantes ya dominan la medición, el corte, la unión y el plegado."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El caso exige dos pasos. Primero, clasificar el problema: definición clara y completa, propuesto por el docente, con temas y procesos conocidos por los estudiantes; según la Tabla 2 de las Orientaciones Curriculares, es fuertemente estructurado. Segundo, ubicar el papel docente que la tabla asigna a ese tipo: abordar la orientación de la totalidad de los procesos de transformación y el estudio de los temas implicados. Los distractores describen el papel docente en los otros dos tipos: dar pistas y orientar procesos nuevos (medianamente) o acompañar procesos que hacen parte del aprendizaje mientras cada grupo genera soluciones propias (débilmente). En la CNSC, clasifique primero y responda después.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2",
+   "consejo": "Problema fuertemente estructurado: el docente orienta la totalidad de los procesos de transformación.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Fuertemente estructurados Definición clara y completa del problema. Los problemas son propuestos por los docentes. Las condiciones y restricciones del diseño son conocidas por los grupos de estudiantes.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "El docente aborda la orientación de la totalidad de los procesos de transformación y el estudio de los temas implicados.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Los procesos de apropiación y uso harán parte de los aprendizajes apoyados por el docente. Se desconocen soluciones o alternativas de solución y su desarrollo dependerá del proceso proyectual de diseño. Cada grupo generará soluciones propias.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.2, Tabla 2"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1012",
+   "caso": "C883",
+   "familia": "DIS-CTS",
+   "dificultad": 2,
+   "competencia": "Elegir una dinámica de deliberación del enfoque CTS",
+   "enunciado": "La dinámica más coherente con lo que proponen las Orientaciones Curriculares para esta estrategia es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "organizar un taller en el que cada grupo desarme un dron para identificar sus partes, materiales y funciones.",
+     "j": "Es incorrecta. Desarmar un producto para estudiar sus partes y funciones corresponde a la estrategia de análisis de productos. Es valiosa, pero no desarrolla la deliberación ni la toma de posición crítica que la docente busca con el enfoque CTS."
+    },
+    {
+     "l": "B",
+     "t": "organizar un reto en el que cada grupo programe la ruta de vuelo de un dron en un simulador por bloques.",
+     "j": "Es incorrecta. Programar la ruta de un dron desarrolla el pensamiento computacional y se acerca a la construcción-fabricación, pero no pone a los estudiantes a argumentar ni a decidir sobre la vigilancia. No responde al propósito de la estrategia CTS."
+    },
+    {
+     "l": "C",
+     "t": "organizar un juego de rol que simule un consejo en el que cada grupo defienda una postura sobre los drones.",
+     "j": "Es correcta. El documento propone, para favorecer la reflexión crítica y la construcción propia de argumentos, dinámicas como los juegos de rol y los espacios de deliberación que simulan organizaciones o consejos. Eso es exactamente lo que busca la docente."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Las Orientaciones Curriculares describen la estrategia de enfoque CTS como una forma de favorecer la reflexión crítica sobre cuestiones de interés para los estudiantes y la construcción propia de argumentos sobre la ciencia y la tecnología. Para lograrlo, sugieren dinámicas como los juegos de rol, los espacios de deliberación que simulan organizaciones como la ONU o consejos como el G-20, y los paneles de expertos. En el caso, el tema de los drones es un dilema social y ético, y la docente quiere argumentos y posiciones. Los distractores son estrategias válidas del área, pero sirven a otros propósitos. En la CNSC, identifique el propósito del docente y elija la estrategia que lo cumple, no la más llamativa.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4",
+   "consejo": "CTS: reflexión crítica y argumentos propios mediante juegos de rol, deliberación simulada o paneles.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Se trata de favorecer la reflexión crítica sobre cuestiones de interés para los y las estudiantes en los que expresan sus modos de relacionamiento con la T&I, y que favorecen el desarrollo de su pensamiento crítico y la construcción propia de argumentos sobre la ciencia y la tecnología",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Algunas de estas dinámicas pueden ser los juegos de rol, espacios de deliberación simulando organizaciones nacionales o internacionales, como la ONU, la OEA, la OIT, o ser consejos como el G-8 el G-20, o paneles de expertos",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.2.4"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1013",
+   "caso": "C884",
+   "familia": "DIS-DIDAC",
+   "dificultad": 1,
+   "competencia": "Reconocer el movimiento maker como estrategia emergente",
+   "enunciado": "Según las Orientaciones Curriculares, la estrategia didáctica emergente que describe el caso es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el movimiento maker, que nace del «hágalo usted mismo» y se basa en el aprendizaje lúdico.",
+     "j": "Es correcta. El documento dice que el movimiento maker tiene origen en el «hágalo usted mismo», se basa en el aprendizaje lúdico mediante la experimentación y va de artefactos casi artesanales a modelos tridimensionales impresos en laboratorios de fabricación digital."
+    },
+    {
+     "l": "B",
+     "t": "la deliberación argumentada, que parte de temas de interés para discutir sus impactos sociales.",
+     "j": "Es incorrecta. La deliberación argumentada pone a los estudiantes a discutir y tomar posición sobre cuestiones sociales de la tecnología. En el caso no hay debate: hay experimentación, diseño y fabricación de objetos, que es lo propio del movimiento maker."
+    },
+    {
+     "l": "C",
+     "t": "el análisis de productos, que parte de un objeto terminado para estudiar sus partes.",
+     "j": "Es incorrecta. El análisis de productos descompone un objeto que ya existe para preguntarse por su función y materiales. En el caso los estudiantes crean objetos nuevos, los diseñan en 3D y los imprimen, lo cual describe el movimiento maker."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las Orientaciones Curriculares presentan el movimiento maker como una estrategia didáctica emergente. Según el documento, tiene origen en el movimiento «hágalo usted mismo», se basa en el aprendizaje lúdico mediante procesos de experimentación y va desde la producción de artefactos casi artesanales hasta el uso abierto de programas para diseñar modelos tridimensionales que pueden ser creados, editados, distribuidos e impresos en laboratorios de fabricación digital. El caso reúne todos esos rasgos: juego, experimentación, objetos artesanales, modelos 3D e impresión. Los distractores nombran otras estrategias del área que parten de un debate o de un producto ya terminado. En la CNSC, busque en el caso las palabras clave que definen cada estrategia.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.3.1",
+   "consejo": "Maker: «hágalo usted mismo», aprendizaje lúdico, experimentación, modelos 3D y fabricación digital.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Esta estrategia tiene origen en el movimiento “hágalo usted mismo”, basado en el aprendizaje lúdico mediante procesos de experimentación",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.3.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Se basa en la producción de artefactos casi artesanales hasta el uso abierto de programas para diseñar modelos tridimensionales que pueden ser creados, editados, distribuidos e impresos en laboratorios de fabricación digital.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 4.3.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1014",
+   "caso": "C885",
+   "familia": "DIS-CTS",
+   "dificultad": 3,
+   "competencia": "Incluir la evaluación de los impactos de la tecnología en la planeación",
+   "enunciado": "Según la Guía 30, el elemento que le falta al plan de la docente es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la capacitación de los estudiantes para operar los paneles y mantener en buen estado cada uno de sus componentes.",
+     "j": "Es incorrecta. La Guía 30 advierte que formar en tecnología es mucho más que ofrecer una capacitación para manejar artefactos. Enseñar a operar y mantener los paneles puede ser útil, pero no es el elemento que el documento considera esencial."
+    },
+    {
+     "l": "B",
+     "t": "la evaluación de las transformaciones que produce la tecnología de los paneles en el entorno de la vereda.",
+     "j": "Es correcta. La Guía 30 dice que, además de conceptos como los materiales, los sistemas, las fuentes de energía y los procesos, la evaluación de las transformaciones que produce la tecnología en el entorno debe ser parte esencial de su enseñanza."
+    },
+    {
+     "l": "C",
+     "t": "el estudio de las leyes físicas de la conversión de la energía solar para explicar cómo funcionan.",
+     "j": "Es incorrecta. Profundizar en las leyes físicas acerca la unidad a las ciencias naturales, pero no es lo que la Guía 30 señala como esencial. El plan ya tiene conceptos; lo que le falta es valorar cómo la tecnología transforma el entorno."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Guía 30 plantea que la alfabetización en tecnología es mucho más que capacitar para manejar artefactos. Entre sus desafíos, señala que además del estudio de conceptos como el diseño, los materiales, los sistemas tecnológicos, las fuentes de energía y los procesos productivos, la evaluación de las transformaciones que produce la tecnología en el entorno debe ser parte esencial de su enseñanza. El plan de la docente ya tiene conceptos, materiales y procesos; le falta valorar qué cambia en la vereda con los paneles. Un distractor reduce la unidad a una capacitación y el otro la convierte en una clase de física. En la CNSC, recuerde que en tecnología siempre se enseña a evaluar los impactos en el entorno.",
+   "fuente": "Guía 30 MEN (2008), El sentido y los alcances de la alfabetización en tecnología",
+   "consejo": "Guía 30: conceptos + evaluación de las transformaciones que la tecnología produce en el entorno.",
+   "citas": [
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "Además del estudio de conceptos como el diseño, los materiales, los sistemas tecnológicos, las fuentes de energía y los procesos productivos, la evaluación de las transformaciones que produce la tecnología en el entorno deben ser parte esencial de su enseñanza.",
+     "ubicacion": "Guía 30 MEN (2008), alfabetización en tecnología"
+    },
+    {
+     "doc": "guia30_mineducacion_2008",
+     "texto": "formar en tecnología es mucho más que ofrecer una capacitación para manejar artefactos",
+     "ubicacion": "Guía 30 MEN (2008), alfabetización en tecnología"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1015",
+   "caso": "C886",
+   "familia": "DIS-INNOV",
+   "dificultad": 2,
+   "competencia": "Definir la tecnología como actividad humana",
+   "enunciado": "La reformulación más fiel al documento es que la tecnología, como actividad humana,",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "aplica los conocimientos de la ciencia para fabricar aparatos cada vez más modernos, rápidos y eficientes.",
+     "j": "Es incorrecta. Reduce la tecnología a ciencia aplicada y a la fabricación de aparatos, que es justo la idea que la docente quiere ampliar. El documento la define por su propósito: resolver problemas y satisfacer necesidades transformando el entorno."
+    },
+    {
+     "l": "B",
+     "t": "reúne el conjunto de aparatos digitales e intangibles que las personas usan en su vida diaria.",
+     "j": "Es incorrecta. Repite el error de los estudiantes con otras palabras: confunde la tecnología con sus productos. El documento dice que la tecnología incluye artefactos, pero como actividad humana la define por lo que busca y cómo lo hace."
+    },
+    {
+     "l": "C",
+     "t": "busca resolver problemas y satisfacer necesidades, transformando la naturaleza y el entorno social.",
+     "j": "Es correcta. El documento dice que, como actividad humana, la tecnología busca resolver problemas y satisfacer necesidades individuales y sociales, transformando la naturaleza y el entorno social mediante el uso racional, crítico y creativo de recursos y conocimientos."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "Los estudiantes identifican la tecnología con los aparatos modernos, una idea muy común que confunde la tecnología con sus productos. Las Orientaciones Curriculares la definen de otra forma: como actividad humana, la tecnología busca resolver problemas y satisfacer necesidades individuales y sociales, transformando la naturaleza y el entorno social mediante la utilización racional, crítica y creativa de recursos y conocimientos. Esa definición incluye a un azadón y a una aplicación por igual. Un distractor repite el error de los estudiantes y el otro reduce la tecnología a ciencia aplicada, una confusión que la CNSC suele evaluar. En la CNSC, asocie la tecnología con un propósito (resolver problemas y necesidades) y no solo con objetos.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1",
+   "consejo": "Tecnología como actividad humana: resolver problemas y necesidades transformando la naturaleza y el entorno.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Como actividad humana, la tecnología busca resolver problemas y satisfacer necesidades individuales y sociales, transformando la naturaleza y el entorno social mediante la utilización racional, crítica y creativa de recursos y conocimientos.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1016",
+   "caso": "C887",
+   "familia": "DIS-ALGO",
+   "dificultad": 2,
+   "competencia": "Justificar la integración de matemáticas e informática",
+   "enunciado": "La justificación más fiel al documento es que el estudio de la informática",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "permite procesar datos y analizar resultados para anticipar, con base matemática, acciones lógicas programables.",
+     "j": "Es correcta. El documento dice que la informática genera teorías que permiten obtener y procesar datos y analizar sus resultados para anticipar, sobre una sólida base matemática, relaciones y acciones lógicas susceptibles de programarse. Eso hace el proyecto."
+    },
+    {
+     "l": "B",
+     "t": "reemplaza los cálculos matemáticos por programas, para que los estudiantes no deban resolverlos a mano.",
+     "j": "Es incorrecta. El documento no plantea la informática como un sustituto de las matemáticas. Al contrario, la apoya en una sólida base matemática para anticipar relaciones y acciones lógicas; el razonamiento matemático sigue siendo necesario."
+    },
+    {
+     "l": "C",
+     "t": "usa las matemáticas solo como un contenido de apoyo para aprender a manejar las fórmulas de la hoja de cálculo.",
+     "j": "Es incorrecta. Reduce las matemáticas al manejo instrumental de una herramienta. El documento les da un papel más profundo: son la base para analizar datos, anticipar relaciones y definir acciones lógicas que luego se programan."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "Las Orientaciones Curriculares señalan que el estudio de la informática en la escuela contribuye al desarrollo del pensamiento computacional, algorítmico y sistémico para encontrar soluciones que puedan ejecutar sistemas informáticos automatizados. Además, dicen que genera teorías que permiten obtener y procesar datos y analizar sus resultados para anticipar, sobre una sólida base matemática, posibles relaciones y acciones lógicas susceptibles de programarse. El proyecto del agua sigue esa lógica: datos, análisis matemático y un programa que actúa según lo esperado. Los distractores ven las matemáticas como algo que se reemplaza o como un simple apoyo instrumental. En la CNSC, la integración de áreas se justifica cuando una aporta la base conceptual de la otra.",
+   "fuente": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1",
+   "consejo": "Informática escolar: datos + análisis con base matemática → acciones lógicas programables.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "Genera teorías coherentes y válidas sobre los modos de ser y actuar en el mundo (sus objetos de estudio) sustentados en teoremas que permiten obtener y procesas datos y a analizar sus resultados con el fin de anticipan, sobre una sólida base matemática, posibles relaciones, estados de veracidad y sucesivas acciones lógicas susceptibles de programarse.",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1"
+    },
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "el estudio de la informática en el contexto escolar contribuye al desarrollo y uso del pensamiento computacional, algorítmico y sistémico en la búsqueda de soluciones relevantes que puedan ser ejecutadas por sistemas informáticos automatizados",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1017",
+   "caso": "C888",
+   "familia": "PED-INCL",
+   "dificultad": 3,
+   "competencia": "Reconocer cómo se hace el seguimiento al PIAR",
+   "enunciado": "Según el Decreto 1421 de 2017, el seguimiento al PIAR de Samuel debe hacerse",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "al final del año escolar, en la comisión que define la promoción del estudiante con discapacidad.",
+     "j": "Es incorrecta. Revisar el PIAR una sola vez al final impide ajustar los apoyos a tiempo. El decreto pide seguimientos periódicos según el sistema institucional de evaluación, no una revisión única ligada a la decisión de promoción."
+    },
+    {
+     "l": "B",
+     "t": "de forma periódica, según lo que establezca el sistema institucional de evaluación de los aprendizajes.",
+     "j": "Es correcta. El decreto dice que, frente al PIAR, el establecimiento deberá hacer los seguimientos periódicos que establezca en el sistema institucional de evaluación de los aprendizajes, e incluirá los ajustes razonables de manera individual y progresiva."
+    },
+    {
+     "l": "C",
+     "t": "cuando la familia lo solicite, con base en el acta de acuerdo firmada con el establecimiento.",
+     "j": "Es incorrecta. Es una verdad a medias: el acta de acuerdo sí le permite a la familia hacer seguimiento y veeduría. Pero el seguimiento institucional del PIAR no depende de que la familia lo pida: el establecimiento debe hacerlo periódicamente."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El Decreto 1421 de 2017 define el PIAR como el proyecto para el estudiante durante el año académico. Sobre su seguimiento es claro: el establecimiento educativo deberá hacer los seguimientos periódicos que establezca en el sistema institucional de evaluación de los aprendizajes existente, e incluirá el total de los ajustes razonables de manera individual y progresiva. Por eso la propuesta de una sola revisión al final del año no se ajusta a la norma. El distractor del acta de acuerdo es atractivo porque esa acta sí sirve para que la familia haga veeduría, pero no reemplaza el seguimiento institucional. En la CNSC, asocie PIAR con seguimiento periódico articulado al SIEE.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 (Decreto 1421 de 2017)",
+   "consejo": "PIAR: seguimientos periódicos según el SIEE; ajustes individuales y progresivos.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Frente al mismo, el establecimiento educativo deberá hacer los seguimientos periódicos que establezca en el sistema institucional de evaluación de los aprendizajes existente. Incluirá el total de los ajustes razonables de manera individual y progresiva.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.5 (Decreto 1421 de 2017)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1018",
+   "caso": "C889",
+   "familia": "PED-INCL",
+   "dificultad": 2,
+   "competencia": "Identificar el instrumento de veeduría de la familia",
+   "enunciado": "Según el Decreto 1421 de 2017, la docente debe explicarle que ese instrumento es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el informe de periodo, que muestra los desempeños de la estudiante en cada una de las áreas.",
+     "j": "Es incorrecta. El informe de periodo comunica los desempeños académicos según el sistema institucional de evaluación, pero el decreto no lo define como el instrumento de veeduría de la familia sobre el derecho a la educación inclusiva."
+    },
+    {
+     "l": "B",
+     "t": "el plan de mejoramiento institucional, que recoge las metas de la institución para la educación inclusiva.",
+     "j": "Es incorrecta. Es una verdad a medias: los requerimientos del PIAR sí deben incluirse en el plan de mejoramiento institucional. Pero ese plan es una herramienta de la institución, no el instrumento que el decreto le da a la familia para hacer veeduría."
+    },
+    {
+     "l": "C",
+     "t": "el acta de acuerdo, que recoge los compromisos del PIAR firmados por la familia y la institución.",
+     "j": "Es correcta. El decreto dice que, finalizado el diseño del PIAR, se elabora un acta de acuerdo con los compromisos adquiridos, y que esa acta se constituye en el instrumento que permite a la familia hacer seguimiento, control y veeduría."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El Decreto 1421 de 2017 establece que, una vez finalizado el diseño del PIAR, se elaborará un acta de acuerdo con los compromisos que se adquieren frente a las situaciones particulares de cada estudiante. El parágrafo del mismo artículo precisa su función: el acta de acuerdo se constituirá en el instrumento que permita a la familia hacer seguimiento, control y veeduría a la garantía del derecho a la educación inclusiva. La madre firmó esos compromisos, así que el acta es su herramienta. Los distractores nombran documentos reales del establecimiento, pero con otro propósito. En la CNSC, asocie: acta de acuerdo = compromisos del PIAR + veeduría de la familia.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.6 (Decreto 1421 de 2017)",
+   "consejo": "Acta de acuerdo: compromisos del PIAR; instrumento de seguimiento, control y veeduría de la familia.",
+   "citas": [
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "El acta de acuerdo se constituirá en el instrumento que permita a la familia hacer seguimiento, control y veeduría a la garantía del derecho a la educación inclusiva del estudiante con discapacidad.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.6 (Decreto 1421 de 2017), parágrafo"
+    },
+    {
+     "doc": "decreto_1421_2017",
+     "texto": "Una vez finalizado el diseño del PIAR, se elaborará un acta de acuerdo con los compromisos que se adquieren frente a las situaciones particulares requeridas por cada estudiante",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.5.2.3.6 (Decreto 1421 de 2017)"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1019",
+   "caso": "C890",
+   "familia": "PED-CURR",
+   "dificultad": 3,
+   "competencia": "Reconocer la enseñanza obligatoria transversal de la Ley 115",
+   "enunciado": "Frente a la posición del colega, lo que establece la Ley 115 de 1994 es que la enseñanza de la protección del ambiente",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "no exige asignatura específica y debe incorporarse al currículo y desarrollarse en todo el plan de estudios.",
+     "j": "Es correcta. La ley incluye la protección del ambiente entre las enseñanzas obligatorias y aclara que, salvo los literales a) y b), estos temas no exigen asignatura específica: deben incorporarse al currículo y desarrollarse a través de todo el plan de estudios."
+    },
+    {
+     "l": "B",
+     "t": "exige asignatura específica, como el estudio de la Constitución, y debe dictarla un docente de ciencias.",
+     "j": "Es incorrecta. Confunde las excepciones: solo los literales a) (Constitución e instrucción cívica) y b) (tiempo libre, educación física, deporte) quedan por fuera de la regla. La protección del ambiente es el literal c) y no exige asignatura."
+    },
+    {
+     "l": "C",
+     "t": "es optativa y cada institución decide en su PEI si la incluye como proyecto o como asignatura propia.",
+     "j": "Es incorrecta. La ley dice que en todos los establecimientos oficiales o privados es obligatorio cumplir con esa enseñanza. La institución define cómo la desarrolla en el currículo, pero no puede decidir si la incluye o no."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El artículo 14 de la Ley 115 de 1994 fija enseñanzas obligatorias en preescolar, básica y media, entre ellas la enseñanza de la protección del ambiente, la ecología y la preservación de los recursos naturales (literal c). Su parágrafo primero aclara que el estudio de estos temas, salvo los literales a) y b), no exige asignatura específica: esta formación debe incorporarse al currículo y desarrollarse a través de todo el plan de estudios. Por eso la propuesta de la docente es coherente con la ley y la del colega no. Los distractores cambian la excepción o vuelven optativa una enseñanza obligatoria. En la CNSC, recuerde: temas obligatorios transversales, salvo Constitución y educación física.",
+   "fuente": "Ley 115 de 1994, art. 14, lit. c y parágrafo primero",
+   "consejo": "Art. 14 Ley 115: obligatorio y transversal (todo el plan de estudios), salvo los literales a) y b).",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "c) La enseñanza de la protección del ambiente, la ecología y la preservación de los recursos naturales",
+     "ubicacion": "Ley 115 de 1994, art. 14, lit. c"
+    },
+    {
+     "doc": "ley_115_1994",
+     "texto": "El estudio de estos temas y la formación en tales valores, salvo los numerales a) y b), no exige asignatura específica. Esta formación debe incorporarse al currículo y desarrollarse a través de todo el plan de estudios.",
+     "ubicacion": "Ley 115 de 1994, art. 14, parágrafo primero"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1020",
+   "caso": "C891",
+   "familia": "PED-EVAL-NORM",
+   "dificultad": 2,
+   "competencia": "Reconocer la participación en la construcción del SIEE",
+   "enunciado": "Según el Decreto 1075 de 2015, la propuesta del coordinador desconoce que el sistema institucional de evaluación debe contener",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "la aprobación previa de la secretaría de educación antes de que se adopte en la institución.",
+     "j": "Es incorrecta. La lista de lo que debe contener el sistema no incluye una aprobación previa de la secretaría de educación. Es un requisito que no está en la norma citada y que no responde al problema de la propuesta."
+    },
+    {
+     "l": "B",
+     "t": "los mecanismos de participación de la comunidad educativa en la construcción del propio sistema.",
+     "j": "Es correcta. El decreto dice que el sistema institucional de evaluación debe contener, entre otros, los mecanismos de participación de la comunidad educativa en su construcción. Redactarlo solo entre directivos y jefes de área omite ese elemento."
+    },
+    {
+     "l": "C",
+     "t": "la escala de valoración nacional sin cambios, sin definir una escala propia para la institución educativa.",
+     "j": "Es incorrecta. Es lo contrario de la norma: cada establecimiento define y adopta su propia escala de valoración con su equivalencia en la escala nacional. Además, no es lo que falla en la propuesta del coordinador."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El Decreto 1075 de 2015 (Decreto 1290 de 2009) enumera lo que debe contener el sistema institucional de evaluación de los estudiantes, que hace parte del PEI. Además de criterios, escala, estrategias, autoevaluación e informes, incluye los mecanismos de participación de la comunidad educativa en la construcción del sistema institucional de evaluación. La propuesta del coordinador deja la construcción en manos de directivos y jefes de área, sin estudiantes, padres ni demás docentes, y solo informa el resultado. Los distractores inventan un requisito o contradicen la escala propia. En la CNSC, recuerde que el SIEE se construye con participación de la comunidad educativa.",
+   "fuente": "Decreto 1075 de 2015, art. 2.3.3.3.3.4 (Decreto 1290 de 2009, art. 4)",
+   "consejo": "SIEE: incluye mecanismos de participación de la comunidad educativa en su construcción.",
+   "citas": [
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "El sistema de evaluación institucional de los estudiantes que hace parte del proyecto educativo institucional debe contener:",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.4 (Decreto 1290 de 2009, art. 4)"
+    },
+    {
+     "doc": "decreto_1075_2015",
+     "texto": "11. Los mecanismos de participación de la comunidad educativa en la construcción del sistema institucional de evaluación de los estudiantes.",
+     "ubicacion": "Decreto 1075 de 2015, art. 2.3.3.3.3.4 (Decreto 1290 de 2009, art. 4), num. 11"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1021",
+   "caso": "C892",
+   "familia": "NOR-SIST",
+   "dificultad": 2,
+   "competencia": "Reconocer la conformación de los comités territoriales de convivencia",
+   "enunciado": "Según la Ley 1620 de 2013, frente a esa afirmación es correcto señalar que el comandante de la Policía de Infancia y Adolescencia",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "no integra el comité, porque la ley solo incluye a los secretarios municipales y al ICBF entre sus miembros.",
+     "j": "Es incorrecta. La lista de integrantes es más amplia: además de secretarios y del ICBF, incluye, entre otros, al comisario de familia, al personero, al defensor del pueblo regional y al comandante de la Policía de Infancia y Adolescencia."
+    },
+    {
+     "l": "B",
+     "t": "integra solo el comité escolar de convivencia, porque allí se atienden las situaciones de cada colegio.",
+     "j": "Es incorrecta. Cambia la instancia: la ley ubica al comandante de la Policía de Infancia y Adolescencia entre los representantes que conforman los comités municipales, distritales y departamentales, que es justamente el que se está instalando."
+    },
+    {
+     "l": "C",
+     "t": "sí integra el comité, porque la ley lo incluye entre los representantes que conforman ese comité permanente.",
+     "j": "Es correcta. La ley dice que los comités municipales, distritales y departamentales de convivencia escolar son de carácter permanente y están conformados por los representantes que enumera; el numeral 9 es el comandante de la Policía de Infancia y Adolescencia."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "El artículo 9 de la Ley 1620 de 2013 establece que los comités municipales, distritales y departamentales de convivencia escolar son de carácter permanente y enumera a sus integrantes: secretarios de gobierno, educación, salud y cultura, el ICBF, el comisario de familia, el personero, el defensor del pueblo regional, el comandante de la Policía de Infancia y Adolescencia y dos rectores. Que el comité sea del sector educativo no excluye a la policía especializada en infancia, que la ley incluye expresamente. Los distractores recortan la lista o cambian de instancia. En la CNSC, distinga los niveles del sistema (nacional, territorial y escolar) y quién integra cada uno.",
+   "fuente": "Ley 1620 de 2013, art. 9",
+   "consejo": "Comité municipal de convivencia: incluye al comandante de la Policía de Infancia y Adolescencia (art. 9, num. 9).",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "9. El Comandante de la Policía de Infancia y Adolescencia.",
+     "ubicacion": "Ley 1620 de 2013, art. 9, num. 9"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Los comités municipales, distritales y departamentales de convivencia escolar son de carácter permanente y están conformados por los representantes de:",
+     "ubicacion": "Ley 1620 de 2013, art. 9"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1022",
+   "caso": "C893",
+   "familia": "NOR-SIST",
+   "dificultad": 3,
+   "competencia": "Ubicar una función en la instancia correcta del Sistema Nacional de Convivencia",
+   "enunciado": "Según la Ley 1620 de 2013, con sus adiciones, esa función le corresponde a",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "el Comité Nacional de Convivencia Escolar, que debe emitir esos conceptos técnicos cada semestre.",
+     "j": "Es correcta. La Ley 2503 de 2025 adicionó al artículo 8, que fija las funciones del Comité Nacional de Convivencia Escolar, el numeral 17: emitir conceptos técnicos semestrales sobre el desarrollo e impacto de la cátedra de educación emocional en el país."
+    },
+    {
+     "l": "B",
+     "t": "el comité municipal de convivencia escolar, que debe emitir esos conceptos técnicos cada semestre.",
+     "j": "Es incorrecta. Acierta en la periodicidad, pero cambia la instancia. La función está en el artículo 8, que corresponde al Comité Nacional. Además, el alcance es el de todas las instituciones del país, lo que supera el nivel municipal."
+    },
+    {
+     "l": "C",
+     "t": "el comité escolar de convivencia, que debe emitir esos conceptos técnicos al cierre de cada año.",
+     "j": "Es incorrecta. Cambia la instancia y la periodicidad. El comité escolar actúa en su establecimiento; la norma asigna estos conceptos al Comité Nacional, con periodicidad semestral y sobre las instituciones educativas de todo el país."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La Ley 1620 de 2013 organiza el Sistema Nacional de Convivencia Escolar en tres niveles: nacional, territorial y escolar. El artículo 8 enumera las funciones del Comité Nacional de Convivencia Escolar, y la Ley 2503 de 2025 le adicionó el numeral 17: emitir conceptos técnicos semestrales sobre el desarrollo e impacto de la cátedra de educación emocional en las instituciones educativas del país. Dos pistas del caso apuntan al nivel nacional: el alcance es todo el país y se trata de conceptos técnicos sobre una política. Los distractores conservan la función, pero la ubican en otra instancia o cambian su periodicidad. En la CNSC, fíjese en el alcance territorial de la función para ubicar la instancia.",
+   "fuente": "Ley 1620 de 2013, art. 8, num. 17 (adicionado por la Ley 2503 de 2025)",
+   "consejo": "Conceptos semestrales sobre la cátedra de educación emocional: Comité Nacional (art. 8, num. 17).",
+   "citas": [
+    {
+     "doc": "ley_1620_2013",
+     "texto": "Emitir conceptos técnicos semestrales sobre el desarrollo e impacto de la cátedra de educación emocional en las instituciones educativas del país.",
+     "ubicacion": "Ley 1620 de 2013, art. 8, num. 17 (adicionado por la Ley 2503 de 2025)"
+    },
+    {
+     "doc": "ley_1620_2013",
+     "texto": "ARTÍCULO 8o. FUNCIONES DEL COMITÉ NACIONAL DE CONVIVENCIA ESCOLAR.",
+     "ubicacion": "Ley 1620 de 2013, art. 8"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1023",
+   "caso": "C894",
+   "familia": "NOR-SERV",
+   "dificultad": 1,
+   "competencia": "Reconocer quién presta el servicio educativo",
+   "enunciado": "Según la Ley 115 de 1994, lo correcto es que el servicio educativo",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "lo prestan solo las instituciones del Estado, y los particulares ofrecen únicamente educación informal.",
+     "j": "Es incorrecta. Coincide con el error del acudiente. La ley dice que los particulares podrán fundar establecimientos educativos, sin limitarlos a la educación informal, siempre que cumplan las normas y la reglamentación del Gobierno Nacional."
+    },
+    {
+     "l": "B",
+     "t": "lo prestan las instituciones del Estado, y los particulares pueden fundar establecimientos según las normas.",
+     "j": "Es correcta. El artículo 3 dice que el servicio educativo será prestado en las instituciones educativas del Estado e igualmente que los particulares podrán fundar establecimientos en las condiciones que establezcan las normas y la reglamentación del Gobierno Nacional."
+    },
+    {
+     "l": "C",
+     "t": "lo prestan los particulares en igualdad de condiciones con el Estado, sin requisitos distintos a los del mercado.",
+     "j": "Es incorrecta. Va al extremo opuesto. La ley sí permite que los particulares funden establecimientos, pero en las condiciones que para su creación y gestión establezcan las normas pertinentes y la reglamentación del Gobierno Nacional."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "El artículo 3 de la Ley 115 de 1994 regula la prestación del servicio educativo con dos ideas. Primera: el servicio educativo será prestado en las instituciones educativas del Estado. Segunda: igualmente, los particulares podrán fundar establecimientos educativos en las condiciones que para su creación y gestión establezcan las normas pertinentes y la reglamentación del Gobierno Nacional. Por eso los colegios privados son legales si cumplen esas condiciones. Un distractor repite el error del acudiente y el otro elimina las condiciones que fija la norma. En la CNSC, desconfíe de las opciones que excluyen a un actor que la ley admite o que eliminan los requisitos que la ley impone.",
+   "fuente": "Ley 115 de 1994, art. 3",
+   "consejo": "Art. 3 Ley 115: presta el Estado; los particulares pueden fundar establecimientos según las normas.",
+   "citas": [
+    {
+     "doc": "ley_115_1994",
+     "texto": "El servicio educativo será prestado en las instituciones educativas del Estado. Igualmente los particulares podrán fundar establecimientos educativos en las condiciones que para su creación y gestión establezcan las normas pertinentes y la reglamentación del Gobierno Nacional.",
+     "ubicacion": "Ley 115 de 1994, art. 3"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1024",
+   "caso": "C895",
+   "familia": "LC-INF",
+   "dificultad": 2,
+   "competencia": "Identificar el referente de una expresión que retoma ideas",
+   "enunciado": "En el fragmento, la expresión «todo esto» se refiere a",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "las necesidades del ser humano y el mejoramiento de sus condiciones de vida en sociedad.",
+     "j": "Es incorrecta. Esas necesidades y ese mejoramiento aparecen después de «todo esto», como aquello hacia lo cual se orienta. Confunde el referente de la expresión con la finalidad que el texto le atribuye a ese referente."
+    },
+    {
+     "l": "B",
+     "t": "las tres formas de ejercer la práctica tecnológica que nombra: actividad, conocimiento y modo de ser.",
+     "j": "Es incorrecta. Esas tres formas están en la primera oración, y la segunda oración empieza con otra idea: la tecnología como forma de conocimiento. «Todo esto» retoma lo que se enumera justo antes, no lo dicho en la oración anterior."
+    },
+    {
+     "l": "C",
+     "t": "las acciones de mejorar, usar, manipular, estudiar y generar nuevas creaciones tecnológicas.",
+     "j": "Es correcta. «Todo esto» aparece justo después de la enumeración «mejorar, usar, manipular, estudiar, y generar nuevas creaciones tecnológicas» y la retoma para decir hacia dónde se orienta: la solución de las necesidades humanas."
+    }
+   ],
+   "clave": "C",
+   "explicacion": "La pregunta evalúa cómo se articulan las partes del texto mediante una expresión que retoma ideas anteriores. En la segunda oración, el fragmento enumera las acciones a las que invita la tecnología como forma de conocimiento: mejorar, usar, manipular, estudiar y generar nuevas creaciones tecnológicas. Luego escribe «todo esto, orientado a la solución de las necesidades del ser humano». La expresión recoge la enumeración inmediata y le asigna una finalidad. Un distractor toma la finalidad como si fuera el referente y el otro va a una oración anterior. En la CNSC, para hallar el referente de un pronombre o una expresión resumen, busque primero lo que está justo antes y compruebe que encaje.",
+   "fuente": "Lectura crítica: articulación de las partes del texto (Orientaciones Curriculares T&I, 2.1.1)",
+   "consejo": "«Todo esto» retoma la enumeración inmediatamente anterior; lo que sigue es su finalidad.",
+   "citas": [
+    {
+     "doc": "orientaciones_tecnologia_2022",
+     "texto": "La tecnología, como forma de conocimiento, invita a repensar el hecho tecnológico y su naturaleza, para renovarlo y reinventarlo con el fin de mejorar, usar, manipular, estudiar, y generar nuevas creaciones tecnológicas",
+     "ubicacion": "Orientaciones Curriculares de Tecnología e Informática (MEN, 2022), 2.1.1"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1025",
+   "caso": "C896",
+   "familia": "RC-INT",
+   "dificultad": 3,
+   "competencia": "Interpretar datos de una encuesta y proyectarlos a un grupo",
+   "enunciado": "¿Cuántos estudiantes de ese grupo de 40 no tendrían internet en casa?",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "14 estudiantes, porque quienes no tienen internet son el 35 % del total encuestado.",
+     "j": "Es correcta. No tienen internet quienes tienen computador sin conexión (32) y quienes no tienen ningún dispositivo (24): 56 de 160, es decir, el 35 %. El 35 % de 40 es 14. Se suman las dos categorías sin internet."
+    },
+    {
+     "l": "B",
+     "t": "6 estudiantes, porque quienes no tienen ningún dispositivo son el 15 % del total encuestado.",
+     "j": "Es incorrecta. El cálculo es correcto (24 de 160 es el 15 % y el 15 % de 40 es 6), pero deja por fuera a los 32 estudiantes que tienen computador sin internet. Tener un equipo no significa tener conexión en casa."
+    },
+    {
+     "l": "C",
+     "t": "8 estudiantes, porque quienes tienen computador sin internet son el 20 % del total encuestado.",
+     "j": "Es incorrecta. El cálculo es correcto (32 de 160 es el 20 % y el 20 % de 40 es 8), pero olvida a los 24 estudiantes sin ningún dispositivo, que tampoco tienen internet. Solo cuenta una de las dos categorías relevantes."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "El problema exige dos pasos. Primero, identificar qué categorías no tienen internet en casa: los que tienen computador sin conexión (32) y los que no tienen ningún dispositivo (24). Los 56 que solo tienen celular sí tienen internet. Son 56 de 160, es decir, 56 ÷ 160 = 0,35, el 35 %. Segundo, aplicar ese porcentaje al grupo de 40: 0,35 × 40 = 14 estudiantes. Los distractores hacen bien la operación, pero toman una sola de las dos categorías sin internet. En la CNSC, antes de calcular, defina con precisión qué casos cumplen la condición que pide la pregunta y verifique la suma: 48 + 32 + 56 + 24 = 160.",
+   "fuente": "Razonamiento cuantitativo: interpretación de datos y porcentajes",
+   "consejo": "Defina primero qué categorías cumplen la condición; luego calcule el porcentaje y proyéctelo.",
+   "citas": []
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1026",
+   "caso": "C897",
+   "familia": "CB-EQUIPO",
+   "dificultad": 2,
+   "competencia": "Promover el trabajo en equipo en un proyecto transversal",
+   "enunciado": "La actuación de la docente de Tecnología que mejor demuestra la competencia de trabajo en equipo es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "aceptar que cada docente trabaje por su cuenta y encargarse ella sola de toda la parte de los sensores.",
+     "j": "Es incorrecta. Evita el conflicto, pero deja el proyecto fragmentado: cada área avanza sin coordinarse y los estudiantes no ven la integración. Asumir sola una parte no es trabajar en equipo, sino repartir el proyecto en piezas aisladas."
+    },
+    {
+     "l": "B",
+     "t": "proponer una planeación conjunta, con tareas repartidas según cada área y encuentros de seguimiento.",
+     "j": "Es correcta. Integra los aportes de las tres áreas, distribuye responsabilidades según el saber de cada docente y crea momentos para revisar el avance juntos. Eso es trabajo en equipo: metas comunes, roles claros y seguimiento compartido."
+    },
+    {
+     "l": "C",
+     "t": "asumir la coordinación del proyecto y asignar a cada colega las actividades que debe cumplir en clase.",
+     "j": "Es incorrecta. Toma la iniciativa, pero decide por los demás sin construir acuerdos. Asignar tareas de forma unilateral se acerca más a imponer que a trabajar en equipo, y puede generar resistencia entre colegas del mismo nivel."
+    }
+   ],
+   "clave": "B",
+   "explicacion": "La Resolución 3842 de 2022 incluye el trabajo en equipo entre las competencias comportamentales del docente. En la CNSC, esta competencia se reconoce en la opción que construye metas comunes, reparte responsabilidades según los aportes de cada integrante y crea espacios para revisar el avance de manera conjunta. En el caso, un proyecto transversal solo tiene sentido si las tres áreas se articulan desde la planeación. Los distractores muestran dos errores típicos: aceptar la fragmentación para evitar roces y asumir el mando para decidir por los demás. Recuerde: en un equipo de pares, la mejor actuación propone acuerdos y seguimiento compartido, no órdenes ni trabajo aislado.",
+   "fuente": "Resolución 3842 de 2022, competencias comportamentales",
+   "consejo": "Trabajo en equipo: planeación conjunta, roles según aportes y seguimiento compartido.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales; trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; y orientación al logro.",
+     "ubicacion": "Resolución 3842 de 2022, competencias comportamentales"
+    }
+   ]
+  },
+  {
+   "tipo": "caso",
+   "id": "Q1027",
+   "caso": "C898",
+   "familia": "PSI-LOGRO",
+   "dificultad": 2,
+   "competencia": "Orientar la práctica a resultados medibles",
+   "enunciado": "La actuación que mejor demuestra la competencia de orientación al logro es",
+   "opciones": [
+    {
+     "l": "A",
+     "t": "fijar una meta medible para el periodo, ajustar las actividades y revisar el avance con pruebas cortas.",
+     "j": "Es correcta. Define un resultado concreto, organiza el trabajo para alcanzarlo y verifica el progreso durante el periodo para corregir a tiempo. Eso es orientarse al logro: metas claras, acciones ajustadas y seguimiento de resultados."
+    },
+    {
+     "l": "B",
+     "t": "repetir el tema completo desde el inicio, con las mismas actividades del año anterior, hasta terminarlo.",
+     "j": "Es incorrecta. Muestra esfuerzo, pero no se orienta al resultado: repite una estrategia que ya no funcionó y no establece cómo medir la mejora. Cumplir con dictar el tema no garantiza que los estudiantes logren el desempeño."
+    },
+    {
+     "l": "C",
+     "t": "informar el resultado a coordinación y esperar a que la institución defina un plan de mejoramiento.",
+     "j": "Es incorrecta. Informar es adecuado, pero esperar a que otros definan el plan traslada la responsabilidad y retrasa la acción. La docente tiene en sus manos el periodo y puede actuar desde su aula para mejorar el resultado."
+    }
+   ],
+   "clave": "A",
+   "explicacion": "La Resolución 3842 de 2022 incluye la orientación al logro entre las competencias comportamentales del docente. En la CNSC, esta competencia se reconoce en la opción que fija metas claras y medibles, ajusta las acciones para alcanzarlas y hace seguimiento a los resultados a lo largo del proceso. En el caso, el diagnóstico da un punto de partida preciso (60 % no logra el desempeño) y un plazo (el primer periodo). La mejor actuación convierte ese dato en una meta y verifica el avance. Los distractores confunden el esfuerzo con el logro (repetir lo mismo) o delegan la respuesta (esperar el plan institucional). Recuerde: orientarse al logro es actuar con metas, acciones y evidencias.",
+   "fuente": "Resolución 3842 de 2022, competencias comportamentales",
+   "consejo": "Orientación al logro: meta medible + acciones ajustadas + seguimiento del avance.",
+   "citas": [
+    {
+     "doc": "resolucion_3842_2022_ocr",
+     "texto": "Estas competencias son: liderazgo; comunicación y relaciones interpersonales; trabajo en equipo; negociación y mediación; compromiso social e institucional; iniciativa; y orientación al logro.",
+     "ubicacion": "Resolución 3842 de 2022, competencias comportamentales"
+    }
+   ]
+  }
+ ]
+}
